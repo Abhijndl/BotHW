@@ -2716,8 +2716,8 @@
     "last_restock_alert": "2026-11-22T03:11:10",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-11-29T09:00:00",
-    "fc_api_seen_at": "2026-11-29T09:00:00",
+    "fc_listed_at": "2026-11-29T18:30:00",
+    "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
     "fc_lst": "out",
@@ -12776,7 +12776,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-29T17:15:00",
-    "fc_api_seen_at": "2026-11-29T18:15:00",
+    "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "cat",
@@ -14551,16 +14551,16 @@
     "tg_upd": 377047303,
     "health": {
       "mg": {
-        "ok": 1795977369
+        "ok": 1795977602
       },
       "fc_www": {
-        "ok": 1795977368
+        "ok": 1795977670
       },
       "fc_cart": {
-        "ok": 1795977369
+        "ok": 1795977671
       },
       "kd": {
-        "ok": 1795977372
+        "ok": 1795977671
       }
     }
   },
@@ -14879,7 +14879,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-11-29T18:24:15",
+    "fc_off": "2026-11-29T18:39:24",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -22201,7 +22201,7 @@
   "fc_24762155": {
     "stock": "out_of_stock",
     "name": "Hot Wheels '88 Mitsubishi Starion Die Cast Free Wheel Toy Car - Black",
-    "price": "₹165",
+    "price": "₹179",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-88-mitsubishi-starion-die-cast-free-wheel-toy-car-black/24762155/product-detail",
     "first_seen": "2026-10-13T15:15:00",
@@ -22210,7 +22210,7 @@
     "last_restock_alert": "2026-11-29T08:04:10",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-11-23T16:00:00",
+    "fc_listed_at": "2026-11-29T18:30:00",
     "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
@@ -25727,8 +25727,8 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-11-29T10:30:00",
-    "fc_api_seen_at": "2026-11-29T10:30:00",
+    "fc_listed_at": "2026-11-29T18:30:00",
+    "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
     "fc_lst": "list",
@@ -28763,13 +28763,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-29T18:15:00",
+    "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-29T18:28:12",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28788,7 +28787,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-29T18:00:00",
+    "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_gid": "19991405",
@@ -28876,12 +28875,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-11-29T18:15:00",
+    "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-11-29T18:28:12",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29151,7 +29149,7 @@
     "fc_phantom": "2026-11-29T18:19:15",
     "fc_new_pending": "2026-11-21T09:33:40",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T18:07:23",
     "fc_lst_seen": "2026-11-29T18:30:00",
     "fc_gone": "2026-11-29T18:19:15",
@@ -29803,7 +29801,6 @@
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-26T07:12:49",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-26T12:28:22",
     "fc_lst_seen": "2026-11-26T12:45:00",
     "fc_gone": "2026-11-26T07:12:49",
@@ -29862,7 +29859,6 @@
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-26T03:02:42",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-26T06:34:11",
     "fc_lst_seen": "2026-11-26T07:00:00",
     "fc_gone": "2026-11-26T13:52:02",
@@ -29889,12 +29885,11 @@
     "fc_api_seen_at": "2026-11-29T18:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-26T09:34:25",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-26T13:45:55",
     "fc_lst_seen": "2026-11-26T14:00:00",
     "last_ring": "2026-11-26T09:34:15",
@@ -30373,7 +30368,6 @@
     "fc_phantom": "2026-11-26T10:15:54",
     "fc_new_pending": "2026-11-24T17:10:43",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-26T10:40:35",
     "fc_lst_seen": "2026-11-26T11:45:00",
     "fc_gone": "2026-11-26T10:15:54",
