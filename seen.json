@@ -14551,23 +14551,23 @@
     "tg_upd": 377047303,
     "health": {
       "mg": {
-        "ok": 1795968005
+        "ok": 1795968364
       },
       "fc_www": {
-        "ok": 1795968077
+        "ok": 1795968365
       },
       "fc_cart": {
-        "ok": 1795968074
+        "ok": 1795968364
       },
       "kd": {
-        "ok": 1795968055
+        "ok": 1795968369
       }
     }
   },
   "fc_24473502": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado Die-Cast Toy Car -Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-die-cast-toy-car-red/24473502/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -14879,6 +14879,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-11-29T16:03:29",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -23998,7 +23999,7 @@
     "fc_listed_at": "2026-11-29T16:00:00",
     "fc_api_seen_at": "2026-11-29T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24783761",
     "fc_phantom": "2026-11-23T04:30:13",
@@ -24011,7 +24012,7 @@
     ]
   },
   "fc_24783759": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Aston Martin DB5 Safari Edition/Edition Safari (243/250) Toy Car - White",
     "price": "₹159",
     "source": "firstcry",
@@ -24024,17 +24025,17 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-29T13:00:00",
-    "fc_api_seen_at": "2026-11-29T13:00:00",
+    "fc_api_seen_at": "2026-11-29T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "24783761",
     "fc_phantom": "2026-11-29T09:12:30",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-11-29T16:04:59",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-29T12:57:27",
     "fc_lst_seen": "2026-11-29T13:00:00",
-    "fc_gone": "2026-11-29T12:37:03",
     "alert_log": [
       "2026-11-29T02:16:27",
       "2026-11-29T06:54:11",
@@ -24055,9 +24056,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-29T12:45:00",
-    "fc_api_seen_at": "2026-11-29T13:00:00",
+    "fc_api_seen_at": "2026-11-29T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24783761",
     "fc_phantom": "2026-11-29T06:07:47",
@@ -27844,7 +27845,7 @@
     ]
   },
   "fc_24961454": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Premium 2025 Scuderia Ferrari Hp #16 1:64 Scale formula 1 Die cast model Car",
     "price": "₹719",
     "source": "firstcry",
@@ -27859,16 +27860,17 @@
     "fc_listed_at": "2026-11-29T14:30:00",
     "fc_api_seen_at": "2026-11-29T15:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24961456",
-    "fc_phantom": "2026-11-29T02:30:45",
+    "fc_phantom": "2026-11-29T16:03:25",
     "fc_off": "2026-11-29T15:54:44",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-29T13:45:18",
     "fc_lst_seen": "2026-11-29T14:30:00",
     "last_ring": "2026-11-29T15:54:09",
+    "fc_gone": "2026-11-29T16:03:25",
     "alert_log": [
       "2026-11-28T17:18:15",
       "2026-11-29T02:19:03",
@@ -30974,7 +30976,7 @@
     "fc_listed_at": "2026-11-29T16:00:00",
     "fc_api_seen_at": "2026-11-29T16:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-27T20:10:49",
