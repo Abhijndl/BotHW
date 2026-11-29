@@ -3607,7 +3607,7 @@
   "fc_23351188": {
     "stock": "in_stock",
     "name": "Hot Wheels 131/250 Fiat Beast of Turn Die Cat Free Wheel Toy Car- Red",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-131-250-fiat-beast-of-turn-die-cat-free-wheel-toy-car-red/23351188/product-detail",
     "first_seen": "2026-07-20T08:21:54",
@@ -4182,7 +4182,7 @@
   "fc_23076121": {
     "stock": "in_stock",
     "name": "Hot Wheels Head Gasket (167/250) Die Cast Free Wheel Toy Car - Orange & Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-head-gasket-167-250-die-cast-free-wheel-toy-car-orange-and-blue/23076121/product-detail",
     "first_seen": "2026-07-21T06:56:41",
@@ -11611,7 +11611,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-11-29T15:15:00",
+    "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -13905,7 +13905,7 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-03T08:18:55",
@@ -13929,7 +13929,7 @@
     "fc_listed_at": "2026-11-29T10:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-19T03:06:40",
@@ -13957,7 +13957,7 @@
     "fc_listed_at": "2026-11-29T13:00:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-15T03:04:43",
@@ -14045,7 +14045,7 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-10-27T18:48:49",
@@ -14069,7 +14069,7 @@
     "fc_listed_at": "2026-11-29T10:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-27T13:07:13",
@@ -14097,7 +14097,7 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-10-29T06:36:07",
@@ -14551,16 +14551,16 @@
     "tg_upd": 377047303,
     "health": {
       "mg": {
-        "ok": 1795966567
+        "ok": 1795966807
       },
       "fc_www": {
-        "ok": 1795966567
+        "ok": 1795966872
       },
       "fc_cart": {
-        "ok": 1795966568
+        "ok": 1795966873
       },
       "kd": {
-        "ok": 1795966570
+        "ok": 1795966859
       }
     }
   },
@@ -15180,7 +15180,7 @@
   "fc_23355053": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel 165/250 Gone Mad Toy Car - Brown",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-165-250-gone-mad-toy-car-brown/23355053/product-detail",
     "first_seen": "2026-09-17T19:01:54",
@@ -19839,6 +19839,7 @@
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-22T19:22:00",
     "fc_lst_seen": "2026-11-22T20:00:00",
     "fc_gone": "2026-11-22T15:39:41"
@@ -24624,7 +24625,7 @@
   "fc_24831965": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Aqualiner Wheel Car - Green",
-    "price": "₹739",
+    "price": "₹738",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-aqualiner-wheel-car-green/24831965/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -24647,7 +24648,7 @@
   "fc_24831962": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Red Planet Transport Wheel Car - Orange",
-    "price": "₹739",
+    "price": "₹738",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-red-planet-transport-wheel-car-orange/24831962/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -24670,7 +24671,7 @@
   "fc_24831961": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Two-Lane Ramptop Wheel Car - Yellow",
-    "price": "₹739",
+    "price": "₹738",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-two-lane-ramptop-wheel-car-yellow/24831961/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -24693,7 +24694,7 @@
   "fc_24831964": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Galactic Express Wheel Car - White",
-    "price": "₹739",
+    "price": "₹738",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-galactic-express-wheel-car-white/24831964/product-detail",
     "first_seen": "2026-10-26T14:30:00",
@@ -24716,7 +24717,7 @@
   "fc_24831963": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Haulzilla Wheel Car - Blue",
-    "price": "₹739",
+    "price": "₹738",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-haulzilla-wheel-car-blue/24831963/product-detail",
     "first_seen": "2026-10-26T14:30:00",
@@ -28762,13 +28763,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-29T15:15:00",
+    "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-29T15:28:16",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28875,12 +28875,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-11-29T15:15:00",
+    "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-11-29T15:28:16",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30471,7 +30470,7 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-25T14:07:10",
@@ -30498,7 +30497,7 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-25T14:14:32",
@@ -30547,7 +30546,7 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-26T03:35:19",
@@ -30653,11 +30652,10 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_gone": "2026-11-25T14:09:40"
   },
   "kd_jPp9ZQBgDa": {
@@ -30961,7 +30959,7 @@
     "fc_lst_seen": "2026-11-29T15:30:00"
   },
   "fc_25053203": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Kowloon'D Hypervan Die Cast Vehicle (Hw Heavyweights) #8/250 - White & Red",
     "price": "₹179",
     "source": "firstcry",
@@ -30975,14 +30973,15 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-27T20:10:49",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-27T20:07:10",
-    "fc_lst_seen": "2026-11-29T15:30:00"
+    "fc_lst_seen": "2026-11-29T15:30:00",
+    "fc_gone": "2026-11-29T15:39:15"
   },
   "fc_25053199": {
     "stock": "out_of_stock",
@@ -30999,12 +30998,11 @@
     "fc_listed_at": "2026-11-29T15:30:00",
     "fc_api_seen_at": "2026-11-29T15:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "cat",
+    "fc_live": "sold out",
+    "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-27T20:46:04",
     "fc_cart": "n",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-27T20:07:10",
     "fc_lst_seen": "2026-11-27T21:00:00",
     "fc_gone": "2026-11-27T20:46:04",
