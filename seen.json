@@ -122,7 +122,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-11-30T20:45:00",
+    "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -10567,13 +10567,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-11-30T20:45:00",
+    "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-30T20:59:24",
+    "fc_off": "2026-11-30T21:11:56",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -11617,7 +11617,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-11-30T20:45:00",
+    "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -12783,7 +12783,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-30T13:00:00",
-    "fc_api_seen_at": "2026-11-30T20:45:00",
+    "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14557,16 +14557,16 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796072888
+        "ok": 1796073248
       },
       "fc_www": {
-        "ok": 1796072987
+        "ok": 1796073279
       },
       "fc_cart": {
-        "ok": 1796072987
+        "ok": 1796073279
       },
       "kd": {
-        "ok": 1796072986
+        "ok": 1796073278
       }
     }
   },
@@ -15249,13 +15249,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-11-30T20:45:00",
+    "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-30T20:59:24",
+    "fc_off": "2026-11-30T21:11:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -17628,7 +17628,7 @@
     "fc_listed_at": "2026-11-30T21:00:00",
     "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "2224357",
     "fc_cart": "n",
@@ -28080,13 +28080,13 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-30T20:45:00",
+    "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-11-30T20:59:24",
+    "fc_off": "2026-11-30T21:11:56",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -29709,7 +29709,7 @@
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
-    "fc_off": "2026-11-30T21:07:03",
+    "fc_off": "2026-11-30T21:12:52",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T18:22:42",
@@ -30239,7 +30239,7 @@
     ]
   },
   "fc_25045658": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Mazda Rx-3 (Hw Compact Kings Series) Die Cast Model - Turquoise",
     "price": "₹179",
     "source": "firstcry",
@@ -30254,15 +30254,14 @@
     "fc_listed_at": "2026-11-30T20:30:00",
     "fc_api_seen_at": "2026-11-30T21:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "ok",
     "fc_lst": "cat",
     "fc_gid": "25045654",
     "fc_phantom": "2026-11-30T11:07:10",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-30T20:05:43",
     "fc_lst_seen": "2026-11-30T20:15:00",
-    "fc_gone": "2026-11-30T19:37:40",
     "alert_log": [
       "2026-11-30T09:41:05",
       "2026-11-30T10:20:59",
