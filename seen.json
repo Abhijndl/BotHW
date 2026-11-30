@@ -3757,11 +3757,11 @@
     "fc_listed_at": "2026-11-30T05:15:00",
     "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-17T12:59:02",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-11-24T04:30:22",
     "fc_lst_seen": "2026-11-24T05:30:00",
     "fc_gone": "2026-11-22T15:51:07"
@@ -12784,7 +12784,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-29T16:45:12",
-    "fc_off": "2026-11-30T05:14:55",
     "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-29T17:05:21",
@@ -14553,16 +14552,16 @@
     "tg_upd": 377047303,
     "health": {
       "mg": {
-        "ok": 1796016008
+        "ok": 1796016367
       },
       "fc_www": {
-        "ok": 1796016075
+        "ok": 1796016369
       },
       "fc_cart": {
-        "ok": 1796016075
+        "ok": 1796016368
       },
       "kd": {
-        "ok": 1796016074
+        "ok": 1796016371
       }
     }
   },
@@ -22723,11 +22722,11 @@
     "fc_listed_at": "2026-11-30T05:15:00",
     "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "24775936",
     "fc_phantom": "2026-11-29T06:31:16",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-11-29T06:02:43",
     "fc_lst_seen": "2026-11-29T06:30:00",
     "fc_gone": "2026-11-29T06:31:16",
@@ -26010,7 +26009,6 @@
     "fc_lst": "out",
     "fc_gid": "22591609",
     "fc_phantom": "2026-11-29T11:48:06",
-    "fc_off": "2026-11-30T05:11:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-29T12:11:11",
@@ -26024,30 +26022,32 @@
   "fc_22591626": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Premium BWT Alpine Formula One Team F1 Team Car - Multicolor",
-    "price": "₹799",
+    "price": "₹719",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-premium-bwt-alpine-formula-one-team-f1-team-car-multicolor/22591626/product-detail",
     "first_seen": "2026-11-07T03:15:00",
     "last_seen": "2026-11-30T05:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-11-29T09:26:01",
+    "last_restock_alert": "2026-11-30T05:21:35",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-30T05:15:00",
     "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
-    "fc_lst": "list",
+    "fc_live": "not in cart",
+    "fc_lst": "out",
     "fc_gid": "22591626",
-    "fc_phantom": "2026-11-29T09:28:46",
-    "fc_cart": "y",
-    "fc_svc": "0",
+    "fc_phantom": "2026-11-30T05:22:55",
+    "fc_off": "2026-11-30T05:22:34",
+    "fc_cart": "n",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-29T09:22:01",
     "fc_lst_seen": "2026-11-29T10:00:00",
-    "fc_gone": "2026-11-29T09:28:46",
+    "fc_gone": "2026-11-30T05:22:55",
     "alert_log": [
-      "2026-11-29T09:26:01"
+      "2026-11-29T09:26:01",
+      "2026-11-30T05:21:35"
     ]
   },
   "kd_PzNbx77pbQ": {
@@ -27473,9 +27473,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-30T05:00:00",
-    "fc_api_seen_at": "2026-11-30T05:00:00",
+    "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-11-28T15:53:03",
@@ -27534,7 +27534,7 @@
     "fc_listed_at": "2026-11-30T05:15:00",
     "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-11-30T04:37:50",
@@ -27588,7 +27588,7 @@
     "fc_listed_at": "2026-11-30T05:15:00",
     "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24178928",
     "fc_phantom": "2026-11-30T05:02:28",
@@ -27767,7 +27767,7 @@
     "first_seen": "2026-11-12T18:45:00",
     "last_seen": "2026-11-30T05:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-11-30T04:21:41",
+    "last_restock_alert": "2026-11-30T05:23:24",
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
@@ -27777,14 +27777,15 @@
     "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24961456",
-    "fc_phantom": "2026-11-30T04:47:07",
+    "fc_phantom": "2026-11-30T05:23:46",
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-11-30T04:20:44",
     "fc_lst_seen": "2026-11-30T05:15:00",
-    "fc_gone": "2026-11-30T04:47:07",
+    "fc_gone": "2026-11-30T05:23:46",
     "alert_log": [
-      "2026-11-30T04:21:41"
+      "2026-11-30T04:21:41",
+      "2026-11-30T05:23:24"
     ]
   },
   "fc_24961456": {
@@ -28767,13 +28768,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-30T05:00:00",
+    "fc_api_seen_at": "2026-11-30T05:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-30T05:13:27",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28885,6 +28885,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-11-30T05:22:34",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
