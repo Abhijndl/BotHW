@@ -10569,7 +10569,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-30T03:41:08",
+    "fc_off": "2026-11-30T03:53:27",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -13067,7 +13067,7 @@
     "fc_lst_seen": "2026-11-30T03:45:00"
   },
   "fc_24194169": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Ferrari 5 Pack Die-Cast Toy Cars With Free Wheel 1:64 Scale, Set of 5 - Red",
     "price": "₹809",
     "source": "firstcry",
@@ -13075,27 +13075,26 @@
     "first_seen": "2026-09-14T06:24:40",
     "last_seen": "2026-11-30T03:45:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-11-29T03:58:09",
+    "last_restock_alert": "2026-11-30T03:52:21",
     "last_price_alert": "2026-11-05T09:50:29",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-29T11:00:00",
-    "fc_api_seen_at": "2026-11-29T11:00:00",
+    "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "24194169",
     "fc_phantom": "2026-11-29T04:23:31",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-11-30T03:52:38",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-29T10:24:06",
     "fc_lst_seen": "2026-11-29T11:00:00",
     "last_ring": "2026-11-22T05:57:06",
-    "fc_gone": "2026-11-29T10:29:01",
     "alert_log": [
-      "2026-11-28T12:28:59",
-      "2026-11-29T02:54:09",
-      "2026-11-29T03:58:09"
+      "2026-11-29T03:58:09",
+      "2026-11-30T03:52:21"
     ]
   },
   "kd_ykL0eAKpRZ": {
@@ -14553,16 +14552,16 @@
     "tg_upd": 377047303,
     "health": {
       "mg": {
-        "ok": 1796010617
+        "ok": 1796010969
       },
       "fc_www": {
-        "ok": 1796010683
+        "ok": 1796010970
       },
       "fc_cart": {
-        "ok": 1796010682
+        "ok": 1796010970
       },
       "kd": {
-        "ok": 1796010670
+        "ok": 1796010972
       }
     }
   },
@@ -15247,7 +15246,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-30T03:41:08",
+    "fc_off": "2026-11-30T03:53:27",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -19841,7 +19840,6 @@
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-22T19:22:00",
     "fc_lst_seen": "2026-11-22T20:00:00",
     "fc_gone": "2026-11-22T15:39:41"
@@ -20964,7 +20962,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-11-30T03:41:58",
+    "fc_off": "2026-11-30T03:53:27",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -24678,7 +24676,7 @@
   "fc_24831961": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Two-Lane Ramptop Wheel Car - Yellow",
-    "price": "₹739",
+    "price": "₹738",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-two-lane-ramptop-wheel-car-yellow/24831961/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -27590,11 +27588,11 @@
     "fc_listed_at": "2026-11-30T03:45:00",
     "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "page 0",
     "fc_lst": "list",
     "fc_gid": "24178928",
     "fc_phantom": "2026-11-14T12:51:32",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-11-25T18:20:39",
     "fc_lst_seen": "2026-11-25T19:45:00",
@@ -28071,7 +28069,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-11-30T03:41:08",
+    "fc_off": "2026-11-30T03:53:27",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28750,7 +28748,7 @@
     "fc_listed_at": "2026-11-30T03:45:00",
     "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -28773,13 +28771,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-30T03:30:00",
+    "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-11-30T03:43:32",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28798,9 +28795,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-11-30T03:30:00",
+    "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -28886,12 +28883,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-11-30T03:30:00",
+    "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-11-30T03:43:32",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30427,10 +30423,11 @@
     "fc_listed_at": "2026-11-30T03:45:00",
     "fc_api_seen_at": "2026-11-30T03:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T06:09:25",
     "fc_lst_seen": "2026-11-29T09:15:00",
     "last_ring": "2026-11-29T02:52:24",
