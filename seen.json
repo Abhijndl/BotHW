@@ -122,7 +122,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-01T14:15:00",
+    "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -11617,7 +11617,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-01T14:15:00",
+    "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14561,16 +14561,16 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796135644
+        "ok": 1796136008
       },
       "fc_www": {
-        "ok": 1796135746
+        "ok": 1796136079
       },
       "fc_cart": {
-        "ok": 1796135748
+        "ok": 1796136081
       },
       "kd": {
-        "ok": 1796135748
+        "ok": 1796136058
       }
     }
   },
@@ -14891,7 +14891,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-01T14:24:09",
+    "fc_off": "2026-12-01T14:39:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15955,7 +15955,7 @@
   "fc_24473503": {
     "stock": "in_stock",
     "name": "Hot Wheels Eggshelleracer Die-Cast Toy Car - Orange",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-eggshelleracer-die-cast-toy-car-orange/24473503/product-detail",
     "first_seen": "2026-09-19T04:26:51",
@@ -16554,7 +16554,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -20976,13 +20976,13 @@
     "last_price_alert": "2026-11-04T18:05:19",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-06T13:15:00",
-    "fc_api_seen_at": "2026-12-01T14:15:00",
+    "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-01T14:26:44",
+    "fc_off": "2026-12-01T14:38:00",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -26525,7 +26525,7 @@
     "fc_listed_at": "2026-12-01T14:30:00",
     "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "22005522",
     "fc_cart": "n",
@@ -26614,7 +26614,7 @@
     "fc_listed_at": "2026-12-01T13:00:00",
     "fc_api_seen_at": "2026-12-01T14:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-11-23T11:09:30",
@@ -26628,7 +26628,7 @@
     ]
   },
   "fc_22063531": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Mercedes AMG G63 Deluxe Die Cast Toy Car - Black",
     "price": "₹509",
     "source": "firstcry",
@@ -26643,15 +26643,14 @@
     "fc_listed_at": "2026-12-01T14:30:00",
     "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-11-16T07:18:32",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-01T08:06:47",
     "fc_lst_seen": "2026-12-01T14:30:00",
-    "fc_gone": "2026-12-01T13:52:40",
     "alert_log": [
       "2026-11-30T17:29:14",
       "2026-11-30T19:48:52",
@@ -28561,7 +28560,7 @@
     "fc_listed_at": "2026-12-01T14:30:00",
     "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "cat",
     "fc_gid": "0",
     "fc_phantom": "2026-12-01T09:19:06",
@@ -28825,7 +28824,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-01T14:00:00",
+    "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_gid": "19991405",
@@ -30052,7 +30051,7 @@
     "fc_listed_at": "2026-12-01T14:30:00",
     "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-26T10:00:46",
@@ -30110,7 +30109,7 @@
     "fc_listed_at": "2026-12-01T14:30:00",
     "fc_api_seen_at": "2026-12-01T14:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "cat",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-01T05:51:28",
@@ -30170,7 +30169,7 @@
     "fc_listed_at": "2026-12-01T11:00:00",
     "fc_api_seen_at": "2026-12-01T14:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-30T16:27:38",
