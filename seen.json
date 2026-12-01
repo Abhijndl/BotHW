@@ -10573,7 +10573,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-01T01:44:14",
+    "fc_off": "2026-12-01T01:55:47",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -14557,16 +14557,16 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796089924
+        "ok": 1796090166
       },
       "fc_www": {
-        "ok": 1796089926
+        "ok": 1796090226
       },
       "fc_cart": {
-        "ok": 1796089925
+        "ok": 1796090225
       },
       "kd": {
-        "ok": 1796089928
+        "ok": 1796090224
       }
     }
   },
@@ -15255,7 +15255,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-01T01:44:14",
+    "fc_off": "2026-12-01T01:55:47",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -20976,7 +20976,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-01T01:44:14",
+    "fc_off": "2026-12-01T01:55:47",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -22164,7 +22164,7 @@
   "fc_24761947": {
     "stock": "in_stock",
     "name": "Hot Wheels Long Bloc Die Cast Free Wheel Toy Car - Teal Blue & Black",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-long-bloc-die-cast-free-wheel-toy-car-teal-blue-and-black/24761947/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22212,7 +22212,7 @@
     ]
   },
   "fc_24762155": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '88 Mitsubishi Starion Die Cast Free Wheel Toy Car - Black",
     "price": "₹165",
     "source": "firstcry",
@@ -22226,15 +22226,15 @@
     "fc_listed_at": "2026-11-30T18:00:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24761907",
     "fc_phantom": "2026-11-30T09:53:36",
-    "fc_off": "2026-12-01T01:46:43",
-    "fc_cart": "y",
-    "fc_svc": "1",
+    "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-30T16:03:32",
     "fc_lst_seen": "2026-11-30T18:00:00",
+    "fc_gone": "2026-12-01T01:55:17",
     "alert_log": [
       "2026-11-30T09:49:05"
     ]
@@ -22309,7 +22309,7 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24761907",
     "fc_phantom": "2026-11-29T11:04:56",
@@ -28088,7 +28088,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-01T01:44:14",
+    "fc_off": "2026-12-01T01:55:47",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28797,6 +28797,7 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T01:52:52",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28908,6 +28909,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-01T01:52:52",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29649,13 +29651,13 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
     "fc_new_pending": "2026-11-24T04:00:52",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-30T18:22:42",
     "fc_lst_seen": "2026-12-01T01:45:00",
     "fc_gone": "2026-11-30T23:09:12",
@@ -29707,7 +29709,7 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
@@ -29792,7 +29794,7 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-30T11:05:26",
@@ -29823,7 +29825,7 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "cat",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-30T15:27:38",
@@ -29879,9 +29881,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-30T18:30:00",
-    "fc_api_seen_at": "2026-11-30T23:30:00",
+    "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-30T10:02:31",
@@ -29910,7 +29912,7 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-30T14:25:28",
@@ -29940,11 +29942,11 @@
     "fc_listed_at": "2026-11-30T20:45:00",
     "fc_api_seen_at": "2026-11-30T23:30:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-30T09:43:49",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T18:06:50",
     "fc_lst_seen": "2026-11-30T20:00:00",
@@ -30356,7 +30358,7 @@
     ]
   },
   "fc_25045653": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels 1985 Honda Cr-X(Hw J-Imports Series) Die Cast Model -Teal",
     "price": "₹179",
     "source": "firstcry",
@@ -30371,17 +30373,16 @@
     "fc_listed_at": "2026-11-30T21:15:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-11-30T15:07:43",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_off": "2026-12-01T01:48:38",
-    "fc_cart": "n",
+    "fc_off": "2026-12-01T01:54:20",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T17:10:44",
     "fc_lst_seen": "2026-11-30T21:15:00",
-    "fc_gone": "2026-12-01T01:48:40",
     "alert_log": [
       "2026-11-30T05:01:30",
       "2026-11-30T14:23:41",
@@ -30402,9 +30403,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-30T18:45:00",
-    "fc_api_seen_at": "2026-11-30T23:30:00",
+    "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-11-30T15:27:38",
@@ -30434,7 +30435,7 @@
     "fc_listed_at": "2026-12-01T01:45:00",
     "fc_api_seen_at": "2026-12-01T01:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-11-30T10:43:04",
