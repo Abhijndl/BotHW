@@ -122,7 +122,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-01T01:45:00",
+    "fc_api_seen_at": "2026-12-01T02:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -10573,6 +10573,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T02:07:43",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -11616,7 +11617,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-01T01:45:00",
+    "fc_api_seen_at": "2026-12-01T02:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14556,16 +14557,16 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796090761
+        "ok": 1796091121
       },
       "fc_www": {
-        "ok": 1796090821
+        "ok": 1796091122
       },
       "fc_cart": {
-        "ok": 1796090821
+        "ok": 1796091122
       },
       "kd": {
-        "ok": 1796090813
+        "ok": 1796091125
       }
     }
   },
@@ -15254,6 +15255,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T02:07:43",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -20974,6 +20976,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
+    "fc_off": "2026-12-01T02:07:43",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -23159,7 +23162,7 @@
   "fc_24776070": {
     "stock": "in_stock",
     "name": "Hot Wheels Feline Lucky (92/250) Toy Car - Gold & Red/ Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-feline-lucky-92-250-toy-car-gold-and-red-black/24776070/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -28085,6 +28088,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
+    "fc_off": "2026-12-01T02:07:43",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28793,6 +28797,7 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T02:07:43",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28904,6 +28909,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-01T02:07:43",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29631,7 +29637,7 @@
     "fc_gone": "2026-11-24T04:00:48"
   },
   "fc_25052681": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Custom/Personnalise '66 Toronado Die cast car (HW Factory Fresh series) #114/250 , Gold",
     "price": "₹179",
     "source": "firstcry",
@@ -29645,15 +29651,16 @@
     "fc_listed_at": "2026-12-01T02:00:00",
     "fc_api_seen_at": "2026-12-01T02:00:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
     "fc_new_pending": "2026-11-24T04:00:52",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T18:22:42",
     "fc_lst_seen": "2026-12-01T02:00:00",
+    "fc_gone": "2026-12-01T02:10:49",
     "alert_log": [
       "2026-11-30T05:47:39"
     ]
@@ -30117,7 +30124,7 @@
     ]
   },
   "fc_25045671": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '94 Audi Avant Rs2 Die Cast Car- Yellow",
     "price": "₹179",
     "source": "firstcry",
@@ -30132,15 +30139,16 @@
     "fc_listed_at": "2026-11-30T16:15:00",
     "fc_api_seen_at": "2026-12-01T02:00:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-30T16:27:38",
     "fc_off": "2026-12-01T02:03:31",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T09:51:04",
     "fc_lst_seen": "2026-11-30T12:30:00",
+    "fc_gone": "2026-12-01T02:07:57",
     "alert_log": [
       "2026-11-30T09:50:51",
       "2026-11-30T12:04:31",
