@@ -13084,14 +13084,15 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-30T15:15:00",
-    "fc_api_seen_at": "2026-11-30T15:15:00",
+    "fc_api_seen_at": "2026-12-01T02:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "24194169",
     "fc_phantom": "2026-11-30T07:07:18",
+    "fc_off": "2026-12-01T02:22:57",
     "fc_cart": "y",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-30T14:17:05",
     "fc_lst_seen": "2026-11-30T15:15:00",
     "last_ring": "2026-11-22T05:57:06",
@@ -14556,16 +14557,16 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796091605
+        "ok": 1796091962
       },
       "fc_www": {
-        "ok": 1796091734
+        "ok": 1796092029
       },
       "fc_cart": {
-        "ok": 1796091732
+        "ok": 1796092029
       },
       "kd": {
-        "ok": 1796091708
+        "ok": 1796092028
       }
     }
   },
@@ -16317,7 +16318,7 @@
   "fc_24476003": {
     "stock": "in_stock",
     "name": "Hot Wheels 96 Chevrolet Impala SS Die Cast Toy car 242/250 - Metallic green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-96-chevrolet-impala-ss-die-cast-toy-car-242-250-metallic-green/24476003/product-detail",
     "first_seen": "2026-09-19T19:17:20",
@@ -16345,7 +16346,7 @@
   "fc_24476471": {
     "stock": "in_stock",
     "name": "Hot Wheels Mcmurtry Spirling Die Cast Car #25/250 -Dark Green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mcmurtry-spirling-die-cast-car-25-250-dark-green/24476471/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16372,7 +16373,7 @@
   "fc_24475737": {
     "stock": "in_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16521,7 +16522,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -29524,7 +29525,6 @@
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:01",
-    "fc_off": "2026-12-01T02:15:47",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T22:08:16",
@@ -29656,7 +29656,7 @@
     "fc_phantom": "2026-11-30T05:56:56",
     "fc_new_pending": "2026-11-24T04:00:52",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-30T18:22:42",
     "fc_lst_seen": "2026-12-01T02:15:00",
     "fc_gone": "2026-12-01T02:18:21",
@@ -29686,7 +29686,7 @@
     "fc_phantom": "2026-11-30T09:40:19",
     "fc_new_pending": "2026-11-24T04:00:52",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-30T09:50:38",
     "fc_lst_seen": "2026-12-01T02:15:00",
     "fc_gone": "2026-12-01T02:17:42",
@@ -29709,7 +29709,7 @@
     "fc_listed_at": "2026-12-01T02:15:00",
     "fc_api_seen_at": "2026-12-01T02:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
@@ -30330,7 +30330,7 @@
     ]
   },
   "fc_25045654": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Batmobile (Batman Series) Die Cast Model Purple",
     "price": "₹179",
     "source": "firstcry",
@@ -30344,16 +30344,17 @@
     "fc_listed_at": "2026-11-30T13:15:00",
     "fc_api_seen_at": "2026-12-01T02:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-11-30T04:26:08",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_off": "2026-12-01T02:17:36",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T12:10:42",
     "fc_lst_seen": "2026-11-30T12:30:00",
+    "fc_gone": "2026-12-01T02:27:09",
     "alert_log": [
       "2026-11-30T04:20:57"
     ]
