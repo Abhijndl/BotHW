@@ -10573,6 +10573,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T07:08:42",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -14556,23 +14557,23 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796108649
+        "ok": 1796109007
       },
       "fc_www": {
-        "ok": 1796108730
+        "ok": 1796109075
       },
       "fc_cart": {
-        "ok": 1796108731
+        "ok": 1796109074
       },
       "kd": {
-        "ok": 1796108731
+        "ok": 1796109054
       }
     }
   },
   "fc_24473502": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado Die-Cast Toy Car -Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-die-cast-toy-car-red/24473502/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -14884,7 +14885,6 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-01T06:57:48",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15254,6 +15254,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T07:08:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15947,7 +15948,7 @@
   "fc_24473503": {
     "stock": "in_stock",
     "name": "Hot Wheels Eggshelleracer Die-Cast Toy Car - Orange",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-eggshelleracer-die-cast-toy-car-orange/24473503/product-detail",
     "first_seen": "2026-09-19T04:26:51",
@@ -20973,6 +20974,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
+    "fc_off": "2026-12-01T07:08:42",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -24642,7 +24644,7 @@
   "fc_24831965": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Aqualiner Wheel Car - Green",
-    "price": "₹738",
+    "price": "₹739",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-aqualiner-wheel-car-green/24831965/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -28093,6 +28095,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
+    "fc_off": "2026-12-01T07:08:42",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28772,7 +28775,7 @@
     "fc_listed_at": "2026-12-01T07:00:00",
     "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -28795,12 +28798,13 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-01T06:45:00",
+    "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-01T07:07:50",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -28819,9 +28823,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-01T06:45:00",
+    "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -29261,7 +29265,7 @@
   "fc_24700961": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Premium Formula 1 Toy Car 2-Pack, Set of 2 1:64 Scale Die-Cast McLaren Formula 1 Racecars Featuring #81 Oscar Piastri & #4 Lando Norris - Height 2.5",
-    "price": "₹1799",
+    "price": "₹1999",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-premium-formula-1-toy-car-2-pack-set-of-2-1-64-scale-die-cast-mclaren-formula-1-racecars-featuring-81-oscar-piastri-and-4-lando-norris-heig/24700961/product-detail",
     "first_seen": "2026-11-23T06:30:00",
@@ -29271,8 +29275,8 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-01T06:15:00",
-    "fc_api_seen_at": "2026-12-01T06:15:00",
+    "fc_listed_at": "2026-12-01T07:00:00",
+    "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
     "fc_lst": "list",
@@ -30162,11 +30166,11 @@
     "fc_listed_at": "2026-12-01T07:00:00",
     "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-30T16:27:38",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-12-01T04:45:15",
     "fc_lst_seen": "2026-12-01T05:00:00",
     "fc_gone": "2026-12-01T05:05:36",
@@ -30376,7 +30380,7 @@
     ]
   },
   "fc_25045653": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels 1985 Honda Cr-X(Hw J-Imports Series) Die Cast Model -Teal",
     "price": "₹179",
     "source": "firstcry",
@@ -30391,16 +30395,15 @@
     "fc_listed_at": "2026-12-01T07:00:00",
     "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-01T06:37:50",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-01T07:04:34",
     "fc_lst_seen": "2026-12-01T07:00:00",
-    "fc_gone": "2026-12-01T06:37:50",
     "alert_log": [
       "2026-11-30T14:23:41",
       "2026-11-30T15:06:39",
@@ -30485,7 +30488,7 @@
     "fc_listed_at": "2026-12-01T07:00:00",
     "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -30564,11 +30567,11 @@
     "last_restock_alert": "2026-12-01T05:00:57",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-12-01T06:15:00",
+    "fc_listed_at": "2026-12-01T07:00:00",
     "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
-    "fc_lst": "cat",
+    "fc_live": "sold out",
+    "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-01T05:19:42",
     "fc_cart": "n",
@@ -31087,7 +31090,7 @@
     "fc_api_seen_at": "2026-12-01T07:00:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-11-27T20:46:04",
     "fc_cart": "n",
