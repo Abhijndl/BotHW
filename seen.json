@@ -14610,16 +14610,16 @@
     "tg_upd": 377047310,
     "health": {
       "mg": {
-        "ok": 1796243531
+        "ok": 1796243883
       },
       "fc_www": {
-        "ok": 1796243687
+        "ok": 1796243984
       },
       "fc_cart": {
-        "ok": 1796243676
+        "ok": 1796243985
       },
       "kd": {
-        "ok": 1796243634
+        "ok": 1796243985
       }
     }
   },
@@ -18910,7 +18910,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-02T20:05:03",
@@ -22797,7 +22797,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-02T20:04:53",
@@ -22826,7 +22826,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-02T20:04:53",
@@ -23087,16 +23087,16 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-02T17:28:55",
     "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-02T19:56:46",
     "fc_lst_seen": "2026-12-02T20:30:00",
     "last_ring": "2026-10-27T10:52:23",
-    "fc_gone": "2026-12-02T19:32:58",
+    "fc_gone": "2026-12-02T20:37:24",
     "alert_log": [
       "2026-12-02T02:08:12",
       "2026-12-02T02:56:12",
@@ -29050,6 +29050,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-02T20:38:00",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29653,7 +29654,7 @@
   "fc_25052045": {
     "stock": "in_stock",
     "name": "Hot Wheels Bully Goat Die cast car Metallic (HW Torque) #206/250 - Light Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-bully-goat-die-cast-car-metallic-hw-torque-206-250-light-blue/25052045/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -29807,7 +29808,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
@@ -29824,7 +29825,7 @@
   "fc_25052627": {
     "stock": "in_stock",
     "name": "Hot Wheels Pagani Zonda Cinque Die cast car (HW Euro series) #42/250 - Lime Green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-pagani-zonda-cinque-die-cast-car-hw-euro-series-42-250-lime-green/25052627/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -30185,7 +30186,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-26T10:00:46",
@@ -30302,7 +30303,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-02T19:12:36",
@@ -30706,7 +30707,7 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-02T17:06:10",
@@ -31010,11 +31011,11 @@
     "fc_listed_at": "2026-12-02T20:30:00",
     "fc_api_seen_at": "2026-12-02T20:30:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-02T19:25:29",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_lst_on": "2026-12-02T19:09:55",
     "fc_lst_seen": "2026-12-02T19:45:00",
     "fc_gone": "2026-12-02T19:25:29",
