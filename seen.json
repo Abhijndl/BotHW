@@ -10620,7 +10620,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-02T10:53:31",
+    "fc_off": "2026-12-02T11:05:26",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -12835,7 +12835,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-02T10:27:25",
@@ -13033,7 +13033,7 @@
   "fc_22240184": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado (100/250) Toy Car - White & Silver",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-100-250-toy-car-white-and-silver/22240184/product-detail",
     "first_seen": "2026-09-12T13:28:40",
@@ -13137,7 +13137,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24194169",
     "fc_phantom": "2026-12-01T18:14:35",
@@ -14609,16 +14609,16 @@
     "tg_upd": 377047308,
     "health": {
       "mg": {
-        "ok": 1796209223
+        "ok": 1796209572
       },
       "fc_www": {
-        "ok": 1796209300
+        "ok": 1796209593
       },
       "fc_cart": {
-        "ok": 1796209295
+        "ok": 1796209591
       },
       "kd": {
-        "ok": 1796209274
+        "ok": 1796209584
       }
     }
   },
@@ -14939,7 +14939,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-02T10:54:25",
+    "fc_off": "2026-12-02T11:06:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15310,7 +15310,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-02T10:53:31",
+    "fc_off": "2026-12-02T11:05:26",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15827,7 +15827,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473477",
     "fc_phantom": "2026-11-10T15:17:04",
@@ -16421,7 +16421,7 @@
     "fc_gid": "24476138",
     "fc_phantom": "2026-11-19T09:28:53",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T08:36:34",
     "fc_lst_seen": "2026-12-02T11:00:00",
     "fc_gone": "2026-12-01T21:24:26",
@@ -16444,7 +16444,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T05:31:23",
@@ -18910,11 +18910,11 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "24473477",
     "fc_phantom": "2026-11-30T17:09:34",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-11-30T17:05:00",
     "fc_lst_seen": "2026-11-30T18:00:00",
     "fc_gone": "2026-11-30T17:09:34",
@@ -19598,11 +19598,11 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "cat",
     "fc_gid": "22548051",
     "fc_phantom": "2026-11-29T12:12:10",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-01T12:58:27",
     "fc_lst_seen": "2026-12-01T13:15:00",
@@ -21034,7 +21034,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-02T10:53:31",
+    "fc_off": "2026-12-02T11:05:26",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -22043,7 +22043,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-11-29T04:47:29",
@@ -22369,7 +22369,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-11-29T11:04:56",
@@ -24779,7 +24779,7 @@
   "fc_24831962": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Red Planet Transport Wheel Car - Orange",
-    "price": "₹738",
+    "price": "₹739",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-red-planet-transport-wheel-car-orange/24831962/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -24802,7 +24802,7 @@
   "fc_24831961": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Two-Lane Ramptop Wheel Car - Yellow",
-    "price": "₹738",
+    "price": "₹739",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-two-lane-ramptop-wheel-car-yellow/24831961/product-detail",
     "first_seen": "2026-10-26T14:15:00",
@@ -24848,7 +24848,7 @@
   "fc_24831963": {
     "stock": "in_stock",
     "name": "Hot Wheels Super Rigs Haulzilla Wheel Car - Blue",
-    "price": "₹738",
+    "price": "₹739",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-super-rigs-haulzilla-wheel-car-blue/24831963/product-detail",
     "first_seen": "2026-10-26T14:30:00",
@@ -27591,7 +27591,7 @@
     "fc_gone": "2026-11-22T15:38:14"
   },
   "fc_24387511": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette 2005 BUGATTI VEYRON 16.4 SUPER SPORT Metal Die Cast Model Car with Display Case and Rubber Tires - Silver",
     "price": "₹809",
     "source": "firstcry",
@@ -27599,25 +27599,26 @@
     "first_seen": "2026-11-10T17:15:00",
     "last_seen": "2026-12-02T11:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-02T09:17:38",
+    "last_restock_alert": "2026-12-02T11:03:03",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T06:15:00",
-    "fc_api_seen_at": "2026-12-02T10:30:00",
+    "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-02T09:29:15",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-02T11:03:52",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-01T14:24:05",
     "fc_lst_seen": "2026-12-01T15:30:00",
-    "fc_gone": "2026-12-02T09:29:15",
     "alert_log": [
       "2026-12-01T14:34:40",
-      "2026-12-02T09:17:38"
+      "2026-12-02T09:17:38",
+      "2026-12-02T11:03:03"
     ]
   },
   "fc_24387510": {
@@ -27636,7 +27637,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-02T10:27:53",
@@ -28208,7 +28209,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-02T10:53:31",
+    "fc_off": "2026-12-02T11:05:26",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28892,7 +28893,7 @@
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "y",
     "fc_svc": "1",
@@ -28923,7 +28924,6 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-02T10:52:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "last_ring": "2026-11-22T04:06:00"
@@ -30394,7 +30394,7 @@
     "fc_listed_at": "2026-12-02T11:00:00",
     "fc_api_seen_at": "2026-12-02T11:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-01T16:57:42",
