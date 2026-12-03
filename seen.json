@@ -122,7 +122,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-03T19:15:00",
+    "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -6317,7 +6317,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T11:15:00",
-    "fc_api_seen_at": "2026-12-03T19:00:00",
+    "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -6554,7 +6554,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-02T22:15:00",
-    "fc_api_seen_at": "2026-12-03T19:00:00",
+    "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -10635,6 +10635,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-03T19:37:35",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -11678,7 +11679,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-03T19:15:00",
+    "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -12846,7 +12847,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-03T19:15:00",
+    "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -13115,7 +13116,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14625,16 +14626,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796326562
+        "ok": 1796326802
       },
       "fc_www": {
-        "ok": 1796326604
+        "ok": 1796326915
       },
       "fc_cart": {
-        "ok": 1796326605
+        "ok": 1796326916
       },
       "kd": {
-        "ok": 1796326605
+        "ok": 1796326916
       }
     }
   },
@@ -14807,7 +14808,7 @@
   "fc_24473478": {
     "stock": "in_stock",
     "name": "Hot Wheels Donut Drifter Die-Cast Toy Car - Brown",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-donut-drifter-die-cast-toy-car-brown/24473478/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15326,6 +15327,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-03T19:37:35",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15477,7 +15479,7 @@
   "fc_24473460": {
     "stock": "in_stock",
     "name": "Hot Wheels AKei Swap Die Cast Free Wheel Toy Car - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-akei-swap-die-cast-free-wheel-toy-car-blue/24473460/product-detail",
     "first_seen": "2026-09-18T04:41:22",
@@ -15832,7 +15834,7 @@
   "fc_24473477": {
     "stock": "in_stock",
     "name": "Hot Wheels Disney Mickey Mouse Die-Cast Toy Car - Red",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-disney-mickey-mouse-die-cast-toy-car-red/24473477/product-detail",
     "first_seen": "2026-09-18T17:46:15",
@@ -18511,7 +18513,7 @@
     "fc_listed_at": "2026-12-03T19:30:00",
     "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24248198",
     "fc_cart": "n",
@@ -19645,7 +19647,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-17T19:00:00",
-    "fc_api_seen_at": "2026-12-03T19:00:00",
+    "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "cat",
@@ -26200,7 +26202,7 @@
     "fc_listed_at": "2026-12-03T19:30:00",
     "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22591626",
     "fc_phantom": "2026-12-03T18:44:21",
@@ -26560,7 +26562,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-03T19:27:21",
+    "fc_off": "2026-12-03T19:39:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27005,7 +27007,7 @@
     "fc_listed_at": "2026-12-03T19:30:00",
     "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23934549",
     "fc_cart": "n",
@@ -28248,6 +28250,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
+    "fc_off": "2026-12-03T19:37:35",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28935,7 +28938,7 @@
     "fc_listed_at": "2026-12-03T19:30:00",
     "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -28990,7 +28993,7 @@
     "fc_listed_at": "2026-11-19T13:45:00",
     "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -30663,7 +30666,7 @@
     "fc_listed_at": "2026-12-03T19:30:00",
     "fc_api_seen_at": "2026-12-03T19:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
