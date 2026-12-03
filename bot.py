@@ -2401,6 +2401,10 @@ _FC_CART_PAUSE = [0.0]      # epoch until which the cart is left alone (429/403)
 # v18: while the website pauses us, a car the cart says yes to twice this many
 # seconds apart alerts without its page (its alert says the page wasn't read)
 FC_PAGELESS_S = float(os.getenv("FC_PAGELESS_S", "20"))
+# v18.3: cart units that count as a release while the page says 0, and the gap between two yeses
+FC_RELEASE_UNITS = max(0, int(os.getenv("FC_RELEASE_UNITS", "10")))
+FC_RELEASE_UNITS_TARGET = max(0, int(os.getenv("FC_RELEASE_UNITS_TARGET", "3")))
+FC_RELEASE_CONFIRM_S = float(os.getenv("FC_RELEASE_CONFIRM_S", "5"))
 _FC_CY: dict = {}           # car -> when the cart first said yes while pages couldn't be read
 _FC_CART_DEV = {}           # this run's guest device id + fingerprint headers
 _FC_CART_STATS = {"calls": 0, "cars": 0, "fail": 0}
@@ -3425,6 +3429,17 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
                 # v17.4: a fresh release — on sale for you before its page says so
                 buy = fast = True
                 n_fast += 1
+            elif (prev_fc and cs_ is not None and cs_ <= 0 and (a.get("n") or 0)
+                  >= (FC_RELEASE_UNITS_TARGET if _fc_target(p, v) else FC_RELEASE_UNITS) > 0):
+                # v18.3: batch in the cart while the page says 0 - orderable from the Shortlist
+                first = v.get("fc_hold") or ""
+                age = _hours_since(first) * 3600 if first else 1e9
+                if FC_RELEASE_CONFIRM_S <= age <= FC_CONFIRM_MAX_S:
+                    buy = fast = True
+                    n_fast += 1
+                else:
+                    buy, hold = False, True
+                    hold_at = first if age < FC_RELEASE_CONFIRM_S else time.strftime("%Y-%m-%dT%H:%M:%S")
             elif (cs_ is None and prev_fc and FC_PAGELESS_S > 0
                   and (_FC_PACE.paused() or _FC_LIVE_PAUSE[0] > now)):
                 # v18: the website is pausing us, so the page can't be read now —
@@ -5954,8 +5969,8 @@ def _line(d, extra="") -> str:
         info += f"\n🚚 cart says: delivery by {d['fc_cart_eta']}"
     if d.get("fc_fast"):
         # v17.4: a fresh release ahead of its product page
-        info += ("\n📄 just released — its page may still say Out of Stock: tap ♡, then add it "
-                 "to the cart from Favourites in your Profile")
+        info += ("\n📄 stock just landed — its page may still say Out of Stock: tap ♡ to shortlist "
+                 "it, then add it to the cart from your Shortlist")
     if d.get("fc_cart_unchecked"):
         info += "\n⚠️ FirstCry's cart couldn't be checked this time — check delivery before paying"
     if d.get("fc_page_unchecked"):
@@ -6378,8 +6393,8 @@ def _ring_wa_text(picked: list) -> str:
             bits.append(f"⚠️ only {cnt} left{where}" if cnt <= FC_LOW_STOCK else f"✅ {cnt} left{where}")
         out.append(" · ".join(x for x in bits if x))
         if d.get("fc_fast"):
-            out.append("📄 just released: if its page says Out of Stock, tap ♡ and add it to the cart "
-                       "from Favourites in your Profile")
+            out.append("📄 stock just landed: if its page says Out of Stock, tap ♡ and add it to the cart "
+                       "from your Shortlist")
         out.append(fc_fresh_link(d["url"]) if d.get("source") == "firstcry" else d.get("url", ""))
     if len(picked) > 5:
         out += ["", f"+{len(picked) - 5} more — see Telegram"]
