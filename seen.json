@@ -10629,13 +10629,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-03T20:15:00",
+    "fc_api_seen_at": "2026-12-03T20:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-03T20:24:01",
+    "fc_off": "2026-12-03T20:35:09",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -13940,7 +13940,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14042,7 +14042,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14490,7 +14490,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14626,16 +14626,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796329807
+        "ok": 1796330167
       },
       "fc_www": {
-        "ok": 1796329917
+        "ok": 1796330274
       },
       "fc_cart": {
-        "ok": 1796329920
+        "ok": 1796330275
       },
       "kd": {
-        "ok": 1796329893
+        "ok": 1796330275
       }
     }
   },
@@ -14956,6 +14956,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-03T20:33:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15320,13 +15321,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-03T20:15:00",
+    "fc_api_seen_at": "2026-12-03T20:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-03T20:24:01",
+    "fc_off": "2026-12-03T20:35:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16393,7 +16394,7 @@
   "fc_24476003": {
     "stock": "in_stock",
     "name": "Hot Wheels 96 Chevrolet Impala SS Die Cast Toy car 242/250 - Metallic green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-96-chevrolet-impala-ss-die-cast-toy-car-242-250-metallic-green/24476003/product-detail",
     "first_seen": "2026-09-19T19:17:20",
@@ -16421,7 +16422,7 @@
   "fc_24476471": {
     "stock": "in_stock",
     "name": "Hot Wheels Mcmurtry Spirling Die Cast Car #25/250 -Dark Green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mcmurtry-spirling-die-cast-car-25-250-dark-green/24476471/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16465,7 +16466,7 @@
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T05:31:23",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-03T18:24:13",
     "fc_lst_seen": "2026-12-03T20:30:00",
     "fc_gone": "2026-12-03T20:21:59",
@@ -16598,7 +16599,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -16622,7 +16623,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -17336,7 +17337,7 @@
     "fc_api_seen_at": "2026-12-03T20:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_lst": "list",
     "fc_gid": "24514779",
     "fc_cart": "y",
     "fc_svc": "1",
@@ -17455,7 +17456,7 @@
     "fc_lst_seen": "2026-12-03T20:30:00"
   },
   "fc_24514781": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Color Shifters Mighty K Toy Car - Purple",
     "price": "₹307",
     "source": "firstcry",
@@ -17463,19 +17464,24 @@
     "first_seen": "2026-09-21T06:34:27",
     "last_seen": "2026-12-03T20:30:00",
     "alerted_new": true,
-    "last_restock_alert": "",
+    "last_restock_alert": "2026-12-03T20:33:48",
     "last_price_alert": "2026-12-02T16:11:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T20:30:00",
     "fc_api_seen_at": "2026-12-03T20:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24514779",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-03T20:34:01",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
-    "fc_lst_seen": "2026-12-03T20:30:00"
+    "fc_lst_seen": "2026-12-03T20:30:00",
+    "fc_gone": "2026-12-03T20:34:01",
+    "alert_log": [
+      "2026-12-03T20:33:48"
+    ]
   },
   "fc_24514782": {
     "stock": "in_stock",
@@ -26562,7 +26568,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-03T20:21:55",
+    "fc_off": "2026-12-03T20:36:54",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28245,13 +28251,13 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-03T20:15:00",
+    "fc_api_seen_at": "2026-12-03T20:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-03T20:24:01",
+    "fc_off": "2026-12-03T20:35:09",
     "fc_cart": "y",
     "fc_svc": "1"
   },
