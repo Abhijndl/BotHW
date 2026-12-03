@@ -10634,7 +10634,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-03T12:44:14",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -11529,7 +11528,7 @@
   "fc_21497092": {
     "stock": "in_stock",
     "name": "Hot Wheels Color Reveal, Set of 2 1:64 Scale Vehicles with Surprise Reveal & Color-Change Feature - Golden White",
-    "price": "₹977",
+    "price": "₹978",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-color-reveal-set-of-2-1-64-scale-vehicles-with-surprise-reveal-and-color-change-feature-golden-white/21497092/product-detail",
     "first_seen": "2026-09-01T16:24:09",
@@ -14624,16 +14623,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796302205
+        "ok": 1796302564
       },
       "fc_www": {
-        "ok": 1796302318
+        "ok": 1796302612
       },
       "fc_cart": {
-        "ok": 1796302317
+        "ok": 1796302614
       },
       "kd": {
-        "ok": 1796302317
+        "ok": 1796302604
       }
     }
   },
@@ -15325,7 +15324,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-03T12:44:14",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16460,7 +16458,7 @@
     "fc_listed_at": "2026-12-03T12:45:00",
     "fc_api_seen_at": "2026-12-03T12:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T05:31:23",
@@ -22067,11 +22065,11 @@
     "fc_listed_at": "2026-12-03T12:45:00",
     "fc_api_seen_at": "2026-12-03T12:45:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-11-29T04:47:29",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-03T12:45:06",
     "fc_lst_seen": "2026-12-03T12:45:00",
@@ -22107,7 +22105,7 @@
   "fc_24768902": {
     "stock": "in_stock",
     "name": "Hot Wheels Deora Tooned Die Cast Free Wheel Toy Car - Maroon",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-deora-tooned-die-cast-free-wheel-toy-car-maroon/24768902/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22247,7 +22245,7 @@
   "fc_24761947": {
     "stock": "in_stock",
     "name": "Hot Wheels Long Bloc Die Cast Free Wheel Toy Car - Teal Blue & Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-long-bloc-die-cast-free-wheel-toy-car-teal-blue-and-black/24761947/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22270,7 +22268,7 @@
   "fc_24761907": {
     "stock": "in_stock",
     "name": "Hot Wheels Hako Type D Die Cast Free Wheel Toy Car - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hako-type-d-die-cast-free-wheel-toy-car-black/24761907/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22391,7 +22389,7 @@
     "fc_listed_at": "2026-12-03T12:45:00",
     "fc_api_seen_at": "2026-12-03T12:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24761907",
     "fc_phantom": "2026-11-29T11:04:56",
@@ -22781,7 +22779,7 @@
   "fc_24775986": {
     "stock": "in_stock",
     "name": "Hot Wheels Vairstrike Die-Cast Toy Car (155/250) - Maroon",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-vairstrike-die-cast-toy-car-155-250-maroon/24775986/product-detail",
     "first_seen": "2026-10-16T16:30:00",
@@ -23099,7 +23097,7 @@
     ]
   },
   "fc_24776024": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels 89 Mazda Savanna RX-7 FC3S (112/250) Toy Car - Green",
     "price": "₹165",
     "source": "firstcry",
@@ -23114,16 +23112,17 @@
     "fc_listed_at": "2026-12-03T08:00:00",
     "fc_api_seen_at": "2026-12-03T12:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-03T06:39:37",
     "fc_off": "2026-12-03T12:51:10",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-03T07:05:12",
     "fc_lst_seen": "2026-12-03T08:00:00",
     "last_ring": "2026-10-27T10:52:23",
+    "fc_gone": "2026-12-03T12:56:44",
     "alert_log": [
       "2026-12-02T17:10:19",
       "2026-12-03T04:46:11",
@@ -23251,7 +23250,7 @@
   "fc_24776070": {
     "stock": "in_stock",
     "name": "Hot Wheels Feline Lucky (92/250) Toy Car - Gold & Red/ Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-feline-lucky-92-250-toy-car-gold-and-red-black/24776070/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -28016,7 +28015,7 @@
     "fc_listed_at": "2026-12-03T12:45:00",
     "fc_api_seen_at": "2026-12-03T12:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-03T12:40:57",
@@ -28248,7 +28247,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-03T12:44:14",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28941,7 +28939,6 @@
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T11:01:02",
     "fc_lst_seen": "2026-12-02T12:00:00",
     "last_ring": "2026-12-02T11:00:21",
@@ -30669,7 +30666,6 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T06:09:25",
     "fc_lst_seen": "2026-11-29T09:15:00",
     "last_ring": "2026-11-29T02:52:24",
