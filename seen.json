@@ -10638,6 +10638,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-04T05:22:53",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -13942,7 +13943,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14001,7 +14002,7 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-30T07:15:00",
-    "fc_api_seen_at": "2026-12-04T05:00:00",
+    "fc_api_seen_at": "2026-12-04T05:15:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "cat",
@@ -14029,7 +14030,7 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-01T06:45:00",
-    "fc_api_seen_at": "2026-12-04T05:00:00",
+    "fc_api_seen_at": "2026-12-04T05:15:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14141,7 +14142,7 @@
     "last_price_alert": "2026-11-04T20:04:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T19:15:00",
-    "fc_api_seen_at": "2026-12-04T05:00:00",
+    "fc_api_seen_at": "2026-12-04T05:15:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14628,16 +14629,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796361613
+        "ok": 1796361841
       },
       "fc_www": {
-        "ok": 1796361647
+        "ok": 1796361935
       },
       "fc_cart": {
-        "ok": 1796361649
+        "ok": 1796361937
       },
       "kd": {
-        "ok": 1796361649
+        "ok": 1796361937
       }
     }
   },
@@ -15329,6 +15330,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-04T05:22:53",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -28262,6 +28264,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
+    "fc_off": "2026-12-04T05:22:53",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -29002,7 +29005,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-04T05:00:00",
+    "fc_api_seen_at": "2026-12-04T05:15:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_gid": "19991405",
@@ -29090,12 +29093,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-04T05:00:00",
+    "fc_api_seen_at": "2026-12-04T05:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-04T05:10:04",
+    "fc_off": "2026-12-04T05:25:15",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30681,6 +30684,7 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T06:09:25",
     "fc_lst_seen": "2026-11-29T09:15:00",
     "last_ring": "2026-11-29T02:52:24",
