@@ -122,7 +122,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-04T10:15:00",
+    "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -10632,13 +10632,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-04T10:15:00",
+    "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-04T10:29:18",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -11219,7 +11218,7 @@
   "fc_2224357": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel Street Power Bike - Blue",
-    "price": "₹608",
+    "price": "₹643",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-street-power-bike-blue/2224357/product-detail",
     "first_seen": "2026-09-01T13:58:45",
@@ -11682,7 +11681,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-04T10:15:00",
+    "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -12850,7 +12849,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-04T10:15:00",
+    "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -14197,7 +14196,7 @@
     "fc_listed_at": "2026-12-04T10:30:00",
     "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_cart": "n",
@@ -14629,16 +14628,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796380446
+        "ok": 1796380807
       },
       "fc_www": {
-        "ok": 1796380538
+        "ok": 1796380845
       },
       "fc_cart": {
-        "ok": 1796380539
+        "ok": 1796380846
       },
       "kd": {
-        "ok": 1796380546
+        "ok": 1796380846
       }
     }
   },
@@ -14811,7 +14810,7 @@
   "fc_24473478": {
     "stock": "in_stock",
     "name": "Hot Wheels Donut Drifter Die-Cast Toy Car - Brown",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-donut-drifter-die-cast-toy-car-brown/24473478/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15324,13 +15323,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-04T10:15:00",
+    "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-04T10:29:18",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -19940,7 +19938,7 @@
     "fc_listed_at": "2026-12-04T10:30:00",
     "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -28258,13 +28256,12 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-04T10:15:00",
+    "fc_api_seen_at": "2026-12-04T10:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-04T10:29:18",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -29098,6 +29095,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-04T10:37:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -31441,7 +31439,7 @@
     "last_price_alert": ""
   },
   "kd_6nNVK6JLYk": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "MINI GT TOYOTA VELLFIRE 40 KUHL GOLD METALLIC [Box]",
     "price": "₹1399",
     "source": "karzdolls",
