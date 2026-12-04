@@ -3612,7 +3612,7 @@
   "fc_23351188": {
     "stock": "in_stock",
     "name": "Hot Wheels 131/250 Fiat Beast of Turn Die Cat Free Wheel Toy Car- Red",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-131-250-fiat-beast-of-turn-die-cat-free-wheel-toy-car-red/23351188/product-detail",
     "first_seen": "2026-07-20T08:21:54",
@@ -14630,16 +14630,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796415605
+        "ok": 1796415846
       },
       "fc_www": {
-        "ok": 1796415646
+        "ok": 1796415935
       },
       "fc_cart": {
-        "ok": 1796415648
+        "ok": 1796415945
       },
       "kd": {
-        "ok": 1796415648
+        "ok": 1796415935
       }
     }
   },
@@ -14960,6 +14960,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-04T20:21:28",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -17351,7 +17352,7 @@
   "fc_24514786": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Color Shifters Futurismo Toy Car - Pink",
-    "price": "₹399",
+    "price": "₹295",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-color-shifters-futurismo-toy-car-pink/24514786/product-detail",
     "first_seen": "2026-09-21T06:34:27",
@@ -17363,7 +17364,7 @@
     "fc_listed_at": "2026-12-04T20:15:00",
     "fc_api_seen_at": "2026-12-04T20:15:00",
     "fc_trusted": true,
-    "fc_live": "unlisted",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "24514779",
     "fc_phantom": "2026-12-04T20:01:45",
@@ -17371,8 +17372,7 @@
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-04T15:45:00",
-    "fc_hold": "2026-12-04T20:20:45",
-    "fc_gone": "2026-12-04T20:11:43",
+    "fc_gone": "2026-12-04T20:21:28",
     "alert_log": [
       "2026-12-04T19:32:42"
     ]
@@ -26580,6 +26580,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-04T20:21:28",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29102,6 +29103,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-04T20:22:50",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
