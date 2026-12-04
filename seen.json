@@ -122,7 +122,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-04T17:15:00",
+    "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -3256,7 +3256,7 @@
     "hm_verified_at": "2026-09-17T09:05:47"
   },
   "fc_22485428": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Batman Themed 1:64 Scale Die-Cast Toy Cars Pack of 5 - Multicolor",
     "price": "₹809",
     "source": "firstcry",
@@ -3270,13 +3270,14 @@
     "fc_listed_at": "2026-12-04T17:30:00",
     "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22485428",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-02T15:02:30",
     "fc_lst_seen": "2026-12-04T17:30:00",
+    "fc_gone": "2026-12-04T17:38:45",
     "alert_log": [
       "2026-12-03T07:16:06"
     ]
@@ -10632,13 +10633,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-04T17:15:00",
+    "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-04T17:28:48",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -11682,7 +11682,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-04T17:15:00",
+    "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -12850,7 +12850,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-04T17:15:00",
+    "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -14629,16 +14629,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796405656
+        "ok": 1796406003
       },
       "fc_www": {
-        "ok": 1796405745
+        "ok": 1796406044
       },
       "fc_cart": {
-        "ok": 1796405746
+        "ok": 1796406045
       },
       "kd": {
-        "ok": 1796405747
+        "ok": 1796406045
       }
     }
   },
@@ -14959,6 +14959,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-04T17:36:21",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15323,13 +15324,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-04T17:15:00",
+    "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-04T17:28:48",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -26574,6 +26574,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-04T17:36:21",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28256,13 +28257,12 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-04T17:15:00",
+    "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-04T17:28:48",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -28950,7 +28950,7 @@
     "fc_listed_at": "2026-12-04T17:30:00",
     "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -29005,7 +29005,7 @@
     "fc_listed_at": "2026-11-19T13:45:00",
     "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -29096,6 +29096,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-04T17:37:54",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29959,7 +29960,7 @@
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30677,7 +30678,7 @@
     "fc_listed_at": "2026-12-04T17:30:00",
     "fc_api_seen_at": "2026-12-04T17:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
