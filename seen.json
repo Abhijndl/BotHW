@@ -10638,7 +10638,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-04T15:40:45",
+    "fc_off": "2026-12-04T15:53:40",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -14002,7 +14002,7 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-30T07:15:00",
-    "fc_api_seen_at": "2026-12-04T15:30:00",
+    "fc_api_seen_at": "2026-12-04T15:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "cat",
@@ -14030,7 +14030,7 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-01T06:45:00",
-    "fc_api_seen_at": "2026-12-04T15:30:00",
+    "fc_api_seen_at": "2026-12-04T15:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14142,7 +14142,7 @@
     "last_price_alert": "2026-11-04T20:04:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T19:15:00",
-    "fc_api_seen_at": "2026-12-04T15:30:00",
+    "fc_api_seen_at": "2026-12-04T15:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14629,16 +14629,16 @@
     "tg_upd": 377047312,
     "health": {
       "mg": {
-        "ok": 1796399408
+        "ok": 1796399646
       },
       "fc_www": {
-        "ok": 1796399444
+        "ok": 1796399738
       },
       "fc_cart": {
-        "ok": 1796399445
+        "ok": 1796399739
       },
       "kd": {
-        "ok": 1796399445
+        "ok": 1796399739
       }
     }
   },
@@ -14959,6 +14959,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-04T15:51:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15329,7 +15330,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-04T15:40:45",
+    "fc_off": "2026-12-04T15:53:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -17362,7 +17363,7 @@
     "fc_listed_at": "2026-12-04T15:45:00",
     "fc_api_seen_at": "2026-12-04T15:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24514779",
     "fc_cart": "n",
@@ -23151,7 +23152,7 @@
   "fc_24776089": {
     "stock": "in_stock",
     "name": "Hot Wheels Time shifter (109/250) Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-time-shifter-109-250-toy-car-yellow/24776089/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -24115,7 +24116,7 @@
   "fc_24783697": {
     "stock": "in_stock",
     "name": "Hot Wheel RIDGE CREST GT (246/250) Toy Car - GREEN",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheel-ridge-crest-gt-246-250-toy-car-green/24783697/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -26574,6 +26575,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-04T15:51:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28262,7 +28264,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-04T15:40:45",
+    "fc_off": "2026-12-04T15:53:40",
     "fc_cart": "y",
     "fc_svc": "1"
   },
@@ -29003,7 +29005,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-04T15:30:00",
+    "fc_api_seen_at": "2026-12-04T15:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_gid": "19991405",
@@ -29096,6 +29098,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-04T15:52:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
