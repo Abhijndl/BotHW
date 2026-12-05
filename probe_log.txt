@@ -1,14 +1,11 @@
-[   0.2s] [NEW] apikey only: 530 0.2s len=17 range=None server=cloudflare cf=None sb=None
-[   0.2s]       body: error code: 1016
-
-[   0.2s] [NEW] apikey+bearer: 530 0.0s len=17 range=None server=cloudflare cf=None sb=None
-[   0.2s]       body: error code: 1016
-
-[   0.2s] [NEW] watermark: 530 0.05s :: error code: 1016
-
-[   0.3s] [NEW] old ids lookup: 530 :: error code: 1016
-
-[   0.3s] [NEW] watermark again 0: 530 0.04s
-[   0.3s] [NEW] watermark again 1: 530 0.03s
-[   0.4s] [NEW] watermark again 2: 530 0.04s
-[   0.4s] done
+[   0.4s] [https://www.scentoria.co.in] /cart/68310783525118:1 -> 301 Location=https://scentoria.co.in/cart/68310783525118:1?cart_link_id=aviUFIuZ
+[   3.5s]    followed -> 200 final=https://scentoria.co.in/ title='Scentoria\n' 3rd-party checkout hints=['simpl']
+[   3.9s] [https://www.scentira.in] /cart/44658589106254:1 -> 301 Location=https://scentira.in/cart/44658589106254:1?cart_link_id=chnQBS2K
+[   8.0s]    followed -> 200 final=https://scentira.in/ title='Scentira: Buy Best Perfumes &amp; Decants Online In India For Men &amp; Women' 3rd-party checkout hints=['gokwik', 'shiprocket', 'razorpay', 'simpl', 'breeze']
+[   8.7s] [https://www.sillageperfumes.in] /cart/52058028998912:1 -> 302 Location=https://www.sillageperfumes.in/checkouts/cn/hWNJvHpD1N68qWTAzxziTF5U/en-in?_r=AQABlyJO8rhTR-JPYqYTCBsMBx5IEiARLRMD0CqSVLZ7ciq5itw4&cart_link_id=OeeOdETj
+[  11.3s]    followed -> 200 final=https://www.sillageperfumes.in/ title='\n      Luxury Perfumes, Decants &amp; Niche Fragrances | Sillage Perfumes\n' 3rd-party checkout hints=['razorpay', 'magic checkout']
+[  12.1s] [https://sniff.co.in] /cart/68359447544118:1 -> 302 Location=https://sniff.co.in/checkouts/cn/hWNJvHpYfhfakrArJcvX0lxI/en-us?_r=AQABXCaNT-sXEkShkiRxneKsxXP6f6jBVyf3bZPhQddz7FnHlo1Q&cart_link_id=MZs4pHtU
+[  15.0s]    followed -> 200 final=https://sniff.co.in/ title='Sniff | Discover Our Exquisite Perfume Collection\n' 3rd-party checkout hints=['razorpay']
+[  15.6s] [https://www.fragranceheaven.in] /cart/55124057129278:1 -> 302 Location=https://www.fragranceheaven.in/checkouts/cn/hWNJvHpwdjOmUrnYbFEx0S5o/en-in?_r=AQABTxTSZ9I1mGTg8Fh_w4vMGyjUhrU4-KySFx07qpi-wybyYAQF&cart_link_id=niGTaE1t
+[  18.5s]    followed -> 200 final=https://www.fragranceheaven.in/ title='Fragrance Heaven' 3rd-party checkout hints=['shiprocket', 'simpl']
+[  18.5s] done
