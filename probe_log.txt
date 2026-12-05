@@ -1,9 +1,30 @@
-[   0.0s] [DNS] seoqlgtbygddyehugjwv.supabase.co FAILED [Errno -2] Name or service not known
-[   0.1s] [DNS] minifygram.com ['185.158.133.1']
-[   0.1s] [DNS] www.minifygram.com ['185.158.133.1']
-[   1.2s] [HOME] 200 final=https://minifygram.com/ len=88016 server=cloudflare powered=None
-[   1.2s] [HOME] head: <!DOCTYPE html><html lang="en" class="dark"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="preload" as="image" href="/assets/frame-06-DOQDJPtW.jpg" fetchPriority="high"/><link rel="preload" as="image" href="/__l5e/assets-v1/8ea2d284-dc8d-4f50-a833-3ee210351964/lucky-draw.webp"/><link rel="preload" as="image" href="/__l5e/assets-v1/b388978a-4c80-4a51-9b61-a9a73f41e436/ferrari-tt.jpeg"/><link rel="preload" as="image" href="/__l5e/assets-v1/36cfc39d-79f4-4a32-9724-895f868fa5f9/inno64.jpeg"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Bebas+Neue&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono
-[   1.2s] [HOME] 20 js assets: ['https://minifygram.com/__l5e/events.1851fa895e86309c.js', 'https://minifygram.com/assets/Footer-B5uQSRtC.js', 'https://minifygram.com/assets/button-D8GtO2mq.js', 'https://minifygram.com/assets/external-link-Cmq6UMLR.js', 'https://minifygram.com/assets/index-CtaKJd1-.js', 'https://minifygram.com/assets/index-D8F_QH0g.js', 'https://minifygram.com/assets/inno64.asset-DiXTPY-b.js', 'https://minifygram.com/assets/label-DzgtsXh8.js', 'https://minifygram.com/assets/lock-WbkYvAT-.js', 'https://minifygram.com/assets/map-pin-B5sTjBew.js', 'https://minifygram.com/assets/orders.functions-CYMcvxYH.js', 'https://minifygram.com/assets/passes-C31o5dov.js', 'https://minifygram.com/assets/pin-DwFu6kXF.js', 'https://minifygram.com/assets/radio-CHYFQ8OX.js', 'https://minifygram.com/assets/razorpay-checkout-CPMb0yQI.js', 'https://minifygram.com/assets/sanitize-html-CUas-jWp.js', 'https://minifygram.com/assets/ticket-CNFfflCd.js', 'https://minifygram.com/assets/triangle-alert-XQ5Wn1so.js', 'https://minifygram.com/assets/useRecentlyViewed-B657o2EL.js', 'https://minifygram.com/assets/useServerFn-BqqcfoTU.js']
-[   7.2s] [FOUND] supabase hosts: []
-[   7.2s] [FOUND] api-ish: []
-[   7.2s] done
+[   1.4s] [HOME] count '__TSR': 1
+[   1.4s] [HOME] count '$_TSR': 4
+[   1.4s] [HOME] count 'dehydrated': 0
+[   1.4s] [HOME] count '__staticRouter': 0
+[   1.4s] [HOME] count 'price_inr': 0
+[   1.4s] [HOME] count 'product_skus': 0
+[   1.4s] [HOME] count 'available': 1
+[   1.4s] [HOME] count 'slug': 0
+[   1.4s] [HOME] count 'supabase': 0
+[   1.4s] [HOME] count '_serverFn': 0
+[   1.4s] [HOME] count 'serverFn': 0
+[   1.4s] [HOME] count 'createServerFn': 0
+[   1.4s] [HOME] count '/api/': 0
+[   1.4s] [HOME] count 'hot-wheels': 1
+[   1.4s] [HOME] count 'Hot Wheels': 12
+[   1.4s] [HOME] links: ['/__l5e/assets-v1/36cfc39d-79f4-4a32-9724-895f868fa5f9/inno64.jpeg', '/__l5e/assets-v1/8ea2d284-dc8d-4f50-a833-3ee210351964/lucky-draw.webp', '/__l5e/assets-v1/b388978a-4c80-4a51-9b61-a9a73f41e436/ferrari-tt.jpeg', '/assets/Footer-B5uQSRtC.js', '/assets/button-D8GtO2mq.js', '/assets/external-link-Cmq6UMLR.js', '/assets/frame-06-DOQDJPtW.jpg', '/assets/index-CtaKJd1-.js', '/assets/index-D8F_QH0g.js', '/assets/inno64.asset-DiXTPY-b.js', '/assets/label-DzgtsXh8.js', '/assets/lock-WbkYvAT-.js', '/assets/map-pin-B5sTjBew.js', '/assets/orders.functions-CYMcvxYH.js', '/assets/passes-C31o5dov.js', '/assets/pin-DwFu6kXF.js', '/assets/radio-CHYFQ8OX.js', '/assets/razorpay-checkout-CPMb0yQI.js', '/assets/sanitize-html-CUas-jWp.js', '/assets/styles-BXXQ_-nq.css', '/assets/ticket-CNFfflCd.js', '/assets/triangle-alert-XQ5Wn1so.js', '/assets/useRecentlyViewed-B657o2EL.js', '/assets/useServerFn-BqqcfoTU.js', '/brand/ar-box', '/brand/hot-wheels', '/brand/inno64', '/brand/kaido-house', '/brand/mini-gt', '/brand/poprace', '/brand/tarmac-works', '/brand/trendshobby', '/brands', '/category/3d-prints', '/category/all', '/category/anime-figures', '/category/diecast', '/category/funko-pops', '/category/keychains', '/favicon.png', '/info/about', '/info/careers', '/info/contact', '/info/preorders', '/info/press', '/info/privacy', '/info/returns', '/info/shipping', '/news', '/news/minify-event', '/product/ferrari-f40-rosso', '/product/lamborghini-countach-25th', '/product/porsche-911-gt3-rs', '/product/toyota-supra-mk4-orange', '/terms']
+[   7.9s] [JS] 20 files
+[   7.9s] [JS] index-CtaKJd1-.js len=766370
+[   7.9s]        m(JSON.parse(f.value),s,d),sS(d)}}catch(f){o(f),console.error("Stream processing error:",f)}finally{n.releaseLock()}})(),await aS(u),l}function ur(t){const e="/_serverFn/"+t;return Object.assign((...o)=>{const l=Gm()?.serverFns?.fetch;return rO(e,o,l??fetch)},{url:e,serverFnMeta:{id:t},[om]:!0})}var oO={key:"$TSS/serverfn",test
+[   7.9s]        tch)},{url:e,serverFnMeta:{id:t},[om]:!0})}var oO={key:"$TSS/serverfn",test:t=>typeof t!="function"||!(om in t)?!1:!!t[om],toSerializable:({serverFnMeta:t})=>({functionId:t.id}),fromSerializable:({functionId:t})=>ur(t)},Du=C.use,cS=C.useLayoutEffect;function lO({promise:t}){if(Du)return Du(t);const e=YC(t);if(e[rr].status==="pen
+[   7.9s]        :!0})}var oO={key:"$TSS/serverfn",test:t=>typeof t!="function"||!(om in t)?!1:!!t[om],toSerializable:({serverFnMeta:t})=>({functionId:t.id}),fromSerializable:({functionId:t})=>ur(t)},Du=C.use,cS=C.useLayoutEffect;function lO({promise:t}){if(Du)return Du(t);const e=YC(t);if(e[rr].status==="pending")throw e;if(e[rr].status==="erro
+[   8.5s] [PAGE] /shop: 404 len=4886 price_inr=0 available=0 slug=0 TSR=4 soldout=0
+[   9.5s] [PAGE] /products: 404 len=4886 price_inr=0 available=0 slug=0 TSR=4 soldout=0
+[  10.3s] [PAGE] /collections: 404 len=4886 price_inr=0 available=0 slug=0 TSR=4 soldout=0
+[  12.4s] [PAGE] /category/diecast: 200 len=20637 price_inr=0 available=0 slug=4 TSR=5 soldout=0
+[  37.5s] [PAGE] /brand/hot-wheels: 0 len=42 price_inr=0 available=0 slug=0 TSR=0 soldout=0
+[  37.9s] [PAGE] /search?q=hot%20wheels: 404 len=4886 price_inr=0 available=0 slug=0 TSR=4 soldout=0
+[  62.9s] [PAGE] /product/hw-mainline-4-card-display-stand: 0 len=42 price_inr=0 available=0 slug=0 TSR=0 soldout=0
+[  87.9s] [PAGE] /product/2016-ford-gt-race: 0 len=42 price_inr=0 available=0 slug=0 TSR=0 soldout=0
+[  87.9s] done
