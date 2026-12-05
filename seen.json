@@ -126,7 +126,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-05T19:45:00",
+    "fc_api_seen_at": "2026-12-05T20:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -10654,13 +10654,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-05T19:45:00",
+    "fc_api_seen_at": "2026-12-05T20:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-05T19:56:15",
+    "fc_off": "2026-12-05T20:08:43",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -11729,7 +11729,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-05T19:45:00",
+    "fc_api_seen_at": "2026-12-05T20:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -14725,16 +14725,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796501045
+        "ok": 1796501407
       },
       "fc_www": {
-        "ok": 1796501144
+        "ok": 1796501447
       },
       "fc_cart": {
-        "ok": 1796501145
+        "ok": 1796501448
       },
       "kd": {
-        "ok": 1796501145
+        "ok": 1796501448
       }
     }
   },
@@ -15067,7 +15067,6 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-05T19:57:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15435,13 +15434,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-05T19:45:00",
+    "fc_api_seen_at": "2026-12-05T20:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-05T19:56:15",
+    "fc_off": "2026-12-05T20:08:43",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -24298,7 +24297,7 @@
   "fc_24783698": {
     "stock": "in_stock",
     "name": "Hot Wheels Duck N Roll Toy Car - PInk",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-duck-n-roll-toy-car-pink/24783698/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -24350,7 +24349,7 @@
   "fc_24783758": {
     "stock": "in_stock",
     "name": "Hot Wheels Chop N Bloc (182/250) Toy Car - Red/White",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-chop-n-bloc-182-250-toy-car-red-white/24783758/product-detail",
     "first_seen": "2026-10-21T15:30:00",
@@ -26818,7 +26817,6 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-05T19:57:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29289,6 +29287,7 @@
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T11:01:02",
     "fc_lst_seen": "2026-12-02T12:00:00",
     "last_ring": "2026-12-02T11:00:21",
@@ -29342,7 +29341,7 @@
     "fc_listed_at": "2026-11-19T13:45:00",
     "fc_api_seen_at": "2026-12-05T20:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -31026,10 +31025,11 @@
     "fc_listed_at": "2026-12-05T20:00:00",
     "fc_api_seen_at": "2026-12-05T20:00:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T06:09:25",
     "fc_lst_seen": "2026-11-29T09:15:00",
     "last_ring": "2026-11-29T02:52:24",
