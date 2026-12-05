@@ -139,7 +139,9 @@ SALE_SKIP = re.compile(r"^cs-|exclud|eligible", re.I)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
 _dest = []
+_dest_at = [0.0]
 _last_send = [0.0]
+_last_err = [None]
 _pushed = [None]
 _outbox = []
 _can_push = [True]
@@ -733,22 +735,46 @@ def tag():
     return hashlib.sha256(TOKEN.encode()).hexdigest()[:12]
 
 
+def shaky(r):
+    return r.get("error_code") in (0, 429) or (r.get("error_code") or 0) >= 500
+
+
 def resolve(st):
     if TOKEN:
         st["why"] = "start"
         cands = [c for c in (CHAT, unseal(st.get("chat")), HW_CHAT if re.fullmatch(r"\d+", HW_CHAT) else "") if c]
+        hiccup, r = None, {}
         for c in dict.fromkeys(cands):
-            r = tg(TOKEN, "getChat", {"chat_id": c})
+            for wait in (0, 2, 5):            # a Telegram hiccup isn't a reason to switch bots
+                if wait:
+                    time.sleep(wait)
+                r = tg(TOKEN, "getChat", {"chat_id": c})
+                if r.get("ok") or not shaky(r):
+                    break
             if r.get("ok"):
+                st["good"] = seal(c)
                 return TOKEN, c, True
             if r.get("error_code") == 401:
                 st["why"] = "token"
                 break
+            if shaky(r):
+                hiccup = hiccup or r
         else:
             c, err = linked_chat(st)
             if c:
+                st["good"] = seal(c)
                 return TOKEN, c, True
-        log("the perfume bot can't reach you yet; using the Hot Wheels bot")
+            good = unseal(st.get("good")) or (cands[0] if cands and st.get("hello") == tag() else None)
+            if hiccup and good:
+                st["why"] = "net"
+                log(f"couldn't check the perfume bot ({hiccup.get('error_code')}: "
+                    f"{str(hiccup.get('description', ''))[:60]}); sending with it anyway")
+                return TOKEN, good, True
+            if hiccup:
+                st["why"] = "net"
+        r = hiccup or r
+        log(f"the perfume bot can't reach you yet ({r.get('error_code')}: "
+            f"{str(r.get('description', ''))[:60]}); using the Hot Wheels bot")
     return HW_TOKEN, HW_CHAT, False
 
 
@@ -756,7 +782,7 @@ def raw_send(token, chat, text, preview):
     if not token or not chat:
         log("no Telegram bot to send with: " + text.replace("\n", " | ")[:200])
         return False
-    for attempt in range(2):
+    for attempt in range(3):
         wait = _last_send[0] + SEND_GAP - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -764,17 +790,24 @@ def raw_send(token, chat, text, preview):
                                       "disable_web_page_preview": "false" if preview else "true"})
         _last_send[0] = time.time()
         retry = (r.get("parameters") or {}).get("retry_after")
-        if r.get("ok") or r.get("error_code") != 429 or not isinstance(retry, int) or retry > 30:
+        if r.get("ok") or attempt == 2:
             break
-        time.sleep(retry)
+        if r.get("error_code") == 429 and isinstance(retry, int) and retry <= 30:
+            time.sleep(retry)
+        elif shaky(r) and r.get("error_code") != 429:
+            time.sleep(3)                     # network blip: one more go
+        else:
+            break
+    _last_err[0] = None if r.get("ok") else r.get("error_code")
     if not r.get("ok"):
         log(f"Telegram refused a message ({r.get('error_code')}: {r.get('description', '')[:80]})")
     return bool(r.get("ok"))
 
 
 def ensure_dest(st):
-    if not _dest:
-        _dest.append(resolve(st))
+    if not _dest or (not _dest[0][2] and st.get("why") == "net" and time.time() - _dest_at[0] >= 300):
+        _dest[:] = [resolve(st)]              # after a hiccup, look again every 5 minutes
+        _dest_at[0] = time.time()
     return _dest[0]
 
 
@@ -783,7 +816,8 @@ def send(st, text, preview=False):
     if raw_send(token, chat, text, preview):
         return True
     if mine:
-        _dest[0] = (HW_TOKEN, HW_CHAT, False)
+        if _last_err[0] in (400, 401, 403):
+            _dest[0] = (HW_TOKEN, HW_CHAT, False)
         return raw_send(HW_TOKEN, HW_CHAT, text, preview)
     return False
 
@@ -825,7 +859,8 @@ def greet(st):
     elif added:
         text = ["🧴 Perfume watcher now also covers:"] + summary(st, added) + [tail] + later
     else:
-        if not mine and TOKEN and time.time() - st.get("nudge", 0) >= NUDGE_EVERY:
+        if (not mine and TOKEN and st.get("why") in ("start", "token")
+                and time.time() - st.get("nudge", 0) >= NUDGE_EVERY):
             st["nudge"] = time.time()
             why = ("Telegram didn't accept the PERFUME_BOT_TOKEN secret; copy the token from @BotFather again"
                    if st.get("why") == "token" else "Open it in Telegram and tap Start")
