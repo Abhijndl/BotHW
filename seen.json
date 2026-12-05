@@ -10654,13 +10654,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-05T14:15:00",
+    "fc_api_seen_at": "2026-12-05T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-05T14:20:41",
+    "fc_off": "2026-12-05T14:32:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14725,16 +14725,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796481003
+        "ok": 1796481247
       },
       "fc_www": {
-        "ok": 1796481039
+        "ok": 1796481341
       },
       "fc_cart": {
-        "ok": 1796481041
+        "ok": 1796481342
       },
       "kd": {
-        "ok": 1796481041
+        "ok": 1796481334
       }
     }
   },
@@ -15435,13 +15435,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-05T14:15:00",
+    "fc_api_seen_at": "2026-12-05T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-05T14:20:41",
+    "fc_off": "2026-12-05T14:32:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -24298,7 +24298,7 @@
   "fc_24783698": {
     "stock": "in_stock",
     "name": "Hot Wheels Duck N Roll Toy Car - PInk",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-duck-n-roll-toy-car-pink/24783698/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -29428,11 +29428,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-05T14:15:00",
+    "fc_api_seen_at": "2026-12-05T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-05T14:31:28",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
