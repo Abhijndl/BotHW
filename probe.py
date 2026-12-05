@@ -1,35 +1,79 @@
 #!/usr/bin/env python3
-"""Probe #89: the new Hot Wheels case on FirstCry (24 Nov) - can it reach 248001, and which pincodes can it reach?"""
-import json, os, sys, time
+"""Probe #90: where Minifygram's data lives now (the old Supabase host stopped resolving on 5 Dec)."""
+import base64, gzip, json, re, socket, time, urllib.error, urllib.request
+from urllib.parse import urljoin
 
-os.environ.setdefault("FC_PINCODE", "248001")
-os.environ["FC_WWW_RATE"] = "1.5"
-sys.path.insert(0, ".")
-import bot_now as B
+T0 = time.time()
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
-CARS = {"25045161": "Skyline GT-R BNR34 (J-Imports, black)", "25045673": "Porsche 908-3 Gulf",
-        "25045680": "Porsche 911 Turbo Cabriolet", "25045641": "Toyota AE86 Trueno", "25045647": "Mazda RX-7",
-        "25045653": "1985 Honda CR-X", "25045466": "Mercedes CLA (alerted)", "25045658": "Mazda RX-3 (alerted)"}
-PINS = {"248001": "Dehradun", "249401": "Haridwar", "247001": "Saharanpur", "110001": "Delhi", "122001": "Gurgaon",
-        "201301": "Noida", "160017": "Chandigarh", "302001": "Jaipur", "400001": "Mumbai", "411001": "Pune",
-        "560001": "Bengaluru", "500001": "Hyderabad", "600001": "Chennai", "700001": "Kolkata", "226001": "Lucknow"}
-ids = list(CARS)
-t0 = time.time()
-print(time.strftime("%H:%M:%S UTC", time.gmtime()), flush=True)
-page = B.fc_page("25045161")
-print("[PAGE] Skyline page read:", json.dumps({k: {kk: vv for kk, vv in (v or {}).items() if kk in ("cs", "svc", "isv", "name", "price")}
-                                              for k, v in (page or {}).items()})[:1500], flush=True)
-for pid in ("25045673", "25045680", "25045641"):
-    pg = B.fc_page(pid)
-    print(f"[PAGE] {CARS[pid]}:", json.dumps({k: {kk: vv for kk, vv in (v or {}).items() if kk in ("cs", "svc", "isv")}
-                                              for k, v in (pg or {}).items() if k in CARS}), flush=True)
-for pin, city in PINS.items():
-    svc = B.fc_delivery(ids, pin)
-    cnt = B.fc_delivery_count(ids, pin)
-    cart = B.fc_cart_check(ids, pin) or {}
-    row = []
-    for pid, name in CARS.items():
-        c = cart.get(pid) or {}
-        row.append(f"{name.split(' (')[0][:18]}: svc={svc.get(pid)} units={cnt.get(pid)} cart={'Y' if c.get('ok') else 'n'}{'' if c.get('n') is None else '/' + str(c.get('n'))}")
-    print(f"[PIN] {pin} {city}: " + " | ".join(row), flush=True)
-print(f"done in {time.time() - t0:.0f}s", flush=True)
+
+def log(*a):
+    print(f"[{time.time() - T0:6.1f}s]", *a, flush=True)
+
+
+def get(url, headers=None, timeout=25):
+    h = {"User-Agent": UA, "Accept": "*/*", "Accept-Encoding": "gzip"}
+    h.update(headers or {})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+            b, hd, code, final = r.read(), dict(r.headers), r.status, r.geturl()
+    except urllib.error.HTTPError as e:
+        b, hd, code, final = e.read() or b"", dict(e.headers or {}), e.code, url
+    except Exception as e:
+        return 0, f"{type(e).__name__}: {e}", {}, url
+    if "gzip" in (hd.get("Content-Encoding") or "").lower():
+        try:
+            b = gzip.decompress(b)
+        except Exception:
+            pass
+    return code, b.decode("utf-8", "replace"), hd, final
+
+
+def jwt_payload(t):
+    try:
+        p = t.split(".")[1]
+        return json.loads(base64.urlsafe_b64decode(p + "=" * (-len(p) % 4)))
+    except Exception:
+        return None
+
+
+for host in ("seoqlgtbygddyehugjwv.supabase.co", "minifygram.com", "www.minifygram.com"):
+    try:
+        log("[DNS]", host, socket.gethostbyname_ex(host)[2])
+    except Exception as e:
+        log("[DNS]", host, "FAILED", e)
+
+code, html, hd, final = get("https://minifygram.com/")
+log(f"[HOME] {code} final={final} len={len(html)} server={hd.get('Server')} powered={hd.get('X-Powered-By')}")
+log("[HOME] head:", re.sub(r"\s+", " ", html[:800]))
+assets = sorted(set(urljoin(final, a) for a in re.findall(r'(?:src|href)="([^"]+\.(?:js|mjs))"', html)))
+log(f"[HOME] {len(assets)} js assets:", assets[:20])
+texts = [("home", html)]
+for a in assets[:25]:
+    c, t, _, _ = get(a)
+    texts.append((a, t))
+    # follow dynamic imports one level
+    for m in re.findall(r'["\'](/assets/[^"\']+\.js)["\']', t)[:15]:
+        u = urljoin(final, m)
+        if u not in assets:
+            c2, t2, _, _ = get(u)
+            texts.append((u, t2))
+hosts, keys, apis = set(), set(), set()
+for src, t in texts:
+    hosts |= set(re.findall(r'https://[a-z0-9]{20}\.supabase\.co', t))
+    hosts |= set(re.findall(r'https://[a-z0-9.\-]+\.supabase\.(?:co|in|net)', t))
+    for m in re.findall(r'(eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{20,})', t):
+        keys.add(m)
+    apis |= set(re.findall(r'https://(?:api|backend|data|db)\.[a-z0-9.\-]+', t))
+    apis |= set(u for u in re.findall(r'https://[a-z0-9.\-]+/(?:rest/v1|functions/v1|graphql|api/v\d)', t))
+log("[FOUND] supabase hosts:", sorted(hosts))
+log("[FOUND] api-ish:", sorted(apis)[:20])
+for k in keys:
+    log("[FOUND] jwt:", k[:24] + "...", jwt_payload(k))
+for h in sorted(hosts):
+    for k in [k for k in keys if (jwt_payload(k) or {}).get("role") == "anon"][:2]:
+        q = (f"{h}/rest/v1/products?select=id,slug,name,brand,category,price_inr,is_active,"
+             f"product_skus!product_skus_product_id_fkey(available)&limit=3")
+        c, t, hd2, _ = get(q, {"apikey": k, "Authorization": f"Bearer {k}", "Accept": "application/json"})
+        log(f"[TRY] {h} key ref={(jwt_payload(k) or {}).get('ref')}: {c} :: {t[:600]}")
+log("done")
