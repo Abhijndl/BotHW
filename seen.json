@@ -14728,13 +14728,13 @@
         "warned": 1796438188
       },
       "fc_www": {
-        "ok": 1796448934
+        "ok": 1796449244
       },
       "fc_cart": {
-        "ok": 1796448936
+        "ok": 1796449245
       },
       "kd": {
-        "ok": 1796448936
+        "ok": 1796449245
       }
     }
   },
@@ -15067,6 +15067,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-05T05:36:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -22364,7 +22365,7 @@
   "fc_24762190": {
     "stock": "in_stock",
     "name": "Hot Wheels Mailed It Die Cast Free Wheel Toy Car - Silver",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mailed-it-die-cast-free-wheel-toy-car-silver/24762190/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -26817,6 +26818,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-05T05:36:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28585,7 +28587,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-05T05:29:16",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -29282,7 +29283,7 @@
     "fc_listed_at": "2026-12-05T05:30:00",
     "fc_api_seen_at": "2026-12-05T05:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -29340,7 +29341,7 @@
     "fc_listed_at": "2026-11-19T13:45:00",
     "fc_api_seen_at": "2026-12-05T05:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -31024,7 +31025,7 @@
     "fc_listed_at": "2026-12-05T05:30:00",
     "fc_api_seen_at": "2026-12-05T05:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
