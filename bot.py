@@ -371,6 +371,10 @@ def _tg_send(idx: int, msg: str, markup: dict | None = None) -> bool:
         if r.status_code == 429 and p.get("retry_after"):
             time.sleep(min(int(p["retry_after"]), 30))
             continue
+        if r.status_code == 400 and "reply_markup" in data:
+            print(f"[TG] {label}: buttons refused ({(j.get('description') or '')[:80]}); sending without them")
+            data.pop("reply_markup")
+            continue
         print(f"[TG] {label} failed {r.status_code}: "
               f"{j.get('description') or r.text[:150]}")
         return False
@@ -424,6 +428,24 @@ def mute_buttons(items: list) -> dict | None:
     return {"inline_keyboard": rows} if rows else None
 
 
+# v18.4: one-tap FirstCry links under alerts
+TG_LINK_BUTTONS = os.getenv("TG_LINK_BUTTONS", "true").lower() == "true"
+FC_COUPON = re.sub(r"[^A-Za-z0-9_-]", "", os.getenv("FC_COUPON", ""))[:30]
+
+
+def alert_buttons(items: list) -> dict | None:
+    """Mute buttons, plus Cart / Shortlist / coupon buttons for FirstCry alerts."""
+    kb = list((mute_buttons(items) or {}).get("inline_keyboard") or [])
+    if TG_BUTTONS and TG_LINK_BUTTONS and any(d.get("source") == "firstcry" for d in items):
+        row = [{"text": "🛒 Cart", "url": "https://www.firstcry.com/cart"}]
+        if any(d.get("fc_fast") for d in items):
+            row.append({"text": "♡ Shortlist", "url": "https://www.firstcry.com/myshortlist"})
+        if FC_COUPON:
+            row.append({"text": f"📋 {FC_COUPON}", "copy_text": {"text": FC_COUPON}})
+        kb.insert(0, row)
+    return {"inline_keyboard": kb} if kb else None
+
+
 def muted_ids(seen: dict) -> set:
     mute = (seen.get("_meta") or {}).get("mute") or {}
     now = time.time()
@@ -468,10 +490,11 @@ def tg_updates(seen: dict) -> None:
             _tg_api("answerCallbackQuery", callback_query_id=cq.get("id"), text=note)
             msg = cq.get("message") or {}
             kb = ((msg.get("reply_markup") or {}).get("inline_keyboard")) or []
+            single = sum(1 for row in kb for b in row if b.get("callback_data")) == 1
             for row in kb:
                 for b in row:
                     if b.get("callback_data") == data:
-                        b["text"] = swap[0] if len(kb) == 1 else f"{swap[0]} {nm[:24]}"
+                        b["text"] = swap[0] if single else f"{swap[0]} {nm[:24]}"
                         b["callback_data"] = swap[1]
             if msg.get("chat") and msg.get("message_id"):
                 _tg_api("editMessageReplyMarkup", chat_id=msg["chat"]["id"], message_id=msg["message_id"],
@@ -3994,7 +4017,10 @@ def scrape_firstcry(prev_all: dict | None = None, full: bool = False) -> list[di
 # SKU-table probing) — all of which were wrong or unreliable. This is the same
 # data Minifygram's own website reads to decide whether to show "Add to cart" or
 # "Sold out".
-MINIFYGRAM_SUPABASE = "https://seoqlgtbygddyehugjwv.supabase.co"
+# v18.4: Minifygram moved to Lovable Cloud on 5 Dec 2026, old address kept as a spare
+_MG_NEW_API = "https://c--884ab011-b662-4149-932f-dec4b9cff1da-prod.lovable.cloud"
+_MG_NEW_KEY = "sb_publishable_5YYoKI3Am1TRZNRhWEXZBA__rI4G18q"
+_MG_OLD_API = "https://seoqlgtbygddyehugjwv.supabase.co"
 
 # Public anon key, captured directly from a live request Minifygram's own site
 # made to its API. This is a client-side key by design (it ships in their
@@ -4007,7 +4033,13 @@ _MINIFYGRAM_ANON_KEY_DEFAULT = (
     "ImFub24iLCJpYXQiOjE3NzcxMzEwNzgsImV4cCI6MjA5MjcwNzA3OH0."
     "TxGeE5sXW2zivw6xhJ7TIAWibGxiPzv4wcmaEihUsqY"
 )
-MINIFYGRAM_ANON_KEY = os.getenv("MINIFYGRAM_ANON_KEY", "").strip() or _MINIFYGRAM_ANON_KEY_DEFAULT
+MINIFYGRAM_SUPABASE = os.getenv("MINIFYGRAM_API", "").strip().rstrip("/") or _MG_NEW_API
+MINIFYGRAM_ANON_KEY = (os.getenv("MINIFYGRAM_ANON_KEY", "").strip()
+                       or (_MG_NEW_KEY if MINIFYGRAM_SUPABASE == _MG_NEW_API else _MINIFYGRAM_ANON_KEY_DEFAULT))
+_MG_API = [MINIFYGRAM_SUPABASE, MINIFYGRAM_ANON_KEY]
+_MG_SPARE = [(_MG_OLD_API, _MINIFYGRAM_ANON_KEY_DEFAULT)]
+_MG_FIND_AT = [0.0]
+_MG_WHY = [None]
 
 _SB_KEY_RE = re.compile(r'(eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{20,})')
 
@@ -4024,12 +4056,12 @@ def _looks_like_anon(jwt: str) -> bool:
         return False
 
 
-def _discover_anon_key_from_bundle() -> str | None:
-    """Last-resort fallback: mine the site's JS for a fresh anon key.
+_MG_PAIR_RE = re.compile(r'"(https://[a-z0-9][a-z0-9.\-]*\.[a-z]{2,})"\s*,\s*"(sb_publishable_[A-Za-z0-9_\-]{10,}|'
+                         r'eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{20,})"')
 
-    Only used if the hardcoded/secret key stops working (Minifygram rotated
-    it). Not needed in the normal case, since anon keys are long-lived.
-    """
+
+def _discover_mg_api() -> tuple | None:
+    """Minifygram's database address and public key, read from its site code."""
     try:
         idx = http.get("https://minifygram.com/", headers=COMMON_HEADERS,
                        timeout=TIMEOUT, **_IMPERSONATE)
@@ -4037,23 +4069,40 @@ def _discover_anon_key_from_bundle() -> str | None:
         print(f"  [MG] index fetch failed: {e}")
         return None
     shell = idx.text
-    assets = re.findall(r'(?:src|href)="([^"]+\.js)"', shell)
-    assets = [urljoin("https://minifygram.com/", a) for a in assets]
+    assets = [urljoin("https://minifygram.com/", a) for a in re.findall(r'(?:src|href)="([^"]+\.js)"', shell)]
+    assets.sort(key=lambda a: "/index-" not in a)      # main bundle first
     for src in [None] + assets[:12]:
         try:
             text = shell if src is None else http.get(
                 src, headers=COMMON_HEADERS, timeout=TIMEOUT, **_IMPERSONATE).text
         except Exception:
             continue
-        for m in _SB_KEY_RE.finditer(text):
-            if _looks_like_anon(m.group(1)):
-                return m.group(1)
+        for m in _MG_PAIR_RE.finditer(text):
+            if m.group(2).startswith("sb_publishable_") or _looks_like_anon(m.group(2)):
+                return m.group(1).rstrip("/"), m.group(2)
+        hosts = re.findall(r'https://[a-z0-9]{20}\.supabase\.co', text)      # older builds
+        keys = [k for k in _SB_KEY_RE.findall(text) if _looks_like_anon(k)]
+        if hosts and keys:
+            return hosts[0], keys[0]
     return None
 
 
-def _mg_headers(key: str) -> dict:
-    return {**COMMON_HEADERS, "apikey": key,
-            "Authorization": f"Bearer {key}", "Accept": "application/json"}
+def _mg_headers(key: str, bearer: bool | None = None) -> dict:
+    h = {**COMMON_HEADERS, "apikey": key, "Accept": "application/json"}
+    if bearer if bearer is not None else not key.startswith("sb_"):   # new-style keys: apikey only
+        h["Authorization"] = f"Bearer {key}"
+    return h
+
+
+def _mg_down(r=None, err=None) -> str | None:
+    """Why a read failed, when it's Minifygram's own database that's down."""
+    t = f"{err or ''} {getattr(r, 'text', '')[:200] if r is not None else ''}"
+    code = getattr(r, "status_code", 0) if r is not None else 0
+    if (re.search(r"error code: 10(16|33)|Could not resolve host|Name or service not known|"
+                  r"nodename nor servname|getaddrinfo failed|Domain name not found", t)
+            or code in (521, 522, 523, 530)):
+        return "Minifygram's own database is offline, so its site can't show products either"
+    return None
 
 
 # The exact fields Minifygram's own site requests, plus the embedded stock join.
@@ -4159,10 +4208,10 @@ def mg_watermark() -> str | None:
     a restock entered by the shop, a price change), so checking it every pass
     and fetching the full list only when it moves catches new arrivals within
     seconds without re-downloading the catalogue every time."""
-    url = (f"{MINIFYGRAM_SUPABASE}/rest/v1/products?select=updated_at"
+    url = (f"{_MG_API[0]}/rest/v1/products?select=updated_at"
            f"&is_active=eq.true&{_mg_or_filter()}&order=updated_at.desc&limit=1")
     try:
-        r = http.get(url, headers=_mg_headers(MINIFYGRAM_ANON_KEY), timeout=15, **_IMPERSONATE)
+        r = http.get(url, headers=_mg_headers(_MG_API[1]), timeout=15, **_IMPERSONATE)
         if r.status_code != 200:
             return None
         rows = r.json()
@@ -4171,45 +4220,64 @@ def mg_watermark() -> str | None:
         return None
 
 
-def scrape_minifygram() -> list[dict]:
-    key = MINIFYGRAM_ANON_KEY
-    headers = _mg_headers(key)
-
+def _mg_fetch(api: str, key: str, bearer: bool | None = None):
+    """The products query at one address; HTTP 400 steps down to a plainer query."""
     def products_url(select, filtered=True):
-        return (f"{MINIFYGRAM_SUPABASE}/rest/v1/products"
+        return (f"{api}/rest/v1/products"
                 f"?select={quote(select, safe=',!()')}&is_active=eq.true&limit=2000"
                 + (f"&{_mg_or_filter()}" if filtered else ""))
 
-    try:
-        # a rejected filter or column (HTTP 400) steps down to a plainer query
-        for url in (products_url(_MG_SELECT), products_url(_MG_SELECT, filtered=False),
-                    products_url(_MG_SELECT_BASIC, filtered=False)):
-            r = http.get(url, headers=headers, timeout=TIMEOUT, **_IMPERSONATE)
-            if r.status_code != 400:
-                break
-    except Exception as e:
-        print(f"  [MG] request failed: {e}")
-        return []
+    for url in (products_url(_MG_SELECT), products_url(_MG_SELECT, filtered=False),
+                products_url(_MG_SELECT_BASIC, filtered=False)):
+        r = http.get(url, headers=_mg_headers(key, bearer), timeout=TIMEOUT, **_IMPERSONATE)
+        if r.status_code != 400:
+            break
+    return r
 
-    if r.status_code in (401, 403):
-        # Key rotated? Try to mine a fresh one once, then give up cleanly.
-        print(f"  [MG] auth failed (HTTP {r.status_code}) — key may have rotated. "
-              f"Trying to re-discover…")
-        fresh = _discover_anon_key_from_bundle()
-        if fresh and fresh != key:
-            headers = _mg_headers(fresh)
-            try:
-                r = http.get(url, headers=headers, timeout=TIMEOUT, **_IMPERSONATE)
-            except Exception as e:
-                print(f"  [MG] retry failed: {e}")
-                return []
-        if r.status_code in (401, 403):
-            print("  [MG] still unauthorized. Set MINIFYGRAM_ANON_KEY repo secret "
+
+MG_FIND_EVERY_S = float(os.getenv("MG_FIND_EVERY_S", "600"))
+
+
+def scrape_minifygram() -> list[dict]:
+    _MG_WHY[0] = None
+    tries = [tuple(_MG_API)] + [x for x in _MG_SPARE if x != tuple(_MG_API)]
+    r = err = first = None
+    i = 0
+    while i < len(tries):
+        api, key = tries[i]
+        i += 1
+        try:
+            r, err = _mg_fetch(api, key), None
+            if r.status_code == 401 and key.startswith("sb_"):
+                r = _mg_fetch(api, key, bearer=True)
+        except Exception as e:
+            r, err = None, e
+        if r is not None and r.status_code == 200:
+            if [api, key] != _MG_API:
+                print(f"  [MG] reading Minifygram from {api} now")
+                _MG_API[:] = [api, key]
+            break
+        why = err or f"HTTP {r.status_code}"
+        print(f"  [MG] {api}: {str(why)[:160]}")
+        first = first or (r, err)
+        if i == len(tries) and time.time() - _MG_FIND_AT[0] >= MG_FIND_EVERY_S:
+            _MG_FIND_AT[0] = time.time()          # maybe moved again: look in the site code
+            found = _discover_mg_api()
+            if found and found not in tries:
+                print(f"  [MG] Minifygram's site points at {found[0]} — trying it")
+                tries.append(found)
+
+    if r is None or r.status_code != 200:
+        _MG_WHY[0] = _mg_down(*(first or (r, err)))
+        if r is None:
+            print(f"  [MG] request failed: {err}")
+        elif r.status_code in (401, 403):
+            print("  [MG] unauthorized. Set the MINIFYGRAM_ANON_KEY repo secret "
                   "with a fresh key — the built-in one is stale.")
-            return []
-
-    if r.status_code != 200:
-        print(f"  [MG] products query → HTTP {r.status_code}: {r.text[:200]}")
+        else:
+            print(f"  [MG] products query → HTTP {r.status_code}: {r.text[:200]}")
+        if _MG_WHY[0]:
+            print(f"  [MG] {_MG_WHY[0]}")
         return []
 
     try:
@@ -6777,7 +6845,7 @@ def _process(seen: dict, products: list, store: str, quiet: bool) -> int:
     for i, (alert, items) in enumerate(alerts):
         if i:
             time.sleep(0.4)            # Telegram: a burst of messages to one chat
-        tg(alert, mute_buttons(items))
+        tg(alert, alert_buttons(items))
         print("\n" + alert)
     # v17.5: the cars you can't miss also ring your phone (WhatsApp + a call)
     try:
@@ -6822,7 +6890,7 @@ def run_pass(seen: dict, names: list, first_run: bool, fc_full: bool, label: str
             if prods:
                 live.append(name)
             elif name == "Minifygram":
-                _health_fail("mg", "no answer")
+                _health_fail("mg", _MG_WHY[0] or "no answer")
             total += len(prods)
             if first_run and FIRST_RUN_SILENT:
                 first_products.extend(prods)

@@ -471,6 +471,24 @@ def link(w, p, vs):
     return f"{url}?variant={vs[0]['id']}" if w.get("variants") and vs else url
 
 
+CHECKOUT = os.getenv("PERFUME_CHECKOUT", "true").lower() == "true"
+# codes per shop, e.g. "scentoria.co.in=CODE,sniff.co.in=CODE2"
+CODES = {k.strip().lower().removeprefix("www."): re.sub(r"[^A-Za-z0-9_-]", "", v)
+         for k, _, v in (x.partition("=") for x in re.split(r"[\s,;]+", os.getenv("PERFUME_CODES", "")) if "=" in x)}
+
+
+def checkout(w, vs):
+    """Shopify cart link: one tap adds the bottle and opens checkout."""
+    if not CHECKOUT or w.get("kind") != "shopify":
+        return ""
+    live = [v for v in vs if v.get("available") and v.get("id")]
+    if len(live) != 1:
+        return ""
+    code = CODES.get(urllib.parse.urlparse(w["site"]).netloc.lower().removeprefix("www."), "")
+    return (f"⚡ checkout: {w['site']}/cart/{live[0]['id']}:1"
+            + (f"?discount={urllib.parse.quote(code)}" if code else ""))
+
+
 def name(w, p, vs):
     t = p["title"].strip()
     return f"{t} ({vname(vs[0])})" if w.get("variants") and vs and vname(vs[0]) else t
@@ -480,7 +498,7 @@ def alert_text(w, kind, p, vs):
     head = (f"🧴 {w['new']} · {w['store']}" if kind == "new"
             else f"🧴 BACK IN STOCK · {w['store']} {w['label']}")
     info = " · ".join(x for x in (offer_text(vs), accords(p) if w.get("notes") else "") if x)
-    return "\n".join(x for x in (head, p["title"].strip(), info, link(w, p, vs)) if x)
+    return "\n".join(x for x in (head, p["title"].strip(), info, link(w, p, vs), checkout(w, vs)) if x)
 
 
 def bulk_text(w, ev):
@@ -745,7 +763,7 @@ def resolve(st):
         cands = [c for c in (CHAT, unseal(st.get("chat")), HW_CHAT if re.fullmatch(r"\d+", HW_CHAT) else "") if c]
         hiccup, r = None, {}
         for c in dict.fromkeys(cands):
-            for wait in (0, 2, 5):            # a Telegram hiccup isn't a reason to switch bots
+            for wait in (0, 2, 5):            # retry hiccups before switching bots
                 if wait:
                     time.sleep(wait)
                 r = tg(TOKEN, "getChat", {"chat_id": c})
@@ -795,7 +813,7 @@ def raw_send(token, chat, text, preview):
         if r.get("error_code") == 429 and isinstance(retry, int) and retry <= 30:
             time.sleep(retry)
         elif shaky(r) and r.get("error_code") != 429:
-            time.sleep(3)                     # network blip: one more go
+            time.sleep(3)                     # network blip
         else:
             break
     _last_err[0] = None if r.get("ok") else r.get("error_code")
@@ -806,7 +824,7 @@ def raw_send(token, chat, text, preview):
 
 def ensure_dest(st):
     if not _dest or (not _dest[0][2] and st.get("why") == "net" and time.time() - _dest_at[0] >= 300):
-        _dest[:] = [resolve(st)]              # after a hiccup, look again every 5 minutes
+        _dest[:] = [resolve(st)]              # recheck 5 min after a hiccup
         _dest_at[0] = time.time()
     return _dest[0]
 
