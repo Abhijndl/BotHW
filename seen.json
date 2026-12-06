@@ -228,13 +228,13 @@
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
     "fc_live": "last unit",
-    "fc_lst": "cat",
+    "fc_lst": "list",
     "fc_gid": "22600382",
     "fc_phantom": "2026-11-22T14:11:26",
     "fc_cart": "y",
     "fc_svc": "1",
-    "fc_lst_on": "2026-11-28T14:32:12",
-    "fc_lst_seen": "2026-11-28T16:15:00",
+    "fc_lst_on": "2026-12-06T17:52:05",
+    "fc_lst_seen": "2026-12-06T17:45:00",
     "fc_gone": "2026-11-24T06:41:57",
     "alert_log": [
       "2026-11-24T05:58:52"
@@ -3274,7 +3274,7 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22485428",
     "fc_cart": "n",
@@ -10662,7 +10662,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-06T17:41:07",
+    "fc_off": "2026-12-06T17:53:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14013,7 +14013,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14118,7 +14118,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14212,7 +14212,7 @@
   "fc_24473516": {
     "stock": "in_stock",
     "name": "Hot Wheels Mini Jcw Electric Die-Cast Toy Car - Light Green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mini-jcw-electric-die-cast-toy-car-light-green/24473516/product-detail",
     "first_seen": "2026-09-17T05:26:39",
@@ -14578,7 +14578,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14725,16 +14725,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796579407
+        "ok": 1796579762
       },
       "fc_www": {
-        "ok": 1796579481
+        "ok": 1796579779
       },
       "fc_cart": {
-        "ok": 1796579479
+        "ok": 1796579780
       },
       "kd": {
-        "ok": 1796579453
+        "ok": 1796579780
       }
     }
   },
@@ -14918,7 +14918,7 @@
   "fc_24473478": {
     "stock": "in_stock",
     "name": "Hot Wheels Donut Drifter Die-Cast Toy Car - Brown",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-donut-drifter-die-cast-toy-car-brown/24473478/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15441,7 +15441,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-06T17:41:07",
+    "fc_off": "2026-12-06T17:53:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15615,7 +15615,7 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24472644",
     "fc_phantom": "2026-12-06T17:41:14",
@@ -15972,11 +15972,11 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-04T23:02:00",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T17:36:47",
     "fc_lst_seen": "2026-12-06T17:45:00",
@@ -16157,7 +16157,7 @@
   "fc_24473503": {
     "stock": "in_stock",
     "name": "Hot Wheels Eggshelleracer Die-Cast Toy Car - Orange",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-eggshelleracer-die-cast-toy-car-orange/24473503/product-detail",
     "first_seen": "2026-09-19T04:26:51",
@@ -16531,7 +16531,7 @@
   "fc_24476003": {
     "stock": "in_stock",
     "name": "Hot Wheels 96 Chevrolet Impala SS Die Cast Toy car 242/250 - Metallic green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-96-chevrolet-impala-ss-die-cast-toy-car-242-250-metallic-green/24476003/product-detail",
     "first_seen": "2026-09-19T19:17:20",
@@ -16586,7 +16586,7 @@
   "fc_24475737": {
     "stock": "in_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16765,7 +16765,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -19075,12 +19075,12 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_phantom": "2026-12-06T13:19:46",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-06T16:50:46",
     "fc_lst_seen": "2026-12-06T17:45:00",
     "fc_gone": "2026-12-06T17:42:07",
@@ -23017,11 +23017,11 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "page 0",
     "fc_lst": "cat",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-03T06:19:43",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-06T15:01:49",
     "fc_lst_seen": "2026-12-06T15:15:00",
@@ -25218,7 +25218,7 @@
     ]
   },
   "fc_24854851": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Car Culture Team Transport #95 '89 Porsche 944 Turbo and 2008 Porsche Cayenne in Orange",
     "price": "₹1259",
     "source": "firstcry",
@@ -25233,15 +25233,16 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24854849",
-    "fc_phantom": "2026-12-06T17:02:13",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-06T17:52:50",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T17:21:01",
     "fc_lst_seen": "2026-12-06T17:45:00",
     "last_ring": "2026-12-06T16:44:10",
+    "fc_gone": "2026-12-06T17:52:50",
     "alert_log": [
       "2026-12-06T16:44:09",
       "2026-12-06T17:50:49"
@@ -26803,6 +26804,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-06T17:54:28",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28574,7 +28576,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-06T17:41:07",
+    "fc_off": "2026-12-06T17:53:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -30407,9 +30409,9 @@
     ]
   },
   "fc_25045466": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Mercedes-Benz CLA HW (HW EURO ) Die cast car Orange",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mercedes-benz-cla-hw-hw-euro-die-cast-car-orange/25045466/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30422,14 +30424,15 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
-    "fc_phantom": "2026-12-06T17:47:16",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-06T17:52:16",
+    "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-06T17:36:47",
     "fc_lst_seen": "2026-12-06T17:45:00",
+    "fc_gone": "2026-12-06T17:52:16",
     "alert_log": [
       "2026-12-06T08:42:35",
       "2026-12-06T17:43:23"
@@ -30480,9 +30483,9 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-06T13:00:00",
-    "fc_api_seen_at": "2026-12-06T17:30:00",
+    "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T07:31:51",
@@ -30800,7 +30803,7 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-06T17:12:42",
@@ -30888,7 +30891,7 @@
     "fc_listed_at": "2026-12-06T17:45:00",
     "fc_api_seen_at": "2026-12-06T17:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-02T19:22:58",
