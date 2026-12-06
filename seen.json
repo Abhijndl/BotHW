@@ -3274,7 +3274,7 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22485428",
     "fc_cart": "n",
@@ -10823,9 +10823,10 @@
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "22598018",
     "fc_phantom": "2026-12-04T23:02:20",
+    "fc_off": "2026-12-06T17:22:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -14274,7 +14275,7 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_cart": "n",
@@ -14723,16 +14724,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796577607
+        "ok": 1796577968
       },
       "fc_www": {
-        "ok": 1796577677
+        "ok": 1796577969
       },
       "fc_cart": {
-        "ok": 1796577676
+        "ok": 1796577968
       },
       "kd": {
-        "ok": 1796577677
+        "ok": 1796577972
       }
     }
   },
@@ -14916,7 +14917,7 @@
   "fc_24473478": {
     "stock": "in_stock",
     "name": "Hot Wheels Donut Drifter Die-Cast Toy Car - Brown",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-donut-drifter-die-cast-toy-car-brown/24473478/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -16155,7 +16156,7 @@
   "fc_24473503": {
     "stock": "in_stock",
     "name": "Hot Wheels Eggshelleracer Die-Cast Toy Car - Orange",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-eggshelleracer-die-cast-toy-car-orange/24473503/product-detail",
     "first_seen": "2026-09-19T04:26:51",
@@ -16763,7 +16764,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -20099,7 +20100,7 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -24528,9 +24529,10 @@
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "15438535",
     "fc_phantom": "2026-12-04T23:02:20",
+    "fc_off": "2026-12-06T17:22:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -26803,6 +26805,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-06T17:24:25",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -26931,7 +26934,7 @@
   "fc_22618398": {
     "stock": "in_stock",
     "name": "Majorette Audi RS 6 Avant Metal street Cars - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-audi-rs-6-avant-metal-street-cars-black/22618398/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -26941,7 +26944,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-02T08:45:00",
+    "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
@@ -26950,8 +26953,8 @@
     "fc_phantom": "2026-11-29T20:47:15",
     "fc_cart": "y",
     "fc_svc": "1",
-    "fc_lst_on": "2026-12-01T17:59:21",
-    "fc_lst_seen": "2026-12-02T03:45:00",
+    "fc_lst_on": "2026-12-06T17:21:54",
+    "fc_lst_seen": "2026-12-06T17:15:00",
     "alert_log": [
       "2026-12-06T08:34:44"
     ]
@@ -27961,18 +27964,17 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-06T10:15:00",
+    "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
-    "fc_lst": "out",
+    "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-06T09:53:35",
-    "fc_off": "2026-12-06T17:17:27",
     "fc_cart": "n",
     "fc_svc": "1",
-    "fc_lst_on": "2026-12-06T09:21:50",
-    "fc_lst_seen": "2026-12-06T10:15:00",
+    "fc_lst_on": "2026-12-06T17:21:54",
+    "fc_lst_seen": "2026-12-06T17:15:00",
     "fc_gone": "2026-12-06T17:19:25",
     "alert_log": [
       "2026-12-06T08:40:16",
@@ -29273,7 +29275,7 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -30873,7 +30875,7 @@
     ]
   },
   "fc_25045654": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Batmobile (Batman Series) Die Cast Model Purple",
     "price": "₹164",
     "source": "firstcry",
@@ -30887,15 +30889,16 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-02T19:22:58",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T09:09:04",
     "fc_lst_seen": "2026-12-06T17:15:00",
+    "fc_gone": "2026-12-06T17:24:47",
     "alert_log": [
       "2026-12-06T08:41:35"
     ]
@@ -31004,7 +31007,7 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -31893,7 +31896,7 @@
     "fc_listed_at": "2026-12-06T17:15:00",
     "fc_api_seen_at": "2026-12-06T17:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-06T08:38:44",
