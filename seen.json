@@ -3274,7 +3274,7 @@
     "fc_listed_at": "2026-12-06T13:15:00",
     "fc_api_seen_at": "2026-12-06T13:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22485428",
     "fc_cart": "n",
@@ -14721,16 +14721,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796563202
+        "ok": 1796563567
       },
       "fc_www": {
-        "ok": 1796563278
+        "ok": 1796563566
       },
       "fc_cart": {
-        "ok": 1796563279
+        "ok": 1796563568
       },
       "kd": {
-        "ok": 1796563279
+        "ok": 1796563570
       }
     }
   },
@@ -23241,7 +23241,7 @@
   "fc_24776080": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel 161/250 70 Ford Escort Toy Car -Grey",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-161-250-70-ford-escort-toy-car-grey/24776080/product-detail",
     "first_seen": "2026-10-17T17:00:00",
@@ -23327,7 +23327,7 @@
   "fc_24776089": {
     "stock": "in_stock",
     "name": "Hot Wheels Time shifter (109/250) Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-time-shifter-109-250-toy-car-yellow/24776089/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -24312,7 +24312,7 @@
   "fc_24783697": {
     "stock": "in_stock",
     "name": "Hot Wheel RIDGE CREST GT (246/250) Toy Car - GREEN",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheel-ridge-crest-gt-246-250-toy-car-green/24783697/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -26201,7 +26201,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -26800,12 +26800,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T17:00:00",
-    "fc_api_seen_at": "2026-12-06T13:00:00",
+    "fc_api_seen_at": "2026-12-06T13:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-06T13:09:32",
+    "fc_off": "2026-12-06T13:24:23",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -26945,13 +26945,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T08:45:00",
-    "fc_api_seen_at": "2026-12-06T13:00:00",
+    "fc_api_seen_at": "2026-12-06T13:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "22618398",
     "fc_phantom": "2026-11-29T20:47:15",
-    "fc_off": "2026-12-06T13:12:19",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-01T17:59:21",
@@ -26963,7 +26962,7 @@
   "fc_22125600": {
     "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Safari Die-Cast Car White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-bmw-m3-touring-safari-die-cast-car-white/22125600/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -29415,12 +29414,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-06T13:00:00",
+    "fc_api_seen_at": "2026-12-06T13:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-06T13:07:07",
+    "fc_off": "2026-12-06T13:25:10",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30042,13 +30041,13 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-06T09:00:00",
-    "fc_api_seen_at": "2026-12-06T13:00:00",
+    "fc_api_seen_at": "2026-12-06T13:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:01",
-    "fc_off": "2026-12-06T13:13:40",
+    "fc_off": "2026-12-06T13:25:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-01T16:55:49",
@@ -30289,7 +30288,7 @@
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30378,7 +30377,7 @@
   "fc_25045640": {
     "stock": "in_stock",
     "name": "Hot Wheels 2026 Cadillac celestiq Die cast car (HW EV collection)) Dark Green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-2026-cadillac-celestiq-die-cast-car-hw-ev-collection-dark-green/25045640/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30677,13 +30676,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T12:00:00",
-    "fc_api_seen_at": "2026-12-06T13:00:00",
+    "fc_api_seen_at": "2026-12-06T13:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-06T11:05:48",
-    "fc_off": "2026-12-06T13:12:48",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T09:09:04",
@@ -30895,7 +30893,7 @@
   "fc_25045653": {
     "stock": "in_stock",
     "name": "Hot Wheels 1985 Honda Cr-X(Hw J-Imports Series) Die Cast Model -Teal",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-1985-honda-cr-x-hw-j-imports-series-die-cast-model-teal/25045653/product-detail",
     "first_seen": "2026-11-24T15:00:00",
