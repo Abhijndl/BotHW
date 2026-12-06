@@ -3274,7 +3274,7 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22485428",
     "fc_cart": "n",
@@ -10660,7 +10660,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-06T12:11:07",
+    "fc_off": "2026-12-06T12:23:35",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14009,7 +14009,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14114,7 +14114,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14208,7 +14208,7 @@
   "fc_24473516": {
     "stock": "in_stock",
     "name": "Hot Wheels Mini Jcw Electric Die-Cast Toy Car - Light Green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mini-jcw-electric-die-cast-toy-car-light-green/24473516/product-detail",
     "first_seen": "2026-09-17T05:26:39",
@@ -14574,7 +14574,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14721,16 +14721,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796559605
+        "ok": 1796559967
       },
       "fc_www": {
-        "ok": 1796559680
+        "ok": 1796559985
       },
       "fc_cart": {
-        "ok": 1796559681
+        "ok": 1796559984
       },
       "kd": {
-        "ok": 1796559682
+        "ok": 1796559984
       }
     }
   },
@@ -14914,7 +14914,7 @@
   "fc_24473478": {
     "stock": "in_stock",
     "name": "Hot Wheels Donut Drifter Die-Cast Toy Car - Brown",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-donut-drifter-die-cast-toy-car-brown/24473478/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15437,7 +15437,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-06T12:11:07",
+    "fc_off": "2026-12-06T12:23:35",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16153,7 +16153,7 @@
   "fc_24473503": {
     "stock": "in_stock",
     "name": "Hot Wheels Eggshelleracer Die-Cast Toy Car - Orange",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-eggshelleracer-die-cast-toy-car-orange/24473503/product-detail",
     "first_seen": "2026-09-19T04:26:51",
@@ -16527,7 +16527,7 @@
   "fc_24476003": {
     "stock": "in_stock",
     "name": "Hot Wheels 96 Chevrolet Impala SS Die Cast Toy car 242/250 - Metallic green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-96-chevrolet-impala-ss-die-cast-toy-car-242-250-metallic-green/24476003/product-detail",
     "first_seen": "2026-09-19T19:17:20",
@@ -16567,12 +16567,12 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_phantom": "2026-11-19T09:28:53",
-    "fc_cart": "y",
-    "fc_svc": "1",
+    "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T17:10:47",
     "fc_lst_seen": "2026-12-06T12:15:00",
     "fc_gone": "2026-12-06T11:26:46",
@@ -16583,7 +16583,7 @@
   "fc_24475737": {
     "stock": "in_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16735,7 +16735,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -16762,7 +16762,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -19073,12 +19073,12 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_phantom": "2026-12-06T12:17:07",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-06T09:09:04",
     "fc_lst_seen": "2026-12-06T12:15:00",
     "fc_gone": "2026-12-06T12:17:07",
@@ -24418,7 +24418,7 @@
     ]
   },
   "fc_24783699": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels 70 Plymouth Aar Cuda 245/250 Toy Car -Yellow",
     "price": "₹164",
     "source": "firstcry",
@@ -24426,24 +24426,24 @@
     "first_seen": "2026-10-21T16:45:00",
     "last_seen": "2026-12-06T12:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-06T08:43:28",
+    "last_restock_alert": "2026-12-06T12:24:29",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-06T09:05:47",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-06T12:17:22",
     "fc_lst_seen": "2026-12-06T12:15:00",
-    "fc_gone": "2026-12-06T09:05:47",
     "alert_log": [
-      "2026-12-06T08:43:28"
+      "2026-12-06T08:43:28",
+      "2026-12-06T12:24:29"
     ]
   },
   "kd_rMNM6nXL95": {
@@ -26959,7 +26959,7 @@
   "fc_22125600": {
     "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Safari Die-Cast Car White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-bmw-m3-touring-safari-die-cast-car-white/22125600/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -27059,9 +27059,10 @@
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "24178924",
     "fc_phantom": "2026-12-04T23:02:00",
+    "fc_off": "2026-12-06T12:22:15",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27961,9 +27962,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T10:15:00",
-    "fc_api_seen_at": "2026-12-06T11:45:00",
+    "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-06T09:53:35",
@@ -28009,7 +28010,7 @@
   "fc_24387509": {
     "stock": "out_of_stock",
     "name": "Majorette 1986 BMW M3 Metal Die Cast Model Car with Display Case and Rubber Tires - Red",
-    "price": "₹899",
+    "price": "₹809",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-1986-bmw-m3-metal-die-cast-model-car-with-display-case-and-rubber-tires-red/24387509/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -28022,14 +28023,14 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "out",
+    "fc_live": "sold out",
+    "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-06T11:58:54",
     "fc_cart": "n",
-    "fc_svc": "1",
-    "fc_lst_on": "2026-12-06T11:01:52",
-    "fc_lst_seen": "2026-12-06T11:45:00",
+    "fc_svc": "0",
+    "fc_lst_on": "2026-12-06T12:22:09",
+    "fc_lst_seen": "2026-12-06T12:15:00",
     "fc_gone": "2026-12-06T11:58:52",
     "alert_log": [
       "2026-12-06T08:40:16",
@@ -28569,7 +28570,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T15:05:15",
-    "fc_off": "2026-12-06T12:11:07",
+    "fc_off": "2026-12-06T12:23:35",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -30357,7 +30358,7 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-06T12:14:59",
@@ -30819,11 +30820,11 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "page 0",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-06T11:18:54",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-06T11:46:40",
     "fc_lst_seen": "2026-12-06T12:00:00",
@@ -31127,7 +31128,7 @@
     "fc_listed_at": "2026-12-06T12:15:00",
     "fc_api_seen_at": "2026-12-06T12:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-02T07:30:12",
