@@ -6266,7 +6266,7 @@
     "fc_listed_at": "2026-12-07T21:30:00",
     "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "23347148",
     "fc_cart": "n",
@@ -14726,16 +14726,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796679006
+        "ok": 1796679242
       },
       "fc_www": {
-        "ok": 1796679047
+        "ok": 1796679349
       },
       "fc_cart": {
-        "ok": 1796679048
+        "ok": 1796679350
       },
       "kd": {
-        "ok": 1796679049
+        "ok": 1796679342
       }
     }
   },
@@ -15068,7 +15068,6 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-07T21:21:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -26831,7 +26830,6 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-07T21:21:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -30331,7 +30329,7 @@
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹161",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30370,16 +30368,15 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T09:30:00",
-    "fc_api_seen_at": "2026-12-07T15:15:00",
+    "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-07T15:18:30",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_off": "2026-12-07T15:17:30",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-07T09:06:59",
     "fc_lst_seen": "2026-12-07T09:30:00",
     "fc_gone": "2026-12-07T15:18:30",
@@ -30404,7 +30401,7 @@
     "fc_listed_at": "2026-12-07T21:30:00",
     "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-07T02:38:26",
@@ -30431,9 +30428,9 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-07T14:00:00",
-    "fc_api_seen_at": "2026-12-07T15:15:00",
+    "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T12:42:21",
@@ -30461,13 +30458,15 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T19:00:00",
-    "fc_api_seen_at": "2026-12-07T19:00:00",
+    "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-06T18:12:17",
+    "fc_off": "2026-12-07T21:31:35",
     "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-07T03:56:58",
     "fc_lst_seen": "2026-12-07T04:15:00",
     "alert_log": [
@@ -30490,7 +30489,7 @@
     "fc_listed_at": "2026-12-07T21:30:00",
     "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -30521,7 +30520,7 @@
     "fc_listed_at": "2026-12-07T21:30:00",
     "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T07:31:51",
@@ -30885,7 +30884,7 @@
   "fc_25045655": {
     "stock": "in_stock",
     "name": "Hot Wheels Ford F-150 Lightning Super truck Die Cast Model White",
-    "price": "₹161",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ford-f-150-lightning-super-truck-die-cast-model-white/25045655/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30986,7 +30985,7 @@
     "fc_listed_at": "2026-12-07T21:30:00",
     "fc_api_seen_at": "2026-12-07T21:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-06T08:43:45",
@@ -31061,7 +31060,7 @@
   "fc_25044772": {
     "stock": "in_stock",
     "name": "Hot Wheels Cool Classics Mod Mill , Die Cast Toy Car - Red",
-    "price": "₹155",
+    "price": "₹159",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cool-classics-mod-mill-die-cast-toy-car-red/25044772/product-detail",
     "first_seen": "2026-11-25T13:00:00",
