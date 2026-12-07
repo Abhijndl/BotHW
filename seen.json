@@ -3274,7 +3274,7 @@
     "fc_listed_at": "2026-12-07T00:30:00",
     "fc_api_seen_at": "2026-12-07T00:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22485428",
     "fc_cart": "n",
@@ -14145,7 +14145,7 @@
   "fc_24473515": {
     "stock": "in_stock",
     "name": "Hot Wheels Go Realla Fast Die-Cast Toy Car - Black & Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-go-realla-fast-die-cast-toy-car-black-and-yellow/24473515/product-detail",
     "first_seen": "2026-09-17T04:26:39",
@@ -14724,16 +14724,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796603646
+        "ok": 1796604006
       },
       "fc_www": {
-        "ok": 1796603738
+        "ok": 1796604049
       },
       "fc_cart": {
-        "ok": 1796603739
+        "ok": 1796604050
       },
       "kd": {
-        "ok": 1796603739
+        "ok": 1796604050
       }
     }
   },
@@ -29285,7 +29285,6 @@
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T11:01:02",
     "fc_lst_seen": "2026-12-02T12:00:00",
     "last_ring": "2026-12-02T11:00:21",
@@ -29430,7 +29429,6 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-07T00:28:37",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30741,7 +30739,7 @@
   "fc_25045668": {
     "stock": "in_stock",
     "name": "Hot Wheels Forward Force Diecast Model (X-Raycers Series) - Black",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-forward-force-diecast-model-x-raycers-series-black/25045668/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30769,7 +30767,7 @@
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31022,7 +31020,6 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T06:09:25",
     "fc_lst_seen": "2026-11-29T09:15:00",
     "last_ring": "2026-11-29T02:52:24",
