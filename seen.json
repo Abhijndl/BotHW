@@ -10658,12 +10658,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-07T15:45:00",
+    "fc_api_seen_at": "2026-12-07T16:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-07T16:02:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14727,16 +14728,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796659206
+        "ok": 1796659578
       },
       "fc_www": {
-        "ok": 1796659283
+        "ok": 1796659588
       },
       "fc_cart": {
-        "ok": 1796659284
+        "ok": 1796659587
       },
       "kd": {
-        "ok": 1796659284
+        "ok": 1796659588
       }
     }
   },
@@ -15437,12 +15438,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-07T15:45:00",
+    "fc_api_seen_at": "2026-12-07T16:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-07T16:02:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -22492,7 +22494,7 @@
     "fc_listed_at": "2026-12-07T16:00:00",
     "fc_api_seen_at": "2026-12-07T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-02T13:24:46",
@@ -23329,7 +23331,7 @@
     "fc_listed_at": "2026-12-07T16:00:00",
     "fc_api_seen_at": "2026-12-07T16:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-06T09:12:20",
@@ -24409,7 +24411,7 @@
     ]
   },
   "fc_24783759": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Aston Martin DB5 Safari Edition/Edition Safari (243/250) Toy Car - White",
     "price": "₹161",
     "source": "firstcry",
@@ -24424,15 +24426,14 @@
     "fc_listed_at": "2026-12-07T15:45:00",
     "fc_api_seen_at": "2026-12-07T15:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-07T15:28:36",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-07T15:44:14",
     "fc_lst_seen": "2026-12-07T15:45:00",
-    "fc_gone": "2026-12-07T15:28:36",
     "alert_log": [
       "2026-12-07T11:50:53",
       "2026-12-07T13:04:19",
@@ -28396,7 +28397,7 @@
     "fc_listed_at": "2026-12-07T16:00:00",
     "fc_api_seen_at": "2026-12-07T16:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-07T15:32:33",
@@ -29852,6 +29853,7 @@
     "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-04T23:02:20",
+    "fc_off": "2026-12-07T16:04:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-28T17:37:21",
@@ -30242,7 +30244,7 @@
     "fc_listed_at": "2026-12-07T16:00:00",
     "fc_api_seen_at": "2026-12-07T16:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-07T10:29:45",
