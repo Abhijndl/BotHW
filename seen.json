@@ -10656,13 +10656,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-07T13:15:00",
+    "fc_api_seen_at": "2026-12-07T13:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-07T13:19:45",
+    "fc_off": "2026-12-07T13:32:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -13106,7 +13106,7 @@
   "fc_22240184": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado (100/250) Toy Car - White & Silver",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-100-250-toy-car-white-and-silver/22240184/product-detail",
     "first_seen": "2026-09-12T13:28:40",
@@ -13898,7 +13898,7 @@
   "fc_24476800": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Purple Passion Die Cast Toy #148/250 -Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-purple-passion-die-cast-toy-148-250-green/24476800/product-detail",
     "first_seen": "2026-09-16T17:44:34",
@@ -14725,16 +14725,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796650207
+        "ok": 1796650446
       },
       "fc_www": {
-        "ok": 1796650250
+        "ok": 1796650553
       },
       "fc_cart": {
-        "ok": 1796650251
+        "ok": 1796650554
       },
       "kd": {
-        "ok": 1796650252
+        "ok": 1796650554
       }
     }
   },
@@ -15384,11 +15384,11 @@
     "fc_listed_at": "2026-11-30T17:00:00",
     "fc_api_seen_at": "2026-11-30T17:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "23353372",
     "fc_phantom": "2026-11-30T14:36:05",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-11-21T06:46:42",
     "fc_lst_seen": "2026-11-30T17:00:00",
@@ -15435,13 +15435,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-07T13:15:00",
+    "fc_api_seen_at": "2026-12-07T13:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-07T13:19:45",
+    "fc_off": "2026-12-07T13:32:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16640,7 +16640,7 @@
   "fc_24476803": {
     "stock": "in_stock",
     "name": "Hot Wheels '76 Chevy Chevette Die cast toy car #76/250 -Light Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-76-chevy-chevette-die-cast-toy-car-76-250-light-green/24476803/product-detail",
     "first_seen": "2026-09-19T22:25:57",
@@ -18365,7 +18365,7 @@
     "fc_listed_at": "2026-12-07T13:30:00",
     "fc_api_seen_at": "2026-12-07T13:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23973353",
     "fc_phantom": "2026-11-21T13:53:55",
@@ -19109,11 +19109,11 @@
     "fc_listed_at": "2026-12-07T13:30:00",
     "fc_api_seen_at": "2026-12-07T13:30:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-06T08:48:13",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_lst_on": "2026-12-06T09:09:04",
     "fc_lst_seen": "2026-12-06T09:45:00",
     "fc_gone": "2026-12-06T08:48:13",
@@ -26854,6 +26854,7 @@
     "fc_lst": "out",
     "fc_gid": "22176036",
     "fc_phantom": "2026-12-07T13:13:47",
+    "fc_off": "2026-12-07T13:34:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-29T10:48:43",
@@ -26952,7 +26953,7 @@
   "fc_22618398": {
     "stock": "in_stock",
     "name": "Majorette Audi RS 6 Avant Metal street Cars - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-audi-rs-6-avant-metal-street-cars-black/22618398/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -29703,7 +29704,7 @@
     "stock_ver": "mg_skus_v1"
   },
   "fc_22140921": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels 1966 Bat Boat / Bateau Car(107/250) - Blue",
     "price": "₹161",
     "source": "firstcry",
@@ -29717,15 +29718,16 @@
     "fc_listed_at": "2026-12-07T13:30:00",
     "fc_api_seen_at": "2026-12-07T13:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22140921",
-    "fc_phantom": "2026-12-02T03:30:59",
+    "fc_phantom": "2026-12-07T13:35:16",
     "fc_new_pending": "2026-11-21T09:33:40",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T10:10:44",
     "fc_lst_seen": "2026-12-07T13:30:00",
+    "fc_gone": "2026-12-07T13:35:16",
     "alert_log": [
       "2026-12-07T13:18:12"
     ]
@@ -29842,12 +29844,13 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T03:45:00",
-    "fc_api_seen_at": "2026-12-07T13:15:00",
+    "fc_api_seen_at": "2026-12-07T13:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-04T23:02:20",
+    "fc_off": "2026-12-07T13:31:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-28T17:37:21",
