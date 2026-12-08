@@ -579,9 +579,10 @@ def merge_and_save_seen(seen: dict, current: dict) -> None:
         for k in ("mg_updated_at", "stock_ver", "hm_verified_at", "auto_watch",
                   "fc_listed_at", "fc_api_seen_at", "fc_trusted", "fc_live", "fc_lst", "fc_gid", "fc_phantom",
                   "fc_new_pending", "fc_pb", "fc_arr", "fc_off", "fc_cart",
-                  "fc_svc", "fc_lst_on", "fc_lst_seen", "last_ring", "fc_hold", "fc_gone", "alert_log"):
+                  "fc_svc", "fc_lst_on", "fc_lst_seen", "last_ring", "fc_hold", "fc_gone", "alert_log",
+                  "fc_landed", "fc_pgin"):
             v = d.get(k, prev.get(k, ""))
-            if k in ("hm_verified_at", "fc_listed_at", "fc_api_seen_at", "fc_lst_seen") and isinstance(v, str):
+            if k in ("hm_verified_at", "fc_listed_at", "fc_api_seen_at", "fc_lst_seen", "fc_pgin") and isinstance(v, str):
                 v = _bucket(v)
             if v:
                 entry[k] = v
@@ -2428,6 +2429,33 @@ FC_PAGELESS_S = float(os.getenv("FC_PAGELESS_S", "20"))
 FC_RELEASE_UNITS = max(0, int(os.getenv("FC_RELEASE_UNITS", "10")))
 FC_RELEASE_UNITS_TARGET = max(0, int(os.getenv("FC_RELEASE_UNITS_TARGET", "3")))
 FC_RELEASE_CONFIRM_S = float(os.getenv("FC_RELEASE_CONFIRM_S", "5"))
+# v18.5: a just-landed batch shows a 12-15 day delivery and can't be ordered yet
+FC_RELEASE_TAT_MAX = float(os.getenv("FC_RELEASE_TAT_MAX", "10"))
+# v18.5: page-0 releases only for a car its page sold this recently (Dodge yes, Ford GT40 batch no)
+FC_RELEASE_LIVE_H = float(os.getenv("FC_RELEASE_LIVE_H", "12"))
+
+
+_FC_PGIN_SEED = {}
+
+
+def _fc_pgin_seed() -> dict:
+    """When each car's page last sold it, per the flip recorder (for cars saved before v18.5)."""
+    if not _FC_PGIN_SEED and os.path.exists(FC_CARTLOG):
+        _FC_PGIN_SEED["_"] = ""
+        try:
+            for line in open(FC_CARTLOG, encoding="utf-8"):
+                ev = json.loads(line)
+                if (ev.get("page") or 0) > 0 and ev.get("t", "") > _FC_PGIN_SEED.get(ev.get("p"), ""):
+                    _FC_PGIN_SEED[ev["p"]] = ev["t"]
+        except Exception:
+            pass
+    return _FC_PGIN_SEED
+
+
+def _fc_tat_hi(a: dict) -> float | None:
+    """Longer end of the cart's delivery estimate in days ("12-15" -> 15), or None."""
+    m = re.findall(r"\d+", str(((a or {}).get("f") or {}).get("tat") or ""))
+    return float(m[-1]) if m else None
 _FC_CY: dict = {}           # car -> when the cart first said yes while pages couldn't be read
 _FC_CART_DEV = {}           # this run's guest device id + fingerprint headers
 _FC_CART_STATS = {"calls": 0, "cars": 0, "fail": 0}
@@ -3308,6 +3336,8 @@ def fc_apply_live(recs: list, prev_fc: dict, full: bool = False, list_ok: bool =
         if info.get("cs") is not None and info["cs"] <= 0:
             # v18: its page sells none — really gone, so its return is news
             r["fc_gone"] = (v or {}).get("fc_gone") or time.strftime("%Y-%m-%dT%H:%M:%S")
+        elif (info.get("cs") or 0) > 0:
+            r["fc_pgin"] = time.strftime("%Y-%m-%dT%H:%M:%S")       # v18.5: its page sells it
         sv = info.get("svc") if info.get("svc") is not None else svc_now.get(p)
         r["fc_svc"] = "" if sv is None else str(sv)
         r["fc_lst"] = claim(p) or (v or {}).get("fc_lst", "")
@@ -3407,6 +3437,17 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
         units in the cart — buyable from your Profile even while its page says 0"""
         return bool(FC_FRESH_UNITS and a.get("ok") and (a.get("n") or 0) >= FC_FRESH_UNITS and on_list(p))
 
+    def enough(p, a, v):
+        return (a.get("n") or 0) >= (FC_RELEASE_UNITS_TARGET if _fc_target(p, v) else FC_RELEASE_UNITS) > 0
+
+    def release(p, a, v, fresh=True):
+        """a page-0 release you can order: enough units, a normal delivery estimate and
+        (for a new one) a car that was on sale until recently, not a batch that just landed"""
+        hi = _fc_tat_hi(a)
+        pgin = v.get("fc_pgin") or _fc_pgin_seed().get(p, "")
+        live = not fresh or FC_RELEASE_LIVE_H <= 0 or _hours_since(pgin) < FC_RELEASE_LIVE_H
+        return enough(p, a, v) and (hi is None or hi <= FC_RELEASE_TAT_MAX) and live
+
     def list_fresh(p):
         """…and it came onto that list in the last FC_FRESH_MIN minutes"""
         on = (recs.get(p) or {}).get("fc_lst_on") or (prev_fc.get(p) or {}).get("fc_lst_on", "")
@@ -3452,8 +3493,7 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
                 # v17.4: a fresh release — on sale for you before its page says so
                 buy = fast = True
                 n_fast += 1
-            elif (prev_fc and cs_ is not None and cs_ <= 0 and (a.get("n") or 0)
-                  >= (FC_RELEASE_UNITS_TARGET if _fc_target(p, v) else FC_RELEASE_UNITS) > 0):
+            elif prev_fc and cs_ is not None and cs_ <= 0 and release(p, a, v):
                 # v18.3: batch in the cart while the page says 0 - orderable from the Shortlist
                 first = v.get("fc_hold") or ""
                 age = _hours_since(first) * 3600 if first else 1e9
@@ -3512,19 +3552,25 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
         elif cart_ok:
             # held: out once a page reading says 0 — unless FirstCry's list still
             # has it with a batch in the cart (a fresh release whose page lags)
-            buy = cs_ is None or cs_ > 0 or batch(p, a)
+            buy = (cs_ is None or cs_ > 0 or batch(p, a)
+                   or (v.get("fc_pb") == "cart" and release(p, a, v, fresh=False)))   # v18.5: a release stays in
         else:
             buy = False
         n_page0 += cart_ok and not buy and not short and not hold
         n_short += short
         n_hold += hold
+        # v18.5: a batch in the cart that can't be ordered yet (page 0) - remembered once per landing
+        landed = bool(cart_ok and before != "in_stock" and not buy and not hold and prev_fc
+                      and cs_ is not None and cs_ <= 0 and enough(p, a, v))
+        landed_at = "" if (not cart_ok or buy) else (v.get("fc_landed") or (time.strftime("%Y-%m-%dT%H:%M:%S") if landed else ""))
         st = "in_stock" if buy else "out_of_stock"
         cart = "y" if cart_ok else "n"
         n_yes += buy
         r = recs.get(p)
         if r is None:
-            if v.get("stock") == st and v.get("fc_cart") == cart:
-                continue                           # nothing new
+            if (v.get("stock") == st and v.get("fc_cart") == cart and (v.get("fc_hold") or "") == hold_at
+                    and (v.get("fc_landed") or "") == landed_at):
+                continue                           # nothing new (v18.5: a new hold is news to keep)
             if not hw(v):
                 continue
             nm = v.get("name", "")
@@ -3553,6 +3599,11 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
         r["stock"] = st
         r["fc_cart"] = cart
         r["fc_hold"] = hold_at                     # (cleared by any answer but a held yes)
+        r["fc_landed"] = landed_at
+        if landed:
+            r["fc_landed_n"] = a.get("n") or 0
+        if cs_ and cs_ > 0:
+            r["fc_pgin"] = time.strftime("%Y-%m-%dT%H:%M:%S")       # its page sells it
         flip = v.get("fc_cart") in ("y", "n") and cart != v.get("fc_cart")
         news = cart_ok and before != "in_stock" and (buy or hold)       # would alert / held for it
         if FC_CARTLOG_MAX and (flip or news):
@@ -5767,7 +5818,7 @@ def compute_changes(current: dict, seen: dict) -> dict:
     merge_and_save_seen() at the end of the run.
     """
     now = time.strftime("%Y-%m-%dT%H:%M:%S")
-    new_listings, restocks, price_drops, back_soon = [], [], [], []
+    new_listings, restocks, price_drops, back_soon, landed = [], [], [], [], []
 
     for pid, d in current.items():
         if pid == "_meta":
@@ -5792,6 +5843,10 @@ def compute_changes(current: dict, seen: dict) -> dict:
 
         prev_stock = prev.get("stock")
         prev_price = price_to_int(prev.get("price"))
+        # v18.5: a batch landed for a 🎯 car but can't be ordered yet - a heads-up, once
+        if (ALERT_LANDED_TARGET and d.get("source") == "firstcry" and d.get("fc_landed")
+                and not prev.get("fc_landed") and stock != "in_stock" and _is_flagged(d)):
+            landed.append(d)
         # v16.1: an alert that was out again within minutes was a phantom —
         # remembered, so the same few units can't alert again and again
         if (prev_stock == "in_stock" and stock == "out_of_stock" and prev.get("last_restock_alert")
@@ -5867,7 +5922,7 @@ def compute_changes(current: dict, seen: dict) -> dict:
             prev["last_price_alert"] = now
 
     return {"new_listings": new_listings, "restocks": restocks,
-            "price_drops": price_drops, "back_soon": back_soon}
+            "price_drops": price_drops, "back_soon": back_soon, "landed": landed}
 
 
 SRC = {"firstcry": "🛒FC", "minifygram": "💎MG", "hamleys": "🧸HM", "karzdolls": "🏁KD",
@@ -6066,6 +6121,7 @@ def _priority_rank(d) -> int:
 # them back.
 ALERT_NEW_SOLD_OUT = os.getenv("ALERT_NEW_SOLD_OUT", "false").lower() == "true"
 ALERT_LISTED_TARGET = os.getenv("ALERT_LISTED_TARGET", "true").lower() == "true"
+ALERT_LANDED_TARGET = os.getenv("ALERT_LANDED_TARGET", "true").lower() == "true"
 
 
 def _dedupe(items: list, seen_keys: set) -> list:
@@ -6183,6 +6239,17 @@ def build_alert(ch: dict, shown: set | None = None) -> str | None:
             parts.append(f"  …and {len(bs) - 8} more")
         if any(d.get("source") == "firstcry" for d in bs):
             parts.append("  I'll alert the moment FirstCry lets one go to you.")
+
+    # v18.5: landed at FirstCry, not on sale yet
+    ld = _flagged_first(_dedupe(ch.get("landed") or [], shown))
+    if ld:
+        parts.append(("\n" if parts else "") + "🚚 <b>LANDED AT FIRSTCRY — not on sale yet</b>")
+        for d in ld[:8]:
+            head, sep, rest = _line(d).partition("\n")
+            note = f"  <i>{d['fc_landed_n']} units in FirstCry's cart</i>" if d.get("fc_landed_n") else ""
+            parts.append("  " + head + note + sep + rest)
+        parts.append("  Its page still says Notify me and it can't go in your cart yet. "
+                     "I'll alert you the moment you can order it.")
 
     if not parts:
         return None
@@ -6828,8 +6895,8 @@ def _process(seen: dict, products: list, store: str, quiet: bool) -> int:
 
     # v18: nothing you muted, and multi-packs only when they're worth it
     mute = muted_ids(seen)
-    for key in ("new_listings", "restocks", "price_drops", "back_soon"):
-        changes[key] = [d for d in changes[key] if d["id"] not in mute and not multipack_skip(d["name"])]
+    for key in ("new_listings", "restocks", "price_drops", "back_soon", "landed"):
+        changes[key] = [d for d in changes.get(key, []) if d["id"] not in mute and not multipack_skip(d["name"])]
     # v18: the newer stores — your 🎯 cars one by one, the rest in one line a store
     shop_notes = _shop_summary(changes)
 
@@ -6937,7 +7004,7 @@ def run_pass(seen: dict, names: list, first_run: bool, fc_full: bool, label: str
     if DEBUG and first_pass:
         tg(heartbeat({k: v for k, v in seen.items()
                       if k != "_meta" and isinstance(v, dict) and "source" in v},
-                     {"new_listings": [], "restocks": [], "price_drops": [], "back_soon": []}))
+                     {"new_listings": [], "restocks": [], "price_drops": [], "back_soon": [], "landed": []}))
 
 
 def main():
