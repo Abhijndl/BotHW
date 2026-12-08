@@ -3618,7 +3618,7 @@
   "fc_23351188": {
     "stock": "in_stock",
     "name": "Hot Wheels 131/250 Fiat Beast of Turn Die Cat Free Wheel Toy Car- Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-131-250-fiat-beast-of-turn-die-cat-free-wheel-toy-car-red/23351188/product-detail",
     "first_seen": "2026-07-20T08:21:54",
@@ -5169,7 +5169,7 @@
   "fc_23346404": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel 166/250 Twin Tags - Pink",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-166-250-twin-tags-pink/23346404/product-detail",
     "first_seen": "2026-07-30T05:22:14",
@@ -10665,6 +10665,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-08T12:56:20",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14234,7 +14235,7 @@
     "fc_listed_at": "2026-12-08T12:45:00",
     "fc_api_seen_at": "2026-12-08T12:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-02T12:14:32",
@@ -14737,16 +14738,16 @@
     "tg_upd": 377047319,
     "health": {
       "mg": {
-        "ok": 1796734326
+        "ok": 1796734681
       },
       "fc_www": {
-        "ok": 1796734408
+        "ok": 1796734697
       },
       "fc_cart": {
-        "ok": 1796734409
+        "ok": 1796734698
       },
       "kd": {
-        "ok": 1796734399
+        "ok": 1796734698
       }
     }
   },
@@ -15081,6 +15082,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-08T12:54:36",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15455,6 +15457,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-08T12:56:20",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -23374,7 +23377,7 @@
   "fc_24776089": {
     "stock": "in_stock",
     "name": "Hot Wheels Time shifter (109/250) Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-time-shifter-109-250-toy-car-yellow/24776089/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -24359,7 +24362,7 @@
   "fc_24783697": {
     "stock": "in_stock",
     "name": "Hot Wheel RIDGE CREST GT (246/250) Toy Car - GREEN",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheel-ridge-crest-gt-246-250-toy-car-green/24783697/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -26250,7 +26253,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -26849,12 +26852,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T17:00:00",
-    "fc_api_seen_at": "2026-12-08T12:30:00",
+    "fc_api_seen_at": "2026-12-08T12:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-08T12:39:51",
+    "fc_off": "2026-12-08T12:54:36",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -26862,7 +26865,8 @@
     "last_ring": "2026-12-04T23:03:06",
     "alert_log": [
       "2026-12-04T23:03:04"
-    ]
+    ],
+    "fc_pgin": "2026-12-08T12:45:00"
   },
   "fc_22123860": {
     "stock": "in_stock",
@@ -27027,7 +27031,7 @@
     "fc_listed_at": "2026-12-08T12:45:00",
     "fc_api_seen_at": "2026-12-08T12:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-29T10:42:24",
@@ -28055,7 +28059,7 @@
     "fc_listed_at": "2026-12-08T12:45:00",
     "fc_api_seen_at": "2026-12-08T12:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -30886,7 +30890,6 @@
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-08T10:41:27",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-08T09:25:25",
     "fc_lst_seen": "2026-12-08T12:30:00",
     "fc_gone": "2026-12-08T10:41:27",
@@ -30976,7 +30979,6 @@
     "fc_phantom": "2026-12-07T09:11:15",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-08T08:23:24",
     "fc_lst_seen": "2026-12-08T08:45:00",
     "fc_gone": "2026-12-08T08:22:18",
@@ -31000,7 +31002,7 @@
     "fc_listed_at": "2026-12-08T12:45:00",
     "fc_api_seen_at": "2026-12-08T12:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-08T09:31:40",
