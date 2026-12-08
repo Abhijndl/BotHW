@@ -10659,19 +10659,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-08T16:00:00",
+    "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T16:08:16",
+    "fc_off": "2026-12-08T16:23:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-08T16:00:00"
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -14745,16 +14745,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796746808
+        "ok": 1796747164
       },
       "fc_www": {
-        "ok": 1796746902
+        "ok": 1796747219
       },
       "fc_cart": {
-        "ok": 1796746903
+        "ok": 1796747218
       },
       "kd": {
-        "ok": 1796746903
+        "ok": 1796747198
       }
     },
     "sent": [
@@ -14771,7 +14771,8 @@
       1796744726,
       1796746551,
       1796746655,
-      1796746668
+      1796746668,
+      1796746953
     ],
     "digest_on": "2026-12-08"
   },
@@ -15477,13 +15478,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-08T16:00:00",
+    "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T16:08:16",
+    "fc_off": "2026-12-08T16:23:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15491,7 +15492,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-08T16:00:00"
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -16641,7 +16642,7 @@
   "fc_24475737": {
     "stock": "in_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16795,7 +16796,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -16943,7 +16944,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -17645,13 +17646,15 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24503311",
+    "fc_off": "2026-12-08T16:23:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-08T16:15:00",
     "alert_log": [
       "2026-12-04T23:02:40"
-    ]
+    ],
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_24514780": {
     "stock": "in_stock",
@@ -23364,7 +23367,7 @@
     "fc_listed_at": "2026-12-08T16:15:00",
     "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-08T04:04:51",
@@ -27074,7 +27077,7 @@
     "fc_listed_at": "2026-12-08T16:15:00",
     "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-29T10:42:24",
@@ -28105,7 +28108,7 @@
     "fc_listed_at": "2026-12-08T16:15:00",
     "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -29213,7 +29216,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T16:00:00"
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29537,12 +29540,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-08T16:00:00",
+    "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-08T16:05:07",
+    "fc_off": "2026-12-08T16:26:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29550,7 +29553,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-08T16:00:00"
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -29577,7 +29580,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T16:00:00"
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -29651,7 +29654,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T16:00:00"
+    "fc_pgin": "2026-12-08T16:15:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -30406,7 +30409,7 @@
     "fc_pgin": "2026-12-08T16:15:00"
   },
   "fc_25052718": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Carbonator Die cast car(Mid engines series) #20/250 , -Multicolor",
     "price": "₹164",
     "source": "firstcry",
@@ -30414,13 +30417,13 @@
     "first_seen": "2026-11-24T04:00:00",
     "last_seen": "2026-12-08T16:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-06T08:50:58",
+    "last_restock_alert": "2026-12-08T16:22:32",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T16:15:00",
     "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-02T17:20:00",
@@ -30429,9 +30432,8 @@
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T09:09:04",
     "fc_lst_seen": "2026-12-08T16:15:00",
-    "fc_gone": "2026-12-08T16:14:54",
     "alert_log": [
-      "2026-12-06T08:50:58"
+      "2026-12-08T16:22:32"
     ],
     "fc_pgin": "2026-12-08T16:15:00"
   },
@@ -30768,7 +30770,7 @@
   "fc_25045673": {
     "stock": "in_stock",
     "name": "Hot Wheels Porsche 908-3 Gulf Racing Die Cast Car- Blue Livery",
-    "price": "₹179",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-porsche-908-3-gulf-racing-die-cast-car-blue-livery/25045673/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31080,7 +31082,7 @@
     "fc_listed_at": "2026-12-08T16:15:00",
     "fc_api_seen_at": "2026-12-08T16:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-08T09:31:40",
