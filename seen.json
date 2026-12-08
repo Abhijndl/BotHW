@@ -2712,7 +2712,7 @@
   "fc_22600231": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Diecast Toy Car HW Hot Rods Free Wheel Model with Smooth Rolling Wheels Pack of 5 - Multicolor",
-    "price": "₹809",
+    "price": "₹899",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-diecast-toy-car-hw-hot-rods-free-wheel-model-with-smooth-rolling-wheels-pack-of-5-multicolor/22600231/product-detail",
     "first_seen": "2026-07-18T07:36:21",
@@ -3619,7 +3619,7 @@
   "fc_23351188": {
     "stock": "in_stock",
     "name": "Hot Wheels 131/250 Fiat Beast of Turn Die Cat Free Wheel Toy Car- Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-131-250-fiat-beast-of-turn-die-cat-free-wheel-toy-car-red/23351188/product-detail",
     "first_seen": "2026-07-20T08:21:54",
@@ -5173,7 +5173,7 @@
   "fc_23346404": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel 166/250 Twin Tags - Pink",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-166-250-twin-tags-pink/23346404/product-detail",
     "first_seen": "2026-07-30T05:22:14",
@@ -10672,6 +10672,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-08T20:35:55",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -12920,7 +12921,7 @@
     "fc_listed_at": "2026-12-02T16:00:00",
     "fc_api_seen_at": "2026-12-08T20:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-07T08:51:02",
@@ -12935,7 +12936,7 @@
       "2026-12-06T11:37:35",
       "2026-12-07T08:40:41"
     ],
-    "fc_pgin": "2026-12-08T20:00:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -14753,16 +14754,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796762047
+        "ok": 1796762407
       },
       "fc_www": {
-        "ok": 1796762112
+        "ok": 1796762457
       },
       "fc_cart": {
-        "ok": 1796762102
+        "ok": 1796762455
       },
       "kd": {
-        "ok": 1796762064
+        "ok": 1796762412
       }
     },
     "sent": [
@@ -15157,6 +15158,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-08T20:39:57",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15531,6 +15533,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-08T20:35:55",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -26364,7 +26367,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -26995,7 +26998,7 @@
     "fc_listed_at": "2026-12-07T15:45:00",
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "22176036",
     "fc_phantom": "2026-12-07T13:13:47",
@@ -28298,7 +28301,7 @@
     "fc_listed_at": "2026-12-07T05:00:00",
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-26T20:07:45",
@@ -28328,7 +28331,7 @@
     "fc_listed_at": "2026-11-19T13:45:00",
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-27T03:06:03",
@@ -28435,7 +28438,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T07:30:00",
-    "fc_api_seen_at": "2026-12-08T20:00:00",
+    "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -28450,7 +28453,7 @@
       "2026-12-08T06:21:46",
       "2026-12-08T11:26:55"
     ],
-    "fc_pgin": "2026-12-08T20:00:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_24961457": {
     "stock": "out_of_stock",
@@ -28498,7 +28501,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T07:00:00",
-    "fc_api_seen_at": "2026-12-08T20:00:00",
+    "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -28513,7 +28516,7 @@
       "2026-12-08T05:54:26",
       "2026-12-08T14:34:04"
     ],
-    "fc_pgin": "2026-12-08T20:00:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_24961455": {
     "stock": "out_of_stock",
@@ -28559,7 +28562,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T06:30:00",
-    "fc_api_seen_at": "2026-12-08T20:00:00",
+    "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -28576,7 +28579,7 @@
       "2026-12-07T15:10:54",
       "2026-12-07T17:04:47"
     ],
-    "fc_pgin": "2026-12-08T20:00:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "kd_RWg8ZDyLKe": {
     "stock": "out_of_stock",
@@ -29232,7 +29235,7 @@
   "fc_24999461": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Premium Scudeia Ferrari HP -Red /Black",
-    "price": "₹719",
+    "price": "₹799",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-premium-scudeia-ferrari-hp-red-black/24999461/product-detail",
     "first_seen": "2026-11-16T10:30:00",
@@ -29245,7 +29248,7 @@
     "fc_listed_at": "2026-12-08T20:30:00",
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "0",
     "fc_phantom": "2026-12-07T04:27:04",
@@ -29286,7 +29289,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29610,12 +29613,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-08T20:15:00",
+    "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-08T20:17:01",
+    "fc_off": "2026-12-08T20:40:53",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29623,7 +29626,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -29650,7 +29653,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -29724,7 +29727,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -30041,7 +30044,7 @@
   "fc_24700957": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Premium Formula 1 Toy Car 2-Pack, Set of 2 1:64 Scale Die-Cast McLaren Formula 1 Racecars Featuring #81 Oscar Piastri & #4 Lando Norris - Height 2.5",
-    "price": "₹1799",
+    "price": "₹1999",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-premium-formula-1-toy-car-2-pack-set-of-2-1-64-scale-die-cast-mclaren-formula-1-racecars-featuring-81-oscar-piastri-and-4-lando-norris-heig/24700957/product-detail",
     "first_seen": "2026-11-23T06:30:00",
@@ -30252,13 +30255,13 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T17:30:00",
-    "fc_api_seen_at": "2026-12-08T20:15:00",
+    "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:01",
-    "fc_off": "2026-12-08T20:22:20",
+    "fc_off": "2026-12-08T20:40:53",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T09:50:48",
@@ -30266,7 +30269,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_25045669": {
     "stock": "in_stock",
@@ -30312,7 +30315,7 @@
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T17:14:52",
     "fc_new_pending": "2026-11-24T04:00:52",
@@ -30374,7 +30377,7 @@
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T17:59:08",
     "fc_new_pending": "2026-11-24T04:00:52",
@@ -30406,7 +30409,7 @@
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T18:29:25",
     "fc_new_pending": "2026-11-24T04:00:52",
@@ -30447,7 +30450,7 @@
     "alert_log": [
       "2026-12-08T17:06:17"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_25052046": {
     "stock": "in_stock",
@@ -30475,7 +30478,7 @@
     "alert_log": [
       "2026-12-08T08:04:44"
     ],
-    "fc_pgin": "2026-12-08T20:15:00"
+    "fc_pgin": "2026-12-08T20:30:00"
   },
   "fc_25052718": {
     "stock": "in_stock",
@@ -30506,13 +30509,13 @@
       "2026-12-08T16:22:32",
       "2026-12-08T19:55:12"
     ],
-    "fc_pgin": "2026-12-08T20:15:00",
+    "fc_pgin": "2026-12-08T20:30:00",
     "fc_open_at": "2026-12-08T19:55:12"
   },
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31062,7 +31065,7 @@
   "fc_25045657": {
     "stock": "in_stock",
     "name": "Hot Wheels Corvette C7 Z06 (Hw Night Speed Series) Die Cast Model - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-corvette-c7-z06-hw-night-speed-series-die-cast-model-white/25045657/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31094,7 +31097,7 @@
   "fc_25045655": {
     "stock": "in_stock",
     "name": "Hot Wheels Ford F-150 Lightning Super truck Die Cast Model White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ford-f-150-lightning-super-truck-die-cast-model-white/25045655/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31122,7 +31125,7 @@
   "fc_25045654": {
     "stock": "in_stock",
     "name": "Hot Wheels Batmobile (Batman Series) Die Cast Model Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31341,11 +31344,11 @@
     "fc_listed_at": "2026-12-08T20:30:00",
     "fc_api_seen_at": "2026-12-08T20:30:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:20:42",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_lst_on": "2026-12-08T17:55:57",
     "fc_lst_seen": "2026-12-08T19:15:00",
     "fc_gone": "2026-12-08T18:20:42",
