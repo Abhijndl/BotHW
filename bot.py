@@ -434,12 +434,10 @@ FC_COUPON = re.sub(r"[^A-Za-z0-9_-]", "", os.getenv("FC_COUPON", ""))[:30]
 
 
 def alert_buttons(items: list) -> dict | None:
-    """Mute buttons, plus Cart / Shortlist / coupon buttons for FirstCry alerts."""
+    """Mute buttons, plus Cart / coupon buttons for FirstCry alerts."""
     kb = list((mute_buttons(items) or {}).get("inline_keyboard") or [])
     if TG_BUTTONS and TG_LINK_BUTTONS and any(d.get("source") == "firstcry" for d in items):
         row = [{"text": "🛒 Cart", "url": "https://www.firstcry.com/cart"}]
-        if any(d.get("fc_fast") for d in items):
-            row.append({"text": "♡ Shortlist", "url": "https://www.firstcry.com/myshortlist"})
         fc = next((d for d in items if d.get("source") == "firstcry"), {})
         if FC_COUPON and fc_coupon_ok(str(fc.get("id", ""))[3:]) is not False:
             row.append({"text": f"📋 {FC_COUPON}", "copy_text": {"text": FC_COUPON}})
@@ -581,7 +579,7 @@ def merge_and_save_seen(seen: dict, current: dict) -> None:
                   "fc_listed_at", "fc_api_seen_at", "fc_trusted", "fc_live", "fc_lst", "fc_gid", "fc_phantom",
                   "fc_new_pending", "fc_pb", "fc_arr", "fc_off", "fc_cart",
                   "fc_svc", "fc_lst_on", "fc_lst_seen", "last_ring", "fc_hold", "fc_gone", "alert_log",
-                  "fc_landed", "fc_pgin"):
+                  "fc_landed", "fc_pgin", "fc_lopen"):
             v = d.get(k, prev.get(k, ""))
             if k in ("hm_verified_at", "fc_listed_at", "fc_api_seen_at", "fc_lst_seen", "fc_pgin") and isinstance(v, str):
                 v = _bucket(v)
@@ -2434,6 +2432,11 @@ FC_RELEASE_CONFIRM_S = float(os.getenv("FC_RELEASE_CONFIRM_S", "5"))
 FC_RELEASE_TAT_MAX = float(os.getenv("FC_RELEASE_TAT_MAX", "10"))
 # v18.6: off - the Ford GT40 sold 235 units from Profile while its page never sold it
 FC_RELEASE_LIVE_H = float(os.getenv("FC_RELEASE_LIVE_H", "0"))
+# v18.8: a page-0 release alerts only once FirstCry's in-stock list for your pincode has it
+FC_RELEASE_NEED_LIST = os.getenv("FC_RELEASE_NEED_LIST", "false").lower() == "true"
+# v18.8: a car alerted while its page said 0 alerts again once it really goes on sale
+ALERT_OPENED = os.getenv("ALERT_OPENED", "false").lower() == "true"
+FC_OPEN_READS = max(0, int(os.getenv("FC_OPEN_READS", "3")))
 
 
 _FC_PGIN_SEED = {}
@@ -3480,7 +3483,8 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
         hi = _fc_tat_hi(a)
         pgin = v.get("fc_pgin") or _fc_pgin_seed().get(p, "")
         live = not fresh or FC_RELEASE_LIVE_H <= 0 or _hours_since(pgin) < FC_RELEASE_LIVE_H
-        return enough(p, a, v) and (hi is None or hi <= FC_RELEASE_TAT_MAX) and live
+        listed = not fresh or not FC_RELEASE_NEED_LIST or on_list(p)
+        return enough(p, a, v) and (hi is None or hi <= FC_RELEASE_TAT_MAX) and live and listed
 
     def list_fresh(p):
         """…and it came onto that list in the last FC_FRESH_MIN minutes"""
@@ -3496,6 +3500,11 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
             and ((prev_fc.get(p) or {}).get("fc_live") != "page 0" or (slot + int(p)) % FC_LIVE_RECHECK == 0
                  or _fc_target(p, prev_fc.get(p) or {}) or on_list(p)
                  or (FC_FRESH_UNITS and (a.get("n") or 0) >= FC_FRESH_UNITS))]
+    if ALERT_OPENED:
+        # v18.8: alerted while its page said 0 - its page every pass, to catch it opening
+        want += [p for p, a in res.items() if a.get("ok") and page_cs(p) is None
+                 and (prev_fc.get(p) or {}).get("stock") == "in_stock"
+                 and (prev_fc.get(p) or {}).get("fc_pb") == "cart"][:FC_OPEN_READS]
     # v17.2: 🎯 cars first — 23 Oct the Custom Otto sat in the cart with its page
     # at 0 for 25 min, then sold its one unit 37 s after it went on sale
     want.sort(key=lambda p: not _fc_target(p, prev_fc.get(p) or {}))
@@ -3601,9 +3610,12 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
         cart = "y" if cart_ok else "n"
         n_yes += buy
         r = recs.get(p)
+        # v18.8: alerted while its page said 0 - news once its page sells it or the in-stock list has it
+        opening = bool(ALERT_OPENED and buy and before == "in_stock" and v.get("fc_pb") == "cart"
+                       and ((cs_ or 0) > 0 or (on_list(p) and not v.get("fc_lopen"))))
         if r is None:
             if (v.get("stock") == st and v.get("fc_cart") == cart and (v.get("fc_hold") or "") == hold_at
-                    and (v.get("fc_landed") or "") == landed_at):
+                    and (v.get("fc_landed") or "") == landed_at and not opening):
                 continue                           # nothing new (v18.5: a new hold is news to keep)
             if not hw(v):
                 continue
@@ -3675,10 +3687,18 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
                 r["fc_pb"] = "cart" if (fast or not cs_ or cs_ <= 0) else ""
             else:
                 r["fc_pb"] = "cart" if (fast or v.get("fc_pb") == "cart") else ""
+            # v18.8: page 0 but on FirstCry's in-stock list - orderable from Profile (once a release)
+            if on_list(p):
+                r["fc_lst_now"] = "list"
+            lopen = (v.get("fc_lopen") or "") if before == "in_stock" else ""
+            if r["fc_pb"] == "cart" and on_list(p):
+                lopen = lopen or time.strftime("%Y-%m-%dT%H:%M:%S")
+            r["fc_lopen"] = lopen if r["fc_pb"] == "cart" else ""
             n_in += before != "in_stock"
         else:
             r["stock_count"] = None
             r["fc_pb"] = ""
+            r["fc_lopen"] = ""
             if short:
                 r["fc_live"] = "last unit"          # on sale, but fewer units than you asked for
             elif hold:
@@ -5921,6 +5941,17 @@ def compute_changes(current: dict, seen: dict) -> dict:
             # all along, alerted 62 times): the record is corrected quietly.
             is_correction = True
         log = [t for t in (prev.get("alert_log") or []) if isinstance(t, str) and _hours_since(t) < 24]
+        # v18.8: alerted while its page said 0 - now its page sells it, or the in-stock list has it
+        if (ALERT_OPENED and d.get("source") == "firstcry" and stock == "in_stock" and prev_stock == "in_stock"
+                and prev.get("fc_pb") == "cart" and not d.get("fc_first_read")):
+            how = ("page" if d.get("fc_pb") != "cart" and _hours_since(d.get("fc_pgin", "")) * 60 <= 5
+                   else "list" if d.get("fc_lopen") and not prev.get("fc_lopen") else "")
+            if how:
+                restocks.append({**d, "fc_opened": how})
+                prev["last_restock_alert"] = now
+                prev["alert_log"] = (log + [now])[-6:]
+                prev["fc_pb"] = d.get("fc_pb") or ""
+                prev["fc_lopen"] = d.get("fc_lopen") or ""
         if (back and not is_correction
                 and _hours_since(prev.get("last_restock_alert", "")) >= cooldown):
             # a new listing first seen sold out (its NEW alert went unsent) that
@@ -6101,6 +6132,22 @@ def _hw_line(d) -> str:
     return " · ".join(bits)
 
 
+def _fc_buy_note(d) -> str:
+    """How to order a FirstCry car whose page may still say Out of Stock."""
+    if d.get("fc_opened") == "list":
+        return ("✅ on FirstCry's in-stock list now: if its page still says Out of Stock, "
+                "add it from your Profile → Recently Viewed")
+    if d.get("fc_opened"):
+        return "✅ its page sells it now"
+    if not d.get("fc_fast"):
+        return ""
+    if d.get("fc_lst_now") == "list":
+        return "📄 its page may still say Out of Stock: if so, add it from your Profile → Recently Viewed"
+    # v18.8: Shortlist, Top Picks and Recently Viewed all said Out of Stock (Ferrari 308 GTS, 8 Dec)
+    return ("⏳ FirstCry's cart has it, but its page and the app may still say Out of Stock"
+            + (": I'll alert again the moment its page opens" if ALERT_OPENED else ""))
+
+
 def _line(d, extra="") -> str:
     tag = SRC.get(d["source"], "")
     flag = " 🎯" if _is_flagged(d) else ""
@@ -6124,10 +6171,9 @@ def _line(d, extra="") -> str:
     info = f"\n{info}" if info else ""
     if d.get("fc_cart") == "y" and d.get("fc_cart_eta"):
         info += f"\n🚚 cart says: delivery by {d['fc_cart_eta']}"
-    if d.get("fc_fast"):
-        # v17.4: a fresh release ahead of its product page
-        info += ("\n📄 on sale, but its page may still say Out of Stock: tap ♡ to shortlist it, "
-                 "then go to Profile → Shortlist and add it to the cart from there")
+    note = _fc_buy_note(d)
+    if note:
+        info += "\n" + note
     if d.get("fc_cart_unchecked"):
         info += "\n⚠️ FirstCry's cart couldn't be checked this time — check delivery before paying"
     if d.get("fc_page_unchecked"):
@@ -6194,7 +6240,7 @@ def build_alert_msgs(ch: dict) -> list:
         for d in items:
             b = _badge(d)
             if b:
-                solo.append((_priority_rank(d), b, event, d))
+                solo.append((_priority_rank(d), b, "ON SALE NOW" if d.get("fc_opened") else event, d))
     out = []
     n_solo = {}
     for _, (emoji, label), event, d in sorted(solo, key=lambda x: x[0]):
@@ -6248,6 +6294,11 @@ def build_alert(ch: dict, shown: set | None = None) -> str | None:
         parts += ["  " + _line(d) for d in news[:25]]
 
     restocks = _flagged_first(_dedupe(ch["restocks"], shown))
+    opened = [d for d in restocks if d.get("fc_opened")]
+    restocks = [d for d in restocks if not d.get("fc_opened")]
+    if opened:
+        parts.append(("\n" if parts else "") + "✅ <b>ON SALE NOW — grab it</b>")
+        parts += ["  " + _line(d) for d in opened[:25]]
     if restocks:
         parts.append(("\n" if parts else "") + "🔥 <b>BACK IN STOCK — grab it now</b>")
         parts += ["  " + _line(d) for d in restocks[:25]]
@@ -6282,8 +6333,8 @@ def build_alert(ch: dict, shown: set | None = None) -> str | None:
             head, sep, rest = _line(d).partition("\n")
             note = f"  <i>{d['fc_landed_n']} units in FirstCry's cart</i>" if d.get("fc_landed_n") else ""
             parts.append("  " + head + note + sep + rest)
-        parts.append("  FirstCry shows a 12-15 day delivery for it, so it isn't on sale yet. That usually "
-                     "changes within the hour - I'll alert you the moment it can be ordered.")
+        parts.append("  It's in FirstCry's warehouse, but not on sale yet: its page and the app still say "
+                     "Out of Stock. I'll alert you the moment it can be ordered.")
 
     if not parts:
         return None
@@ -6537,7 +6588,7 @@ def _ring_tts(picked: list) -> str:
         d, event, why = picked[0]
         price = re.sub(r"[^\d]", "", d.get("price") or "")
         s = (f"Hot Wheels alert! {_ring_what(d, why)}. {_ring_say(d['name'])}, "
-             f"{'just listed' if event.startswith('NEW') else 'back in stock'} on "
+             f"{'just listed' if event.startswith('NEW') else 'on sale now' if event.startswith('ON SALE') else 'back in stock'} on "
              f"{_RING_STORES.get(d.get('source'), d.get('source', ''))}"
              + (f", {price} rupees" if price else "") + ". Open Telegram now.")
     else:
@@ -6561,8 +6612,9 @@ def _ring_wa_text(picked: list) -> str:
             where = f" for {FC_PINCODE}" if d.get("fc_cart") == "y" else ""
             bits.append(f"⚠️ only {cnt} left{where}" if cnt <= FC_LOW_STOCK else f"✅ {cnt} left{where}")
         out.append(" · ".join(x for x in bits if x))
-        if d.get("fc_fast"):
-            out.append("📄 if its page says Out of Stock, tap ♡, then add it to the cart from Profile → Shortlist")
+        note = _fc_buy_note(d)
+        if note:
+            out.append(note)
         out.append(fc_fresh_link(d["url"]) if d.get("source") == "firstcry" else d.get("url", ""))
     if len(picked) > 5:
         out += ["", f"+{len(picked) - 5} more — see Telegram"]
@@ -6587,10 +6639,10 @@ def ring_for(seen: dict, ch: dict) -> int:
             if not why:
                 continue
             prev = seen.get(d["id"]) if isinstance(seen.get(d["id"]), dict) else {}
-            if _hours_since(d.get("last_ring") or prev.get("last_ring", "")) < RING_CAR_H:
-                continue                    # rang for this car not long ago
+            if _hours_since(d.get("last_ring") or prev.get("last_ring", "")) < RING_CAR_H and not d.get("fc_opened"):
+                continue                    # rang for this car not long ago (v18.8: not when it only now went on sale)
             ids.add(d["id"])
-            picked.append((d, event, why))
+            picked.append((d, "ON SALE NOW" if d.get("fc_opened") else event, why))
     if not picked:
         return 0
     picked.sort(key=lambda x: _priority_rank(x[0]))       # Treasure Hunts and the like first
