@@ -10663,7 +10663,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T10:14:57",
+    "fc_off": "2026-12-08T10:26:58",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14226,7 +14226,7 @@
     "fc_listed_at": "2026-12-08T10:15:00",
     "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-02T12:14:32",
@@ -14728,16 +14728,16 @@
     "tg_upd": 377047318,
     "health": {
       "mg": {
-        "ok": 1796725325
+        "ok": 1796725684
       },
       "fc_www": {
-        "ok": 1796725439
+        "ok": 1796725732
       },
       "fc_cart": {
-        "ok": 1796725440
+        "ok": 1796725733
       },
       "kd": {
-        "ok": 1796725433
+        "ok": 1796725735
       }
     }
   },
@@ -15064,13 +15064,13 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-22T15:00:00",
-    "fc_api_seen_at": "2026-12-08T10:00:00",
+    "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-08T10:12:49",
+    "fc_off": "2026-12-08T10:25:19",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15444,7 +15444,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T10:14:57",
+    "fc_off": "2026-12-08T10:26:58",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16577,7 +16577,7 @@
     "fc_listed_at": "2026-12-08T10:15:00",
     "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_phantom": "2026-11-19T09:28:53",
@@ -16593,7 +16593,7 @@
   "fc_24475737": {
     "stock": "in_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -16745,7 +16745,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -16892,7 +16892,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -26991,7 +26991,7 @@
   "fc_22125600": {
     "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Safari Die-Cast Car White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-bmw-m3-touring-safari-die-cast-car-white/22125600/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -27996,9 +27996,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T14:15:00",
-    "fc_api_seen_at": "2026-12-08T08:00:00",
+    "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-08T05:21:03",
@@ -28014,7 +28014,7 @@
     ]
   },
   "fc_24387510": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Majorette 1995 TOYOTA SUPRA JZA80 Metal Die Cast Model Car with Display Case and Rubber Tires - Yellow",
     "price": "₹809",
     "source": "firstcry",
@@ -28029,14 +28029,15 @@
     "fc_listed_at": "2026-12-08T10:15:00",
     "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_live": "not in cart",
+    "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T08:50:38",
     "fc_lst_seen": "2026-12-08T10:15:00",
+    "fc_gone": "2026-12-08T10:25:30",
     "alert_log": [
       "2026-12-07T09:11:34",
       "2026-12-07T10:43:13",
@@ -28057,9 +28058,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T14:00:00",
-    "fc_api_seen_at": "2026-12-08T08:00:00",
+    "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T13:27:15",
@@ -28315,7 +28316,7 @@
     "fc_listed_at": "2026-12-08T10:15:00",
     "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-08T07:28:25",
@@ -30430,7 +30431,7 @@
     "fc_listed_at": "2026-12-08T10:15:00",
     "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T12:42:21",
@@ -30955,16 +30956,16 @@
     "fc_listed_at": "2026-12-08T10:15:00",
     "fc_api_seen_at": "2026-12-08T10:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-08T09:31:40",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-08T09:50:48",
     "fc_lst_seen": "2026-12-08T10:15:00",
-    "fc_gone": "2026-12-08T10:10:47",
+    "fc_gone": "2026-12-08T10:28:53",
     "alert_log": [
       "2026-12-08T04:58:14",
       "2026-12-08T07:12:23",
