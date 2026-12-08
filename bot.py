@@ -7052,8 +7052,10 @@ def _utc(ts: str) -> float:
         return 0.0
 
 
-def _ist(t: float) -> str:
-    return time.strftime("%H:%M", time.gmtime(t + 19800))
+def _ist(t: float, day: str = "") -> str:
+    """India time; with the date when it isn't `day`."""
+    d = time.strftime("%Y-%m-%d", time.gmtime(t + 19800))
+    return time.strftime("%H:%M" if d == day else "%d %b %H:%M", time.gmtime(t + 19800))
 
 
 def daily_check(seen: dict, now: float | None = None) -> str:
@@ -7063,8 +7065,9 @@ def daily_check(seen: dict, now: float | None = None) -> str:
     since = now - 86400
     meta = seen.get("_meta") if isinstance(seen.get("_meta"), dict) else {}
     sent = sum(1 for t in meta.get("sent", []) if t >= since)
-    alerts = {k[3:]: sorted(_utc(a) for a in (v.get("alert_log") or []) + [v.get("last_restock_alert") or ""] if a)
+    alerts = {k[3:]: sorted({_utc(a) for a in (v.get("alert_log") or []) + [v.get("last_restock_alert") or ""] if a})
               for k, v in seen.items() if k.startswith("fc_") and isinstance(v, dict)}
+    day = time.strftime("%Y-%m-%d", time.gmtime(now + 19800))
     evs = {}
     try:
         for line in open(FC_CARTLOG, encoding="utf-8"):
@@ -7087,25 +7090,32 @@ def daily_check(seen: dict, now: float | None = None) -> str:
             if sellable and start is None:
                 start, n0 = t, f.get("n") or 0
             elif e.get("now") in ("n", "gone") and start is not None:
-                if t >= since and t - start >= 60 and not any(start - 120 <= a <= t for a in alerts.get(p, [])):
+                # a batch of 3+ that sold out within hours (single units and stock that sits for days aren't sales)
+                if (t >= since and n0 >= 3 and 60 <= t - start <= 6 * 3600
+                        and not any(start - 120 <= a <= t for a in alerts.get(p, []))):
                     missed.append((start, t, n0, v["name"]))
                 start = None
         for a in alerts.get(p, []):
             if a < since:
                 continue
             out = next((_utc(e["t"]) for e in es if _utc(e.get("t", "")) > a and e.get("now") in ("n", "gone")), None)
-            if out and out - a < FC_PHANTOM_MIN * 60:
+            if out and out - a < 300:
                 quick.append((a, out, v["name"]))
     lines = [f"📋 <b>Daily check</b> · last 24 h · {sent} alert message(s) sent"]
     if missed:
+        missed.sort(key=lambda x: (-x[2], x[0] - x[1]))
         lines.append("❌ <b>Sold while I said nothing</b>")
-        lines += [f"  • {html.escape(nm[:70], quote=False)} · on sale {_ist(a)}–{_ist(b)}" + (f" · {n} units" if n else "")
-                  for a, b, n, nm in sorted(missed)[:10]]
+        lines += [f"  • {html.escape(nm[:70], quote=False)} · on sale {_ist(a, day)}–{_ist(b, day)}"
+                  + (f" · {n} units" if n else "") for a, b, n, nm in missed[:6]]
+        if len(missed) > 6:
+            lines.append(f"  …and {len(missed) - 6} more")
     else:
         lines.append("✅ No 🎯 car sold without an alert")
     if quick:
-        lines.append("⏱ <b>Gone within minutes of the alert</b>")
-        lines += [f"  • {html.escape(nm[:70], quote=False)} · alerted {_ist(a)}, gone {_ist(b)}" for a, b, nm in sorted(quick)[:10]]
+        quick = sorted(set(quick), reverse=True)
+        lines.append(f"⏱ <b>{len(quick)} alert(s) were gone within 5 minutes</b>")
+        lines += [f"  • {html.escape(nm[:70], quote=False)} · alerted {_ist(a, day)}, gone {_ist(b, day)}"
+                  for a, b, nm in quick[:3]]
     bad = [n for n, r in (meta.get("health") or {}).items() if isinstance(r, dict) and r.get("warned")]
     lines.append("⚠️ Can't read: " + ", ".join(_health_name(n) for n in bad) if bad else "Stores: all readable")
     return "\n".join(lines)
