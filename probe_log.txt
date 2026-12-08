@@ -1,29 +1,87 @@
-[22:14:58 IST] [Dodge cart] (192, 322, '24', '6-7')
-[22:14:59 IST] [Dodge www page] {'http': 200, 'len': 167116, 'final': 'https://www.firstcry.com/hot-wheels/hot-wheels-15-dodge-challenger-srt-die-cast-car-speed-', 'CS': '0', 'ispreorder': '0', 'addtocart_btn': 7, 'notifyme': 5}
-[22:14:59 IST]    [www ref] https://CID.fcappservices.in/UserInformation/AddressService.svc
-[22:14:59 IST]    [www ref] https://CID.fcappservices.in/UserInformation/GetUserInfoService.svc
-[22:14:59 IST]    [www ref] https://CLA.fcappservices.in/login/AuthService.svc
-[22:14:59 IST]    [www ref] https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc
-[22:14:59 IST]    [www ref] https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc/json/
-[22:14:59 IST]    [www ref] https://csc.fcappservices.in/
-[22:14:59 IST]    [www ref] https://fccid.fcappservices.in/svcs/MyAccountService.svc
-[22:14:59 IST]    [www ref] https://fcfs.fcappservices.in/
-[22:14:59 IST]    [www ref] https://jarvis.fcappservices.in/
-[22:14:59 IST]    [www ref] https://tatpdp.fcappservices.in/
-[22:14:59 IST]    [www ref] //www.firstcry.com/svcs/MyAccountService.svc
-[22:14:59 IST]    [www ref] /svcs/
-[22:14:59 IST]    [www ref] /svcs/CommonService.svc/
-[22:14:59 IST]    [www ref] /svcs/HomePage.svc/
-[22:14:59 IST]    [www ref] /svcs/LoyaltyCash.svc
-[22:14:59 IST]    [www ref] /svcs/MyAccountService.svc
-[22:14:59 IST]    [www ref] /svcs/homepage.svc
-[22:14:59 IST]    [www ref] https://fccid.fcappservices.in/svcs/MyAccountService.svc
-[22:15:00 IST] [Dodge m page] failed Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'm.firstcry.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
-[22:15:01 IST] [Ferrari cart] (457, 478, '24', '6-7')
-[22:15:02 IST] [Ferrari www page] {'http': 200, 'len': 166679, 'final': 'https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-', 'CS': '0', 'ispreorder': '0', 'addtocart_btn': 7, 'notifyme': 5}
-[22:15:03 IST] [Ferrari m page] failed Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'm.firstcry.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
-[22:15:04 IST] [Porsche908 cart] (669, 675, '24', '6-7')
-[22:15:05 IST] [Porsche908 www page] {'http': 200, 'len': 174731, 'final': 'https://www.firstcry.com/hot-wheels/hot-wheels-porsche-908-3-gulf-racing-die-cast-car-blue', 'CS': '0', 'ispreorder': '0', 'addtocart_btn': 7, 'notifyme': 5}
-[22:15:06 IST] [Porsche908 m page] failed Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'm.firstcry.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
-[22:15:06 IST] [hosts on Dodge pages] ['arabiaparenting.firstcry.com', 'banglaparenting.firstcry.com', 'checkout.firstcry.com', 'csc.fcappservices.in', 'fccid.fcappservices.in', 'fcfs.fcappservices.in', 'hindiparenting.firstcry.com', 'jarvis.fcappservices.in', 'marathiparenting.firstcry.com', 'parenting.firstcry.ae', 'parenting.firstcry.com', 'tatpdp.fcappservices.in', 'www.firstcry.ae', 'www.firstcry.com', 'www.firstcry.sa']
-[22:15:06 IST] done
+[22:17:37 IST] [Dodge page #0] http 200 CS=324 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 1, 'Bestseller': '0'}
+[22:17:37 IST]    dodge keys: ['Af', 'At', 'Bestseller', 'CCOI', 'CIi', 'CIns', 'CMatN', 'CS', 'CWt', 'ClubPerDcost', 'Dis', 'EC', 'Gid', 'Img', 'MLfb', 'MLft', 'MLttb', 'MSh', 'MW', 'Mc', 'Ms', 'OffTyp', 'PerDcost', 'ProductStyle', 'QueCount', 'Rqty', 'SCF', 'SDis', 'SOID', 'cancellation', 'cfabric', 'cgroup1', 'cgroup2', 'clubDisc', 'cmpl', 'col', 'collectiontag', 'cpntxt', 'elaunchoff', 'eurosizes', 'extrawarm', 'fgift', 'hashAgeG', 'hashCols', 'isPremium', 'ispreorder', 'minQty', 'mompick', 'mostgifted', 'mrp', 'new', 'offendtoday', 'onlyonfc', 'pd', 'pid', 'pn', 'pricemightincrease', 'qty', 'recSize', 'superSaver', 'sz', 'unit', 'w', 'warranty']
+[22:17:38 IST] [Ferrari page #0] http 200 CS=0 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 0, 'Bestseller': '0'}
+[22:17:39 IST] [Porsche908 page #0] http 200 CS=0 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 0, 'Bestseller': '0'}
+[22:17:45 IST] [Dodge page #1] http 200 CS=324 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 1, 'Bestseller': '0'}
+[22:17:46 IST] [Ferrari page #1] http 200 CS=0 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 0, 'Bestseller': '0'}
+[22:17:48 IST] [Porsche908 page #1] http 200 CS=0 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 0, 'Bestseller': '0'}
+[22:17:54 IST] [Dodge page #2] http 200 CS=324 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 1, 'Bestseller': '0'}
+[22:17:55 IST] [Ferrari page #2] http 200 CS=0 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 0, 'Bestseller': '0'}
+[22:17:56 IST] [Porsche908 page #2] http 200 CS=0 keys=64 other={'Rqty': 5, 'qty': 1, 'minQty': 0, 'Bestseller': '0'}
+[22:18:01 IST] [PAGE] https://www.firstcry.com/myshortlist -> 200 https://www.firstcry.com/myshortlist len=120561
+[22:18:01 IST]    scripts: ['jquery.2.0.0.min.js', 'cart-deployment-v2.16.min.js', 'master-common.v2.25.min.js?20261208', 'footer_menuext.1.1.min.js', 'myshortlist.min.1.6.js', 'jssdk-jarviscoreindia.js?v=08122026', 'menu-1.14-mg-head.min.js?20261208', 'footerstrip3.0.min.js', 'internalwebengage.min.js']
+[22:18:01 IST]    inline: //cdn.fcglcdn.com/brainbees/php/js/myshortlist.min.1.6.js
+[22:18:01 IST]    inline: //cdn.fcglcdn.com/brainbees/php/m/css/shortlistnew1.5.min.css
+[22:18:01 IST]    inline: //www.firstcry.com/m/login?URL=https://www.firstcry.com/myshortlist
+[22:18:01 IST]    inline: //www.firstcry.com/m/login?https://www.firstcry.com/myshortlist
+[22:18:01 IST]    inline: //www.firstcry.com/myshortlist
+[22:18:01 IST]    inline: <app-shortlist
+[22:18:01 IST]    inline: ></app-shortlist>
+[22:18:01 IST]    inline: >Shortlist
+[22:18:01 IST]    inline: >Shortlist</a></li>
+[22:18:01 IST]    inline: >Shortlist</span></a></span>
+[22:18:02 IST]    inline: //cdn.fcglcdn.com/brainbees/community/jarvissdk/jssdk-jarviscoreindia.js?v=08122026
+[22:18:02 IST]    inline: https://jarvis.fcappservices.in/
+[22:18:04 IST]    [JS cart-deployment-v2.16.min.js] 110166 bytes
+[22:18:04 IST]        ie("FC_product_saved")) { setTimeout(function () { $(".my_v_cart #Shortlist_Container .shortlistdata").scrollTop(0) }, 200) } else { GetCartShortlistProduct(); ShortlistCookie = CartGetCookie("FC_product_saved") } } else { GetCartShortlistProduct(); ShortlistCookie = CartGetCookie("FC_product_saved"
+[22:18:04 IST]        _for_cart_v2_"); if (cart.indexOf("900000915") > -1) { RemoveFromCart("900000915", "NO", "0", true, this); return false } } function GetCartShortlistProduct() { var auth = $.cookie("FC_AUTH"); var f = CartGetCookie("FC_product_saved"); $(".my_v_cart #Shortlist_Container .shortlistdata").css("width",
+[22:18:04 IST]        h + '"}' } else { var a = " /api/product/info/ShowMyRecentShortList"; var data = '{"productID":"' + f + '"}' } CartAjaxCall(a, data, SetCartShortlistProduct) } else { $(".my_v_cart #Shortlist_Container .shortlistdata").html("<span class='lft' style='font-size: 18px;margin-bottom:100px;'>Save product
+[22:18:04 IST]        crs_heading").hide(); setTimeout(function () { $(".my_v_cart #Shortlist_Container .shortlistdata").scrollTop(0) }, 200) } } function SetCartShortlistProduct(d) { var ShorlistJsonData = JSON.parse(d.ShowMyRecentShortList); var ShortRedictURL = ""; $(".my_v_cart #Shortlist_Container .shortlistdata").h
+[22:18:04 IST]         t + "|Bulk-Shortlist", "Page-" + trackPage, "0") } else if (strip == 2) { settracknew("Buynownew", "Product-" + e + "|offer-" + t + "|Bulk-RecentViewed", "Page-" + trackPage, "0") } else if (strip == 3) { settracknew("Buynownew", "Product-" + e + "|offer-" + t + "|Bulk-QuickReorder", "Page-" + trac
+[22:18:05 IST]    [JS master-common.v2.25.min.js?20261208] 109214 bytes
+[22:18:05 IST]        onst datanew='{"clientId": "'+clientId+'",  "uID": "'+uID+'"}';try{$.ajax({type:"POST",url:"https://jarvis.fcappservices.in/api/getAuthToken",data:datanew,dataType:"json",contentType:"application/json; charset=utf-8",processData:true,headers:{"Content-Type":"application/json",adv
+[22:18:06 IST]    [JS myshortlist.min.1.6.js] 68500 bytes
+[22:18:06 IST]        onst loadmyshortlist=function(){let shorlist_htm="",fc_auth=get_cookie("FC_AUTH"),shortlist=get_cookie("FC_product_saved"),url=node_url+"api/shortlist",pcode=typeof getCookie("globalPincode")!="undefined"&&getCookie("globalPincode")!=null&&getCookie("globalPincode")!=""?getCookie("globalPincode"):0,
+[22:18:06 IST]        return str};const RemoveSelected=function(a,b,c){var auth=getCookie("FC_AUTH");if(auth!=undefined&&auth!=null&&auth!=""){var d=node_url+"api/shortlist/down",e='{"productID":"'+b+'","ftk":"'+auth+'"}';$.ajax({async:!0,type:"POST",url:d,data:e,contentType:"application/json; charset=utf-8",dataType:"js
+[22:18:06 IST]    [JS jssdk-jarviscoreindia.js?v=08122026] 117542 bytes
+[22:18:06 IST]                                postMethod("https://jarvis.fcappservices.in/api/updateEmailId", r, {
+[22:18:06 IST]                    register_event: "https://jarvis.fcappservices.in/api/registereventmodel",
+[22:18:06 IST]                    jarvis_auth: "https://jarvis.fcappservices.in/api/getAuthToken"
+[22:18:06 IST]                    webpush_settings: "https://jarvis.fcappservices.in/api/getwebpushsettings",
+[22:18:07 IST]    [JS footerstrip3.0.min.js] 165756 bytes
+[22:18:07 IST]                        fngetShortListData("", "" + stripumail + "", "sh");
+[22:18:07 IST]                        fngetShortListData("", "" + stripumail + "", "recv");
+[22:18:07 IST]                    fngetShortListData("" + pid + "", "" + stripumail + "", "" + shrecflg + "");
+[22:18:07 IST]                    fngetShortListData("" + pid + "", "" + stripumail + "", "" + shrecflg + "");
+[22:18:07 IST]                                        "|Bulk-RecentViewed",
+[22:18:07 IST]                                    "Product-" + rermvarr[i] + "|offer-NO|Bulk-RecentViewed",
+[22:18:07 IST]                        m = "/api/ShowMyRecentViewList";
+[22:18:07 IST]                        m = "/api/product/info/ShowMyRecentViewList";
+[22:18:07 IST]    [JS internalwebengage.min.js] 13278 bytes
+[22:18:07 IST]        ccesstoken="";var gar_acc="";var cuid="";var os=window.navigator.platform;var authurlparam="https://jarvis.fcappservices.in/api/getAuthToken";setcuid();function setcuid(){try{cuid=getCookie("fc_eng_cur_sid");if(!cuid){cuid=Math.random().toString(36).substr(2,9);intSetCookie("fc_e
+[22:18:07 IST]        thurl);try{xhr.onreadystatechange=function(){if(xhr.readyState>3&&xhr.status==200){var url="https://jarvis.fcappservices.in/api/updateCustomAttributes";var checkcity=JSON.parse(this.responseText);var dataset={newAttributes:{country_$string:"india",city_$string:checkcity.distance.
+[22:18:07 IST]        }var url=window.location.href;try{var dataauth={clientId:"FC_INDIA",uID:cuid};var urlparam="https://jarvis.fcappservices.in/api/registereventmodel";if(fcauthkey&&gar_cookie==""){genrateAuthKey(dataauth,browsertype,os,cuid,fcauthkey,urlparam,datanew,authurlparam,"0")}else{register
+[22:18:07 IST]        turn"desktop"}}}catch(er){return"desktop"}}function setMasterInfo(datanew){try{var authurl="https://jarvis.fcappservices.in/api/getmasterprofileinfo";var authkey=getCookie("FC_AUTH");var dataauth={clientId:"FC_INDIA",uID:cuid};var acctok="";var urlparam="";var devicetype=getDevic
+[22:18:08 IST] [PAGE] https://www.firstcry.com/myaccount -> 404 https://www.firstcry.com/myaccount len=111686
+[22:18:08 IST]    scripts: ['jquery.2.0.0.min.js', 'cart-deployment-v2.16.min.js', 'master-common.v2.25.min.js?20261208', 'footer_menuext.1.1.min.js', 'jssdk-jarviscoreindia.js?v=08122026', 'menu-1.14-mg-head.min.js?20261208', 'footerstrip3.0.min.js', 'internalwebengage.min.js']
+[22:18:08 IST]    inline: //www.firstcry.com/myshortlist
+[22:18:08 IST]    inline: >Shortlist
+[22:18:08 IST]    inline: >Shortlist</a></li>
+[22:18:08 IST]    inline: >Shortlist</span></a></span>
+[22:18:08 IST]    inline: Shortlist
+[22:18:08 IST]    inline: Shortlist</a></li>
+[22:18:08 IST]    inline: ShortlistTab
+[22:18:08 IST]    inline: Shortlist_Container
+[22:18:08 IST]    inline: shortlist</span>
+[22:18:08 IST]    inline: shortlistdata
+[22:18:08 IST]    inline: //cdn.fcglcdn.com/brainbees/community/jarvissdk/jssdk-jarviscoreindia.js?v=08122026
+[22:18:08 IST]    inline: https://jarvis.fcappservices.in/
+[22:18:09 IST] [PAGE] https://www.firstcry.com/hot-wheels/x/25052396/product-detail -> 200 https://www.firstcry.com/hot-wheels/hot-wheels-15-dodge-challenger-srt-die-cast-car-speed-blur-serie len=167003
+[22:18:09 IST]    scripts: ['jquery.2.0.0.min.js', 'cart-deployment-v2.16.min.js', 'master-common.v2.25.min.js?20261208', 'footer_menuext.1.1.min.js', 'swiper.min.js', 'pdprevamp.1.57.min.js', 'jssdk-jarviscoreindia.js?v=08122026', 'menu-1.14-mg-head.min.js?20261208', 'footerstrip3.0.min.js', 'internalwebengage.min.js']
+[22:18:09 IST]    inline: //www.firstcry.com/myshortlist
+[22:18:09 IST]    inline: >Shortlist
+[22:18:09 IST]    inline: >Shortlist</a></li>
+[22:18:09 IST]    inline: >Shortlist</span></a></span>
+[22:18:09 IST]    inline: Shortlist
+[22:18:09 IST]    inline: Shortlist</a></li>
+[22:18:09 IST]    inline: ShortlistTab
+[22:18:09 IST]    inline: Shortlist_Container
+[22:18:09 IST]    inline: shortlist</span>
+[22:18:09 IST]    inline: shortlistdata
+[22:18:09 IST]    inline: //cdn.fcglcdn.com/brainbees/community/jarvissdk/jssdk-jarviscoreindia.js?v=08122026
+[22:18:09 IST]    inline: https://jarvis.fcappservices.in/
+[22:18:14 IST]    [JS pdprevamp.1.57.min.js] 382463 bytes
+[22:18:14 IST]        ("active");$(this).attr("data-fc-ricon","z").addClass("active");setTimeout(function(){$(".like_icon").removeClass("active")},800);Shortlist_RecentView("sh","add","y")}});$(document).on("click",".warranty",function(){showpopup("WI")});$(document).on("click",".samplingOfferlist .tnc",function(){let sa
+[22:18:14 IST]        box .sizeBox .sizetxt").removeClass("cl_ff");$(obj).addClass("activeSizeBorder");$(obj).find(".sizetxt").addClass("cl_ff")};const Shortlist_RecentView=function(p,type,yn){let CookieData="",CookieName="ProductViewed",isExits=false,a="",b;if(p=="sh"){CookieName="FC_product_saved"}CookieData=getCookie(
+[22:18:14 IST]        erimg=(he*top_all)/100}img_wid.css({left:-perXimg,top:-perimg})});$(window).load(function(){jarvisEvent();$(".footer-rtb").show();Shortlist_RecentView("pv","add","y");Shortlist_RecentView("sh","check","n")});$(document).on("mouseenter","#swiperSlider .swiper-slide.swiper-slide-active .prodbig-img, #
+[22:18:14 IST] done
