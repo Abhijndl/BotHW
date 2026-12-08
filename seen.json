@@ -14754,16 +14754,17 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796763602
+        "ok": 1796763984
       },
       "fc_www": {
-        "ok": 1796763670
+        "ok": 1796764010
       },
       "fc_cart": {
-        "ok": 1796763672
+        "ok": 1796764011
       },
       "kd": {
-        "ok": 1796763651
+        "ok": 1796763651,
+        "since": 1796763651
       }
     },
     "sent": [
@@ -27149,7 +27150,7 @@
     "fc_listed_at": "2026-12-08T21:00:00",
     "fc_api_seen_at": "2026-12-08T21:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-29T10:42:24",
@@ -28180,7 +28181,7 @@
     "fc_listed_at": "2026-12-08T21:00:00",
     "fc_api_seen_at": "2026-12-08T21:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -28473,7 +28474,7 @@
     "fc_listed_at": "2026-12-08T21:00:00",
     "fc_api_seen_at": "2026-12-08T21:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-08T07:28:25",
@@ -31346,11 +31347,11 @@
     "fc_listed_at": "2026-12-08T21:00:00",
     "fc_api_seen_at": "2026-12-08T21:00:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:20:42",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_lst_on": "2026-12-08T17:55:57",
     "fc_lst_seen": "2026-12-08T19:15:00",
     "fc_gone": "2026-12-08T18:20:42",
