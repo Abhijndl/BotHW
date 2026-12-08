@@ -1,7 +1,5 @@
-[   0.5s] [SIZE] partial-sale: 200 174 products, 44022 bytes on the wire, 331485 unpacked, 0.45s
-[   0.5s] [SIZE] in stock now: ['rayhaan-pacific-aura-partial', 'rasasi-hawas-partial', 'lattafa-angham-second-song-partial', 'paris-corner-khair-peach-delulu-partial', 'ahmed-al-maghribi-blue-by-ahmed-partial', 'maison-alhambra-jean-lowe-immortal-partial', 'khadlaj-icon-partial', 'riiffs-tahira-extrait-de-parfum-partial', 'khadlaj-cloud-candy-partial', 'ajmal-shiro-partial']
-[   0.5s] [SIZE] sample body_html: <p>Rayhaan NOCTURNO ELIXIR Partial — An aromatic, citrus and fresh spicy fragrance. It opens with a bright lift of lemon zest, bergamot and mint, settles into a heart of lavender, geranium and pineapp
-[  90.5s] [PACE] 45 reads every ~2 s for 90 s: 200x45
-[  91.0s] [CART] /cart/52673487241584:1 -> 302 Location=https://0dzeak-1m.myshopify.com/checkouts/cn/hWNK2c97QH9MeRmF9yMOJupc/en-in?_r=AQABS2PpNv5ZmpK2wr6BsGPYhWP0DOUHQCtlMlINRsyH5dgwfwKS&cart_link_id=bKvWRscu
-[  91.4s] [HOME] 200 final=https://0dzeak-1m.myshopify.com/ title='\n      WHIFF CULTURE\n' password=False
-[  91.4s] done
+[   0.5s] [PAGE] 25052763 try 0: 200 CS=None preorder=None notify=True addtocart=0 members=0
+[   0.5s] [PAGE] other fields: {}
+[   4.1s] [PAGE] 25052763 try 1: 200 CS=None preorder=None notify=True addtocart=0 members=0
+[   4.1s] [PAGE] other fields: {}
+[  11.1s] done
