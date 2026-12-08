@@ -1,15 +1,15 @@
-[   0.2s] [ONE] 200 0.15s final=https://0dzeak-1m.myshopify.com/products/ahmed-al-maghribi-kaaf-partial.js {}
-[   0.2s] [ONE] available: False [('20 ML', False, 113900)]
-[   0.4s] [API] 200 0.25s {'Age': '0', 'Cache-Control': 'public'} :: {"handle":"ahmed-al-maghribi-kaaf-partial","title":"Ahmed Al Maghribi KAAF Partial","images":["https://cdn.shopify.com/s/files/1/0890/1073/3424/files/QWERT-2026-06-09T004848.783.jpg?v=1780946341","https://cdn.shopify.com/s/files/1/0890/1073/3424/files/rn-image_picker_lib_temp_9814513a-2e4e-4ebd-ab24-233f35102988.jpg?v=1762688524"],"description":"Ahmed Al Maghribi KAAF Partial — A musky, lavender and ozonic fragrance. It opens with a bright lift of lavender, watermelon and sicilian orange, settle
-[   0.5s] [COLL partial-bottles] 200 0.08s final=https://0dzeak-1m.myshopify.com/collections/partial-bottles/products.json?limit=250 {}
-[   0.5s] [COLL partial-bottles] products=0 in stock=0
-[   0.6s] [COLL sale] 200 0.09s final=https://0dzeak-1m.myshopify.com/collections/sale/products.json?limit=250 {}
-[   0.6s] [COLL sale] products=0 in stock=0
-[   0.8s] [COLL testers] 200 0.18s final=https://0dzeak-1m.myshopify.com/collections/testers/products.json?limit=250 {}
-[   0.8s] [COLL testers] products=192 in stock=42
-[   1.0s] [CMP] next page made Age=3163: 174 items (10 in stock); live: 0 (0 in stock); common 0
-[   1.0s] [CMP] page says in stock, live says sold out: []
-[   1.0s] [CMP] page says sold out, live says in stock: []
-[   1.0s] [CMP] only on page: ['afnan-9am-dive-edp-partial', 'afnan-9pm-elixir-partial', 'afnan-9pm-night-out-partial', 'afnan-9pm-partial', 'afnan-9pm-rebel-partial', 'afnan-lynked-freedom-1', 'afnan-modest-une-partial', 'afnan-rare-carbon-partial', 'afnan-rare-reef-partial', 'afnan-supremacy-collector-s-edition-partial', 'afnan-supremacy-not-only-intense-partial', 'afnan-turathi-blue-partial', 'afnan-turathi-electric-partial', 'ahmed-al-maghribi-bin-shaikh-partial', 'ahmed-al-maghribi-blue-by-ahmed-partial']  only live: []
-[  32.8s] [RATE] 20 reads 1.5 s apart: [(200, 0.11, None, None), (200, 0.11, None, None), (200, 0.08, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.08, None, None), (200, 0.08, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.08, None, None), (200, 0.09, None, None), (200, 0.08, None, None), (200, 0.1, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.09, None, None), (200, 0.08, None, None)]
-[  32.8s] done
+[   0.2s] [COLS] 105 collections
+[   0.2s] [COLS] 'diwali-sale' title='DIWALI SALE' count=402 updated=2026-12-07T17:42:41+05:30
+[   0.2s] [COLS] 'pre-diwali-sale' title='FESTIVE SALE' count=28 updated=2026-12-07T17:42:41+05:30
+[   0.2s] [COLS] 'flash-sale' title='Flash Sale' count=71 updated=2026-12-07T17:42:41+05:30
+[   0.2s] [COLS] 'independence-day-sale' title='INDEPENDENCE DAY SALE' count=102 updated=2026-12-07T17:42:41+05:30
+[   0.2s] [COLS] 'partial-sale' title='Partials' count=174 updated=2026-12-06T17:43:12+05:30
+[   0.2s] [COLS] 'testers' title='Testers' count=196 updated=2026-12-06T17:43:12+05:30
+[   0.5s] [NEXT partial-bottles] 174 items, 11 in stock, Age=1452
+[   0.9s] [NEXT sale] 71 items, 60 in stock, Age=0
+[   1.1s] [NEXT testers] 192 items, 42 in stock, Age=3383
+[   2.3s] [MATCH] shopify 'flash-sale' (71 items, 60 in stock) vs page 'sale' (71): common=71 page-only=0 live-only=0 | page in/live out=[] | page out/live in=[]
+[   3.0s] [MATCH] shopify 'partial-sale' (174 items, 10 in stock) vs page 'partial-bottles' (174): common=174 page-only=0 live-only=0 | page in/live out=['ahmed-al-maghribi-kaaf-partial'] | page out/live in=[]
+[   3.4s] [MATCH] shopify 'testers' (192 items, 42 in stock) vs page 'testers' (192): common=192 page-only=0 live-only=0 | page in/live out=[] | page out/live in=[]
+[   3.7s] [API] keys: ['handle', 'title', 'images', 'description', 'decantIncludes', 'available', 'variants', 'sizes', 'variantDetails'] available: False variants: {"52673364197744": false} variantDetails: [{"id": "52673364197744", "title": "20 ML", "price": 1139, "available": false}] sizes: {"20 ml": false}
+[   3.7s] done
