@@ -33,7 +33,7 @@ evs = [ev("2026-12-08T12:23:04", FORD, "y", 244, "12-15", dec="hold"),       # l
        ev("2026-12-08T12:30:50", FORD, "y", 239, "6-7", dec="hold"),         # on sale from the Profile
        ev("2026-12-08T13:27:16", FORD, "gone", 0, "12-15", dec="out"),       # sold out, no alert in the window
        ev("2026-12-08T09:00:00", AUDI, "y", 5, "6-7", page=5),
-       ev("2026-12-08T09:20:00", AUDI, "gone", 0, "6-7", dec="out"),         # alerted at 09:00:30, gone 20 min later
+       ev("2026-12-08T09:03:00", AUDI, "gone", 0, "6-7", dec="out"),         # alerted at 09:00:30, gone 3 min later
        ev("2026-12-08T10:00:00", BASIC, "y", 30, "5-6", page=30),
        ev("2026-12-08T11:00:00", BASIC, "gone", 0, "5-6", dec="out"),        # not a 🎯 car: not listed
        ev("2026-12-08T03:14:04", LINC, "y", 339, "5-6", dec="hold"),
@@ -55,7 +55,7 @@ check("Ford GT40: on sale 18:00-18:57 with no alert in that time", "Ford GT40" i
       and "239 units" in txt, txt)
 check("the Lincoln was alerted: not listed as missed", "Lincoln" not in txt.split("⏱")[0], txt)
 check("a non-🎯 car isn't listed", "Bone Shaker" not in txt, txt)
-check("Audi gone 20 min after its alert", "Audi Avant" in txt and "&#x27;" not in txt and "alerted 14:30, gone 14:50" in txt, txt)
+check("Audi gone 3 min after its alert", "Audi Avant" in txt and "&#x27;" not in txt and "alerted 14:30, gone 14:33" in txt, txt)
 check("store health", "Can't read: Minifygram" in txt, txt)
 
 seen[f"fc_{FORD}"]["alert_log"].append("2026-12-08T12:31:05")
