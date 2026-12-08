@@ -1,83 +1,24 @@
 #!/usr/bin/env python3
-"""Probe #106: where Toy Deals India's FirstCry links lead (hop by hop), the checkout page's URL handling,
-and the Ferrari 308 GTS (25052440) right now."""
-import gzip, json, re, time, urllib.error, urllib.parse, urllib.request, uuid
-from urllib.parse import urljoin
+"""Probe #107: is the Ferrari 308 GTS (25052440) really selling? Cart count and isv every 15 s,
+page stock every 90 s, other pincodes once, the cart item's raw fields, and the Ford for reference."""
+import gzip, json, re, time, urllib.request, uuid
 
 T0 = time.time()
 UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+FER, FORD = "25052440", "25052763"
+RUN_S = 11 * 60
 
 
 def log(*a):
-    print(f"[{time.time() - T0:6.1f}s]", *a, flush=True)
+    print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
 
 
-class NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *a, **k):
-        return None
-
-
-op = urllib.request.build_opener(NoRedirect)
-
-
-def hop(url, timeout=20):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*", "Accept-Encoding": "gzip"})
-    try:
-        r = op.open(req, timeout=timeout)
-        b, h, c = r.read(), dict(r.headers), r.status
-    except urllib.error.HTTPError as e:
-        b, h, c = e.read() or b"", dict(e.headers or {}), e.code
-    except Exception as e:
-        return 0, {}, f"{type(e).__name__}: {e}"
-    if "gzip" in (h.get("Content-Encoding") or "").lower():
-        try:
-            b = gzip.decompress(b)
-        except Exception:
-            pass
-    return c, h, b.decode("utf-8", "replace")
-
-
-for short in ("https://bitli.in/umb47oM", "https://bitli.in/mVciEfm"):
-    url = short
-    for i in range(12):
-        c, h, body = hop(url)
-        loc = h.get("Location") or h.get("location")
-        meta = re.search(r'(?i)<meta[^>]+http-equiv=["\']?refresh[^>]+url=([^"\'>]+)', body or "")
-        js = re.search(r'(?:window\.)?location(?:\.href)?\s*=\s*["\']([^"\']+)["\']', body or "")
-        log(f"[{short[-7:]} hop {i}] {c} {url[:300]}")
-        nxt = loc or (meta.group(1) if meta else None) or (js.group(1) if js else None)
-        if not nxt:
-            log(f"   final page title: {(re.search(r'<title>(.*?)</title>', body or '', re.S) or [None, ''])[1].strip()[:120]!r}")
-            break
-        url = urljoin(url, nxt.strip())
-    log(f"[{short[-7:]}] FINAL {url}")
-    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
-    log(f"   query keys: {list(q)[:30]}")
-
-# checkout page: does it read anything from its URL (pro / pid / product)?
-c, h, page = hop("https://checkout.firstcry.com/pay")
-log(f"[PAY] {c} len={len(page)}")
-scripts = list(dict.fromkeys(urljoin("https://checkout.firstcry.com/pay", s) for s in re.findall(r'<script[^>]+src="([^"]+)"', page or "")))
-log(f"[PAY] scripts: {scripts[:20]}")
-for u in scripts[:20]:
-    c2, h2, t = hop(u)
-    if c2 != 200:
-        continue
-    for pat in (r'getParameterByName\(["\'][a-zA-Z_]+["\']\)', r'(?:location\.search|URLSearchParams)[^;]{0,120}',
-                r'["\'](?:pro|pid|productid|addtocart|buynow)["\']\s*[:=]', r'(?i)setcookie\(["\'][A-Za-z_]*cart[A-Za-z_]*["\']|cookie[^;]{0,40}cart'):
-        ms = list(re.finditer(pat, t))
-        if ms:
-            log(f"[PAY-JS] {u.rsplit('/', 1)[-1][:50]} /{pat[:40]}/ x{len(ms)}")
-            for m in ms[:3]:
-                log("      ", t[max(0, m.start() - 160):m.end() + 160].replace("\n", " "))
-
-# the Ferrari 308 GTS right now: cart for 248001 and its page
-hdr = {"User-Agent": UA, "Accept": "application/json, text/javascript, */*; q=0.01", "Accept-Encoding": "gzip",
-       "Content-Type": "application/json; charset=utf-8", "Origin": "https://checkout.firstcry.com",
-       "Referer": "https://checkout.firstcry.com/pay", "fcdid": str(uuid.uuid4()), "fingerprint": uuid.uuid4().hex}
-body = {"pro": "NO^25052440^1^0", "shipPin": "248001", "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "", "FC_AUTH": "",
-        "LT": "N", "UA": UA, "AddressType": "Home", "redesign": True}
-try:
+def cart(pid, pin="248001", qty=1, raw=False):
+    hdr = {"User-Agent": UA, "Accept": "application/json, text/javascript, */*; q=0.01", "Accept-Encoding": "gzip",
+           "Content-Type": "application/json; charset=utf-8", "Origin": "https://checkout.firstcry.com",
+           "Referer": "https://checkout.firstcry.com/pay", "fcdid": str(uuid.uuid4()), "fingerprint": uuid.uuid4().hex}
+    body = {"pro": f"NO^{pid}^{qty}^0", "shipPin": pin, "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "", "FC_AUTH": "",
+            "LT": "N", "UA": UA, "AddressType": "Home", "redesign": True}
     req = urllib.request.Request("https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc/json/LoadCart",
                                  data=json.dumps(body).encode(), headers=hdr, method="POST")
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -87,9 +28,90 @@ try:
     x = json.loads(b).get("LoadCartResult")
     while isinstance(x, str):
         x = json.loads(x)
-    for it in ((x or {}).get("pOrderSummary") or {}).get("PurchaseOrderItemList") or []:
-        log(f"[FERRARI cart] stock={it.get('CurrentStock')} wh={it.get('warehouseid')} tat={it.get('TAT')} "
-            f"edd={str(it.get('EDDate'))[:10]} st={it.get('StockType')} isv={it.get('IsServicable')}")
+    items = ((x or {}).get("pOrderSummary") or {}).get("PurchaseOrderItemList") or []
+    if raw:
+        return x, items
+    if not items:
+        return None
+    it = items[0]
+    return (it.get("CurrentStock"), it.get("IsServicable"), str(it.get("warehouseid")), it.get("TAT"),
+            str(it.get("EDDate"))[:10], it.get("Quantity"))
+
+
+try:
+    from curl_cffi import requests as cr
+except Exception:
+    cr = None
+
+
+def page(pid):
+    url = f"https://www.firstcry.com/hot-wheels/x/{pid}/product-detail?fresh={int(time.time() * 1000) % 1_000_000_000}"
+    r = cr.get(url, impersonate="chrome124", timeout=30,
+               headers={"Cache-Control": "no-cache", "Pragma": "no-cache", "Accept-Language": "en-IN,en;q=0.9"})
+    if r.status_code != 200:
+        return f"http {r.status_code}"
+    m = re.search(r"CurrentProductDetailJSON\s*=\s*\{", r.text)
+    if not m:
+        return "no json"
+    seg = r.text[m.end() - 1:m.end() + 400000]
+    k = seg.find(f'"{pid}"')
+    if k < 0:
+        return "pid not on page"
+    blk = seg[k:k + 4000]
+    cs = re.search(r'"CS"\s*:\s*"?(-?\d+)', blk)
+    pre = re.search(r'"ispreorder"\s*:\s*"?(\w+)', blk)
+    return f"CS={cs.group(1) if cs else '?'} pre={pre.group(1) if pre else '?'}"
+
+
+# the cart item's raw fields (looking for max qty / reservation fields)
+try:
+    x, items = cart(FER, raw=True)
+    if items:
+        it = items[0]
+        keep = {k: v for k, v in it.items() if not isinstance(v, (list, dict)) and len(str(v)) < 80}
+        log("[RAW item]", json.dumps(keep)[:3000])
+    s = (x or {}).get("pOrderSummary") or {}
+    log("[RAW summary keys]", [k for k in s.keys()][:80])
+    for q in (5, 20, 25):
+        x2, it2 = cart(FER, qty=q, raw=True)
+        i2 = it2[0] if it2 else {}
+        msgs = {k: v for k, v in i2.items() if re.search(r"(?i)qty|quant|max|limit|msg|error|stock", k)
+                and not isinstance(v, (list, dict))}
+        log(f"[QTY {q}]", json.dumps(msgs)[:600])
 except Exception as e:
-    log("[FERRARI cart] failed", e)
-log("done")
+    log("[RAW] failed", e)
+
+# other pincodes once
+for pin in ("110001", "400001", "560001", "700001", "600001", "500001", "302001", "160017"):
+    try:
+        log(f"[PIN {pin}]", cart(FER, pin))
+    except Exception as e:
+        log(f"[PIN {pin}] failed", e)
+    time.sleep(0.5)
+
+try:
+    log("[FORD 248001]", cart(FORD), "page", page(FORD) if cr else "-")
+except Exception as e:
+    log("[FORD] failed", e)
+
+# the Ferrari over time
+last_c, last_p, next_p = None, None, 0
+while time.time() - T0 < RUN_S:
+    try:
+        c = cart(FER)
+        if c != last_c:
+            log("[FER cart] n,isv,wh,tat,edd,qty =", c)
+            last_c = c
+    except Exception as e:
+        log("[FER cart] failed", e)
+    if cr and time.time() >= next_p:
+        try:
+            p = page(FER)
+            if p != last_p:
+                log("[FER page]", p)
+                last_p = p
+        except Exception as e:
+            log("[FER page] failed", e)
+        next_p = time.time() + 90
+    time.sleep(15)
+log("done; last cart", last_c, "last page", last_p)
