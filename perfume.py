@@ -369,7 +369,10 @@ def fetch_next(w):
 
 
 LIVE_TRUST = float(os.getenv("PERFUME_LIVE_TRUST_S", "21600"))
+LIVE_REST = float(os.getenv("PERFUME_LIVE_REST_S", "60"))
 _live_fail = {}       # watch id → when the live read last failed (for the log)
+_live_refused = {}    # watch id → refusals in a row (counts toward a hand-over)
+_live_rest = {}       # watch id → no live reads until then, after a refusal
 
 
 def fetch_live(w):
@@ -399,10 +402,14 @@ def fetch_live(w):
 def fetch(w):
     if w.get("kind") == "next":
         if w.get("live"):
-            got = fetch_live(w)
+            got = fetch_live(w) if time.time() >= _live_rest.get(w["id"], 0) else (None, "resting after a refusal")
             if got[0] is not None:
                 _live_fail.pop(w["id"], None)
+                _live_refused.pop(w["id"], None)
                 return got
+            if got[1] in REFUSED:
+                _live_refused[w["id"]] = _live_refused.get(w["id"], 0) + 1
+                _live_rest[w["id"]] = time.time() + LIVE_REST
             if time.time() - _live_fail.get(w["id"], 0) > 300:
                 log(f"{w['id']}: live stock unreadable ({got[1]}); using the cached page")
                 _live_fail[w["id"]] = time.time()
@@ -1001,6 +1008,16 @@ def flush(st, force=False):
         send(st, f"✅ {names} can be read again.")
 
 
+def refused_by(refused, sites):
+    """Who is refusing this runner, when that's worth a fresh run; else None."""
+    for x in WATCHES:
+        if x["id"] in FAST and max(refused.get(x["site"], 0), _live_refused.get(x["id"], 0)) >= 2:
+            return f"{x['store']}'s {x['label']} are"
+    if sites and all(refused.get(s, 0) >= 2 for s, _ in sites):
+        return "every store is"
+    return None
+
+
 def handoff_ok(st, now):
     """At most three early hand-overs in half an hour, so a wider block can't make runs churn."""
     st["handoffs"] = [t for t in st.get("handoffs", []) if now - t < HANDOFF_WINDOW]
@@ -1214,6 +1231,13 @@ def main():
                       and now >= pause.get(w["site"], 0)), None)
             sale = next((s for s in sites if now >= sales_due[s[0]] and now >= pause.get(s[0], 0)), None)
             if w is None and sale is None:
+                who = None if handed else refused_by(refused, sites)
+                if who and handoff_ok(st, now):
+                    handed = True
+                    if queue_next():
+                        st["handoffs"].append(int(now))
+                        log(f"{who} refusing this runner (too many requests); handing over to a fresh run")
+                        break
                 time.sleep(0.2)
                 continue
             urgent = False
@@ -1239,14 +1263,11 @@ def main():
                     except Exception as e:
                         log(f"{sale[1]}: sales check error {e!r}")
                     sales_due[sale[0]] = time.time() + SALES_EVERY
-                fast_refused = any(refused.get(x["site"], 0) >= 2 for x in WATCHES if x["id"] in FAST)
-                if (not handed and sites and (all(refused.get(s, 0) >= 2 for s, _ in sites) or fast_refused)
-                        and handoff_ok(st, now)):
+                who = None if handed else refused_by(refused, sites)
+                if who and handoff_ok(st, now):
                     handed = True
                     if queue_next():
                         st["handoffs"].append(int(now))
-                        who = next((f"{x['store']}'s {x['label']} are" for x in WATCHES if x["id"] in FAST
-                                    and refused.get(x["site"], 0) >= 2), "every store is")
                         log(f"{who} refusing this runner (too many requests); handing over to a fresh run")
                         break
                 flush(st)
