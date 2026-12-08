@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Probe #103: Ford GT40 25052763 right now - page stock, cart answer for 248001 and other pincodes."""
+"""Probe #104: Ford GT40 25052763 right now (desktop page, fixed cart format) - page stock, cart answer for 248001 and other pincodes."""
 import json, re, time, urllib.error, urllib.request, uuid, gzip
 
 T0 = time.time()
-UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 PIDS = ["25052763", "25045679", "25052396"]
 
 
@@ -56,7 +56,7 @@ hdr = {"Accept": "application/json, text/javascript, */*; q=0.01", "Content-Type
        "Origin": "https://checkout.firstcry.com", "Referer": "https://checkout.firstcry.com/pay",
        "fcdid": str(uuid.uuid4()), "fingerprint": uuid.uuid4().hex}
 for pin in ("248001", "110001", "400001", "560001", "700001"):
-    body = {"pro": "|".join(f"NO^{p}^1^0" for p in PIDS), "shipPin": pin, "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "",
+    body = {"pro": "*".join(f"NO^{p}^1^0" for p in PIDS), "shipPin": pin, "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "",
             "FC_AUTH": "", "ShipMobile": "", "ShipPhone": "", "PayBack": "", "State": "", "PaymentType": "", "LPO": False,
             "LSD": False, "CCA": "", "LT": "N", "UA": UA, "AddressType": "Home", "AssemblyMap": "", "ptype": "", "pvalue": "",
             "FitKidChildIdMap": "", "CouponCodeToCheck": "", "GiftCodeToCheck": "", "BuyerType": "", "CardPar": "",
