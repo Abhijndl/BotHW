@@ -26,6 +26,8 @@ import urllib.parse
 import urllib.request
 
 WHIFF = "https://www.whiffculture.com"
+# its own product pages ask this Shopify store for stock; its cached pages lag up to an hour
+WHIFF_SHOP = os.getenv("WHIFF_SHOP", "https://0dzeak-1m.myshopify.com").rstrip("/")
 SCENTORIA = "https://www.scentoria.co.in"
 SCENTIRA = "https://www.scentira.in"
 SILLAGE = "https://www.sillageperfumes.in"
@@ -38,7 +40,7 @@ TSS = "https://thescentstories.com"
 
 
 def W(wid, store, site, coll, label, new, every, variants=None, gone=False, notes=False,
-      kind="shopify", query="", search=None, match=None, page=None, pages=None, about=None):
+      kind="shopify", query="", search=None, match=None, page=None, pages=None, about=None, live=None):
     """One watched list. new: alert heading for a new item. variants: watch only the
     variants whose title matches (Scentira sells partials as a variant). gone: the
     list drops what sells out, so an in-stock item missing from it counts as sold out.
@@ -50,19 +52,22 @@ def W(wid, store, site, coll, label, new, every, variants=None, gone=False, note
     return {"id": wid, "store": store, "site": site, "coll": coll, "label": label, "new": new,
             "every": every, "variants": variants, "gone": gone, "notes": notes, "kind": kind,
             "query": query, "search": search, "match": match, "pages": pages, "about": about,
-            "page": page or f"{site}/collections/{coll}"}
+            "page": page or f"{site}/collections/{coll}", "live": live}
 
 
 WATCHES = [
-    W("whiff-partials", "Whiff Culture", WHIFF, "partial-bottles", "partials", "NEW PARTIAL", 2, notes=True, kind="next"),
+    W("whiff-partials", "Whiff Culture", WHIFF, "partial-bottles", "partials", "NEW PARTIAL", 2, notes=True, kind="next",
+      live=f"{WHIFF_SHOP}/collections/partial-sale"),
     W("scentoria-partials", "Scentoria", SCENTORIA, "partials", "partials", "NEW PARTIAL", 15, gone=True),
     W("scentira-partials", "Scentira", SCENTIRA, "partials", "partials", "NEW PARTIAL", 20, variants=r"\bpartial\b"),
     W("sovereign-partials", "Sovereign Scents", SOVEREIGN, "", "partials", "NEW PARTIAL", 15, kind="sovereign",
       query="partials=only", page=f"{SOVEREIGN}/shop?collection=partials"),
     W("acordell-partials", "Acordell", ACORDELL, "", "partials & decants", "NEW PARTIAL / DECANT", 60, kind="woo",
       search=["partial", "decant", "sample"], match=r"\b(partials?|decants?|samples?)\b", page=f"{ACORDELL}/shop/"),
-    W("whiff-flash", "Whiff Culture", WHIFF, "sale", "flash sale", "NEW IN FLASH SALE", 30, notes=True, kind="next"),
-    W("whiff-testers", "Whiff Culture", WHIFF, "testers", "testers", "NEW TESTER", 30, notes=True, kind="next"),
+    W("whiff-flash", "Whiff Culture", WHIFF, "sale", "flash sale", "NEW IN FLASH SALE", 30, notes=True, kind="next",
+      live=f"{WHIFF_SHOP}/collections/flash-sale"),
+    W("whiff-testers", "Whiff Culture", WHIFF, "testers", "testers", "NEW TESTER", 30, notes=True, kind="next",
+      live=f"{WHIFF_SHOP}/collections/testers"),
     W("scentoria-deals", "Scentoria", SCENTORIA, "deals-of-the-week", "hot deals", "NEW HOT DEAL", 30),
     W("scentoria-festive", "Scentoria", SCENTORIA, "festive-sale", "festive sale", "NEW IN FESTIVE SALE", 30),
     W("scentira-clearance", "Scentira", SCENTIRA, "clearance", "clearance", "NEW IN CLEARANCE", 30),
@@ -363,8 +368,46 @@ def fetch_next(w):
     return out, ""
 
 
+LIVE_TRUST = float(os.getenv("PERFUME_LIVE_TRUST_S", "21600"))
+_live_fail = {}       # watch id → when the live read last failed (for the log)
+
+
+def fetch_live(w):
+    """The store's live Shopify list; items keep the handles the page reader uses."""
+    out = []
+    for page in range(1, MAX_PAGES + 1):
+        try:
+            code, body = get(f"{w['live']}/products.json?limit={PAGE}&page={page}&_={int(time.time() * 1000)}",
+                             timeout=12)
+        except Exception as e:
+            return None, type(e).__name__
+        if code != 200:
+            return None, f"HTTP {code}"
+        try:
+            prods = json.loads(body)["products"]
+            assert isinstance(prods, list)
+        except Exception:
+            return None, "not the usual product list"
+        for p in prods:
+            if isinstance(p, dict) and p.get("handle") and isinstance(p.get("title"), str):
+                out.append({**p, "id": p["handle"], "url": f"{w['site']}/products/{p['handle']}", "_live": True})
+        if len(prods) < PAGE:
+            break
+    return (out, "") if out else (None, "empty list")
+
+
 def fetch(w):
     if w.get("kind") == "next":
+        if w.get("live"):
+            got = fetch_live(w)
+            if got[0] is not None:
+                _live_fail.pop(w["id"], None)
+                return got
+            if time.time() - _live_fail.get(w["id"], 0) > 300:
+                log(f"{w['id']}: live stock unreadable ({got[1]}); using the cached page")
+                _live_fail[w["id"]] = time.time()
+            prods, why = fetch_next(w)
+            return ([{**p, "_page": True} for p in prods] if prods is not None else None), why
         return fetch_next(w)
     if w.get("kind") == "odoo":
         return fetch_odoo(w)
@@ -479,13 +522,14 @@ CODES = {k.strip().lower().removeprefix("www."): re.sub(r"[^A-Za-z0-9_-]", "", v
 
 def checkout(w, vs):
     """Shopify cart link: one tap adds the bottle and opens checkout."""
-    if not CHECKOUT or w.get("kind") != "shopify":
+    if not CHECKOUT or (w.get("kind") != "shopify" and not w.get("live")):
         return ""
     live = [v for v in vs if v.get("available") and v.get("id")]
     if len(live) != 1:
         return ""
+    shop = w["live"].split("/collections/")[0] if w.get("live") else w["site"]
     code = CODES.get(urllib.parse.urlparse(w["site"]).netloc.lower().removeprefix("www."), "")
-    return (f"⚡ checkout: {w['site']}/cart/{live[0]['id']}:1"
+    return (f"⚡ checkout: {shop}/cart/{live[0]['id']}:1"
             + (f"?discount={urllib.parse.quote(code)}" if code else ""))
 
 
@@ -533,12 +577,18 @@ def check(st, w, now, got=None):
             return [], ""
     ws["low"] = 0
     ws["n"] = len(rs)
+    page_only = bool(rs) and all(p.get("_page") for p, _ in rs.values())
+    if w.get("live") and rs and not page_only:
+        ws["live_at"] = now
+    held = page_only and now - ws.get("live_at", 0) < LIVE_TRUST     # cached page can't overrule recent live stock
     today = int(now // 86400)
     was_in = {k for k, it in items.items() if it.get("a")}
     ev = []
     for key, (p, vs) in rs.items():
         av, pr = available(vs), low_price(vs)
         it = items.get(key)
+        if held and it is not None:
+            continue
         if it is None:
             items[key] = {"t": p["title"].strip()[:60], "a": av, "in": first or av, "p": pr, "s": today}
             if av and not first:
