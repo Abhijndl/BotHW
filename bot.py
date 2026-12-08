@@ -2437,6 +2437,9 @@ FC_RELEASE_NEED_LIST = os.getenv("FC_RELEASE_NEED_LIST", "false").lower() == "tr
 # v18.8: a car alerted while its page said 0 alerts again once it really goes on sale
 ALERT_OPENED = os.getenv("ALERT_OPENED", "false").lower() == "true"
 FC_OPEN_READS = max(0, int(os.getenv("FC_OPEN_READS", "3")))
+# v18.9: cars waiting to open, every pass, through the Favourites list's stock lookup (one call)
+FC_FAV_OPEN = os.getenv("FC_FAV_OPEN", "false").lower() == "true"
+FC_FAV_URL = "https://www.firstcry.com/api/product/info/ShowMyRecentShortList"
 
 
 _FC_PGIN_SEED = {}
@@ -2746,6 +2749,37 @@ def fc_page(pid: str):
                        gid=str(v.get("Gid") or ""), pre=_truthy(v.get("ispreorder") or 0),
                        members=members, at_page=now)
             out[k] = ent
+    return out
+
+
+def fc_fav_stock(pids) -> dict:
+    """v18.9: what FirstCry's Favourites list says each car has, {car: units} -
+    the lookup its shortlist page makes, many cars in one call."""
+    pids = [str(p) for p in dict.fromkeys(pids) if str(p).isdigit()][:40]
+    if not pids or _FC_LIVE_PAUSE[0] > time.time():
+        return {}
+    hdr = {**COMMON_HEADERS, "Accept": "application/json, text/javascript, */*; q=0.01",
+           "Content-Type": "application/json; charset=utf-8", "X-Requested-With": "XMLHttpRequest",
+           "Origin": "https://www.firstcry.com", "Referer": "https://www.firstcry.com/myshortlist"}
+    try:
+        r = _fcw("post", FC_FAV_URL, data=json.dumps({"productID": ",".join(pids)}), headers=hdr,
+                 cookies=_fc_cookies(), timeout=FC_PAGE_TIMEOUT)
+    except Exception:
+        return {}
+    if r.status_code in (403, 429):
+        _FC_LIVE_PAUSE[0] = time.time() + FC_WWW_PAUSE_S
+        return {}
+    if r.status_code != 200:
+        return {}
+    try:
+        rows = json.loads((r.json() or {}).get("ShowMyRecentShortList") or "[]")
+    except Exception:
+        return {}
+    out = {}
+    for x in rows if isinstance(rows, list) else []:
+        n = _fc_int((x or {}).get("CrntStock"))
+        if str((x or {}).get("PId") or "") and n is not None:
+            out[str(x["PId"])] = n
     return out
 
 
@@ -3500,6 +3534,15 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
             and ((prev_fc.get(p) or {}).get("fc_live") != "page 0" or (slot + int(p)) % FC_LIVE_RECHECK == 0
                  or _fc_target(p, prev_fc.get(p) or {}) or on_list(p)
                  or (FC_FRESH_UNITS and (a.get("n") or 0) >= FC_FRESH_UNITS))]
+    waiting = [p for p, a in res.items() if a.get("ok") and (prev_fc.get(p) or {}).get("stock") == "in_stock"
+               and (prev_fc.get(p) or {}).get("fc_pb") == "cart"]
+    if ALERT_OPENED and FC_FAV_OPEN and waiting and not _FC_PACE.paused():
+        # v18.9: the Favourites list sells it before we'd next read its page (8 Dec: the Dodge, 3 min)
+        for p, n in fc_fav_stock(waiting).items():
+            if n > 0:
+                with _FC_LIVE_LOCK:
+                    _FC_LIVE.setdefault(p, {}).update(cs=n, at_page=now)
+                print(f"  [FC-FAV] {(prev_fc.get(p) or {}).get('name', p)[:50]}: on sale in Favourites ({n})")
     if ALERT_OPENED:
         # v18.8: alerted while its page said 0 - its page every pass, to catch it opening
         want += [p for p, a in res.items() if a.get("ok") and page_cs(p) is None
@@ -3652,12 +3695,12 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
             r["fc_pgin"] = time.strftime("%Y-%m-%dT%H:%M:%S")       # its page sells it
         flip = v.get("fc_cart") in ("y", "n") and cart != v.get("fc_cart")
         news = cart_ok and before != "in_stock" and (buy or hold)       # would alert / held for it
-        if FC_CARTLOG_MAX and (flip or news):
-            # v17.5.5: the flip recorder
+        if FC_CARTLOG_MAX and (flip or news or opening):
+            # v17.5.5: the flip recorder (v18.9: and the moment a waiting car opens)
             ev = {"t": time.strftime("%Y-%m-%dT%H:%M:%S"), "p": p, "nm": (r.get("name") or "")[:70],
                   "was": v.get("fc_cart") or "-", "now": "gone" if a.get("gone") else cart,
-                  "held": before or "-", "dec": ("in" if buy else "hold" if hold else "short" if short
-                                                 else "page0" if cart_ok else "out"),
+                  "held": before or "-", "dec": ("open" if opening else "in" if buy else "hold" if hold
+                                                 else "short" if short else "page0" if cart_ok else "out"),
                   "f": a.get("f"), "page": cs_, "svc": v.get("fc_svc"), "lst": word.get(p, "-")}
             _FC_CARTLOG.append(ev)
             if cart_ok and before != "in_stock":
@@ -6134,15 +6177,16 @@ def _hw_line(d) -> str:
 
 def _fc_buy_note(d) -> str:
     """How to order a FirstCry car whose page may still say Out of Stock."""
+    # v18.9: the way that worked for the Dodge (8 Dec, 22:11) - Favourites, then the cart from there
+    fav = "if its page still says Out of Stock, tap ♡ and add it to your cart from Favourites"
     if d.get("fc_opened") == "list":
-        return ("✅ on FirstCry's in-stock list now: if its page still says Out of Stock, "
-                "add it from your Profile → Recently Viewed")
+        return f"✅ on FirstCry's in-stock list now: {fav}"
     if d.get("fc_opened"):
-        return "✅ its page sells it now"
+        return f"✅ FirstCry sells it now: {fav}"
     if not d.get("fc_fast"):
         return ""
     if d.get("fc_lst_now") == "list":
-        return "📄 its page may still say Out of Stock: if so, add it from your Profile → Recently Viewed"
+        return f"📄 {fav}"
     # v18.8: Shortlist, Top Picks and Recently Viewed all said Out of Stock (Ferrari 308 GTS, 8 Dec)
     return ("⏳ FirstCry's cart has it, but its page and the app may still say Out of Stock"
             + (": I'll alert again the moment its page opens" if ALERT_OPENED else ""))
