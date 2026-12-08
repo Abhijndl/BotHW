@@ -1,48 +1,29 @@
-[21:27:12 IST] [RAW item] {"POID": null, "POItemID": null, "ManufactureBarcode": "0", "ProductName": "Hot Wheels Ferrari 308 GTS Die cast car(Ferrari Series) #33/250, - Red", "Size": "L 6 x B 2 x H 1 cm", "Unit": null, "Color": "FF0000", "ItemStatus": null, "OfferType": "NoOffer", "GroupID": "5", "ShippingType": null, "ShippingReferenceNo": null, "StockType": "OwnedStock", "CartOfferComments": null, "EmailAddress": null, "DiscountType": "OnSite", "OfferName": null, "DispatchTAT": "24 Hours", "TAT": "6-7", "EDDate": "2026-12-14 00:00:00", "CouponAppliedMsg": "", "NextDayDeliveryMessage": null, "ShippingDate": "14/12/2026 00:00:00", "ProductLink": null, "TypesOfDiscountApplied": null, "BrandName": "Hot Wheels", "ServiceableProductIds": null, "HSNCode": "95030020@5", "GSTType": "I", "ExpiryDate": "", "ShipBy": null, "ProdBriefDesc": null, "IntellikitProductIds": null, "CookieOfferId": "NoOffer", "IsInstDisApplicable": "", "isQwik": 0, "TotalQwikQty": 0, "Qwikdispatchmins": 0, "ProductID": "25052440", "ProductInfoID": 25052440, "BrandID": 113, "SubCatID": 94, "CatID": 5, "Quantity": 1, "UserID": 0, "SiteType": 0, "ActionStage": 0, "RestrictedQty": 5, "NoOfPinCodeToCheck": 0, "MinimumShipHours": 0, "DispatchHrs": 1440, "orderitemgroupid": 0, "warehouseid": "24", "isjitdrop": 0, "IsDropShipmentProduct": 0, "IsValidPincodeForDropShipProduct": 0, "IsJitDropProduct": 0, "IsXBServiceAvailableToPincode": 0, "IsCodAvailableToPincode": 0, "IsPincodeServiceAbleForAssemblyProduct": 0, "IsOnlineAssemblyServiceAvailable": 0, "IsReturnAble": 7, "shippingcutoffdatetime": null, "isintrasdd": 0, "MRP": 179, "Discount": 14.32, "ActualPrice": 164.68, "TotalPrice": 164.68, "InvoiceLevelDiscount": 0, "OfferProductID": 0, "LoyaltyCash": 0, "DiscountInPer": 8, "CouponLevelDiscount": 0, "CostToCompany": 0, "BaseCost": 0, "CreditNote": 0, "VAT": 0, "FOCost": 0, "IVat": 0, "CTC": 0, "SGM": 0, "GM": 0, "NGM": 0, "ExtraCreditNote": 0, "ConCharges": 6, "ConvenienceCharge": 6, "GiftCertificateDiscount": 0, "BurnLoyaltyCashDiscount": 0, "WalletAmountDiscount": 0, "GuarantedSavingDiscount": 0, "GiftDiscount": 0, "DiscountConstant": 8, "AgeFrom": 3, "AgeTo": 15, "VATAmount": 0, "ClubVATAmount": 0, "VATinPer": 5, "InvoiceDiscountAmount": 0, "SGST": 2.5, "CGST": 2.5, "IGST": 5, "DiscountOnGst": 0, "InstantDiscountAmt": 0, "brandsz": "", "Onsale": false, "NextDayDelivery": false, "SameDayDelivery": false, "TryNBuy": false, "IsCODAllowed": true, "isValidPincodeForDropShipment": false, "IsPremiumProduct": false, "IsPreOrder": false, "EstimatedDeliveryDate": "2026-12-14 00:00:00", "TimeLeftWithDate": null, "cartoffermoids": "", "CurrentStock": 594, "likelysoldout": 0, "pricemightincrease": 0, "Bestseller": 0, "New": 0, "Premium": 0, "SpecialOfferID": 0, "ProductQuntity": 1, "ComboProperties": null, "AppliedOfferList": null, "Fabric": null, "WeightRange": null, "minQty": 1, "xbbname": "", "xbbctime": "", "clublowestpriceid": 0, "nonclublowestpriceid": 0, "ProductDefaultDiscount": 12, "NonClubDiscountDifference": "4
-[21:27:12 IST] [RAW summary keys] ['ShipPinCode', 'PayBack', 'CartOfferMessage', 'GstApplicableClothesHsnCodeStartWith', 'EnableOTP', 'DuplicatePoids', 'CashbackDeliveryDate', 'FreeSampleProductInfo', 'RemoveFreeSamplProduct', 'TotalProducts', 'TotalQuantity', 'TotalItems', 'TotalCombos', 'SubTotal', 'MrpTotal', 'ActualPriceTotal', 'ShippingCharges', 'CodCharges', 'EmiCharges', 'NetPayment', 'WalletAmount', 'RedeemLoyaltyAmount', 'EarnedLC', 'CouponDiscount', 'GiftCetiDiscount', 'ShipChargePaid', 'CODChargePaid', 'CashBackAmount', 'TotalConvCharge', 'FirstOrderFreeShipChrge', 'TotalVatAmount', 'DiscountLimitForVat', 'ShipChargePaidByWL', 'CODChargePaidByWL', 'OrderLevelLoyaltyCashPoints', 'ReverseShipping', 'UpiInstantDiscountAmt', 'UpiOffer', 'Coupons', 'PurchaseOrderItemList', 'AplicableCardforBankOfferCoupon', 'InstantDiscountMsg', 'InstantDiscountAmt', 'InstantDiscountID', 'ShippingChargesFreeFor', 'InstantDiscountCartSubTotal', 'InstantDiscountClubSavings', 'CouponOnCombo', 'digitalProdTotal', 'FO', 'isBGNS', 'TotalVatAmountPaid', 'TooltipBenfitAsmbly', 'TooltipBenfitShiping', 'TooltipBenfitLC3', 'TooltipBenfitLC12', 'TooltipBenfitLC6', 'TooltipBenfitShipInnerTxt', 'TooltipBenfitAsmblyInnerTxt', 'TooltipTotalClubCuponSvg', 'IsBankOfferCouponApplied', 'IsFreeSamplePresent', 'IsONLCONSProd', 'isONLCONSProd', 'IsFCClub', 'LoyaltyCashFactor', 'otherProdCnt', 'itemLevelCodChargesTotal', 'ClubSavings', 'SegmentationData', 'instDisBGNStotal', 'instDisBGNSdisp', 'OfferStripMsg', 'OfferMsgForCart', 'IsTVCFree']
-[21:27:13 IST] [QTY 5] {"StockType": "OwnedStock", "CouponAppliedMsg": "", "TotalQwikQty": 0, "Quantity": 1, "RestrictedQty": 5, "CurrentStock": 594, "minQty": 1, "CookieQuantity": 5}
-[21:27:14 IST] [QTY 20] {"StockType": "OwnedStock", "CouponAppliedMsg": "", "TotalQwikQty": 0, "Quantity": 1, "RestrictedQty": 5, "CurrentStock": 594, "minQty": 1, "CookieQuantity": 20}
-[21:27:15 IST] [QTY 25] {"StockType": "OwnedStock", "CouponAppliedMsg": "", "TotalQwikQty": 0, "Quantity": 1, "RestrictedQty": 5, "CurrentStock": 594, "minQty": 1, "CookieQuantity": 25}
-[21:27:15 IST] [PIN 110001] (594, 642, '24', '6-7', '2026-12-14', 1)
-[21:27:17 IST] [PIN 400001] (594, 642, '24', '6-7', '2026-12-14', 1)
-[21:27:18 IST] [PIN 560001] (594, 642, '24', '2-3', '2026-12-09', 1)
-[21:27:19 IST] [PIN 700001] (594, 642, '24', '8-9', '2026-12-16', 1)
-[21:27:21 IST] [PIN 600001] (594, 642, '24', '3-4', '2026-12-10', 1)
-[21:27:22 IST] [PIN 500001] (593, 642, '24', '3-4', '2026-12-11', 1)
-[21:27:23 IST] [PIN 302001] (593, 642, '24', '6-7', '2026-12-14', 1)
-[21:27:25 IST] [PIN 160017] (593, 642, '24', '7-8', '2026-12-15', 1)
-[21:27:27 IST] [FORD 248001] (0, 0, '0', '12-15', '2026-12-23', 1) page CS=887 pre=0
-[21:27:28 IST] [FER cart] n,isv,wh,tat,edd,qty = (592, 642, '24', '6-7', '2026-12-14', 1)
-[21:27:29 IST] [FER page] CS=0 pre=0
-[21:27:45 IST] [FER cart] n,isv,wh,tat,edd,qty = (588, 636, '24', '6-7', '2026-12-14', 1)
-[21:28:01 IST] [FER cart] n,isv,wh,tat,edd,qty = (585, 636, '24', '6-7', '2026-12-14', 1)
-[21:28:17 IST] [FER cart] n,isv,wh,tat,edd,qty = (584, 636, '24', '6-7', '2026-12-14', 1)
-[21:28:49 IST] [FER cart] n,isv,wh,tat,edd,qty = (580, 630, '24', '6-7', '2026-12-14', 1)
-[21:29:04 IST] [FER cart] n,isv,wh,tat,edd,qty = (579, 630, '24', '6-7', '2026-12-14', 1)
-[21:29:21 IST] [FER cart] n,isv,wh,tat,edd,qty = (577, 623, '24', '6-7', '2026-12-14', 1)
-[21:29:37 IST] [FER cart] n,isv,wh,tat,edd,qty = (575, 623, '24', '6-7', '2026-12-14', 1)
-[21:29:53 IST] [FER cart] n,isv,wh,tat,edd,qty = (572, 623, '24', '6-7', '2026-12-14', 1)
-[21:30:24 IST] [FER cart] n,isv,wh,tat,edd,qty = (570, 616, '24', '6-7', '2026-12-14', 1)
-[21:30:40 IST] [FER cart] n,isv,wh,tat,edd,qty = (568, 616, '24', '6-7', '2026-12-14', 1)
-[21:30:58 IST] [FER cart] n,isv,wh,tat,edd,qty = (567, 616, '24', '6-7', '2026-12-14', 1)
-[21:31:14 IST] [FER cart] n,isv,wh,tat,edd,qty = (566, 616, '24', '6-7', '2026-12-14', 1)
-[21:31:46 IST] [FER cart] n,isv,wh,tat,edd,qty = (564, 616, '24', '6-7', '2026-12-14', 1)
-[21:32:01 IST] [FER cart] n,isv,wh,tat,edd,qty = (563, 616, '24', '6-7', '2026-12-14', 1)
-[21:32:34 IST] [FER cart] n,isv,wh,tat,edd,qty = (563, 609, '24', '6-7', '2026-12-14', 1)
-[21:32:50 IST] [FER cart] n,isv,wh,tat,edd,qty = (560, 609, '24', '6-7', '2026-12-14', 1)
-[21:33:06 IST] [FER cart] n,isv,wh,tat,edd,qty = (559, 609, '24', '6-7', '2026-12-14', 1)
-[21:33:22 IST] [FER cart] n,isv,wh,tat,edd,qty = (558, 609, '24', '6-7', '2026-12-14', 1)
-[21:33:38 IST] [FER cart] n,isv,wh,tat,edd,qty = (555, 601, '24', '6-7', '2026-12-14', 1)
-[21:33:54 IST] [FER cart] n,isv,wh,tat,edd,qty = (554, 601, '24', '6-7', '2026-12-14', 1)
-[21:34:10 IST] [FER cart] n,isv,wh,tat,edd,qty = (553, 601, '24', '6-7', '2026-12-14', 1)
-[21:34:42 IST] [FER cart] n,isv,wh,tat,edd,qty = (550, 595, '24', '6-7', '2026-12-14', 1)
-[21:35:30 IST] [FER cart] n,isv,wh,tat,edd,qty = (547, 595, '24', '6-7', '2026-12-14', 1)
-[21:35:47 IST] [FER cart] n,isv,wh,tat,edd,qty = (546, 595, '24', '6-7', '2026-12-14', 1)
-[21:36:02 IST] [FER cart] n,isv,wh,tat,edd,qty = (544, 595, '24', '6-7', '2026-12-14', 1)
-[21:36:34 IST] [FER cart] n,isv,wh,tat,edd,qty = (542, 595, '24', '6-7', '2026-12-14', 1)
-[21:36:50 IST] [FER cart] n,isv,wh,tat,edd,qty = (540, 587, '24', '6-7', '2026-12-14', 1)
-[21:37:07 IST] [FER cart] n,isv,wh,tat,edd,qty = (541, 587, '24', '6-7', '2026-12-14', 1)
-[21:37:24 IST] [FER cart] n,isv,wh,tat,edd,qty = (540, 572, '24', '6-7', '2026-12-14', 1)
-[21:37:40 IST] [FER cart] n,isv,wh,tat,edd,qty = (539, 572, '24', '6-7', '2026-12-14', 1)
-[21:38:12 IST] [FER cart] n,isv,wh,tat,edd,qty = (538, 572, '24', '6-7', '2026-12-14', 1)
-[21:38:27 IST] done; last cart (538, 572, '24', '6-7', '2026-12-14', 1) last page CS=0 pre=0
+[22:14:58 IST] [Dodge cart] (192, 322, '24', '6-7')
+[22:14:59 IST] [Dodge www page] {'http': 200, 'len': 167116, 'final': 'https://www.firstcry.com/hot-wheels/hot-wheels-15-dodge-challenger-srt-die-cast-car-speed-', 'CS': '0', 'ispreorder': '0', 'addtocart_btn': 7, 'notifyme': 5}
+[22:14:59 IST]    [www ref] https://CID.fcappservices.in/UserInformation/AddressService.svc
+[22:14:59 IST]    [www ref] https://CID.fcappservices.in/UserInformation/GetUserInfoService.svc
+[22:14:59 IST]    [www ref] https://CLA.fcappservices.in/login/AuthService.svc
+[22:14:59 IST]    [www ref] https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc
+[22:14:59 IST]    [www ref] https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc/json/
+[22:14:59 IST]    [www ref] https://csc.fcappservices.in/
+[22:14:59 IST]    [www ref] https://fccid.fcappservices.in/svcs/MyAccountService.svc
+[22:14:59 IST]    [www ref] https://fcfs.fcappservices.in/
+[22:14:59 IST]    [www ref] https://jarvis.fcappservices.in/
+[22:14:59 IST]    [www ref] https://tatpdp.fcappservices.in/
+[22:14:59 IST]    [www ref] //www.firstcry.com/svcs/MyAccountService.svc
+[22:14:59 IST]    [www ref] /svcs/
+[22:14:59 IST]    [www ref] /svcs/CommonService.svc/
+[22:14:59 IST]    [www ref] /svcs/HomePage.svc/
+[22:14:59 IST]    [www ref] /svcs/LoyaltyCash.svc
+[22:14:59 IST]    [www ref] /svcs/MyAccountService.svc
+[22:14:59 IST]    [www ref] /svcs/homepage.svc
+[22:14:59 IST]    [www ref] https://fccid.fcappservices.in/svcs/MyAccountService.svc
+[22:15:00 IST] [Dodge m page] failed Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'm.firstcry.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[22:15:01 IST] [Ferrari cart] (457, 478, '24', '6-7')
+[22:15:02 IST] [Ferrari www page] {'http': 200, 'len': 166679, 'final': 'https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-', 'CS': '0', 'ispreorder': '0', 'addtocart_btn': 7, 'notifyme': 5}
+[22:15:03 IST] [Ferrari m page] failed Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'm.firstcry.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[22:15:04 IST] [Porsche908 cart] (669, 675, '24', '6-7')
+[22:15:05 IST] [Porsche908 www page] {'http': 200, 'len': 174731, 'final': 'https://www.firstcry.com/hot-wheels/hot-wheels-porsche-908-3-gulf-racing-die-cast-car-blue', 'CS': '0', 'ispreorder': '0', 'addtocart_btn': 7, 'notifyme': 5}
+[22:15:06 IST] [Porsche908 m page] failed Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'm.firstcry.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[22:15:06 IST] [hosts on Dodge pages] ['arabiaparenting.firstcry.com', 'banglaparenting.firstcry.com', 'checkout.firstcry.com', 'csc.fcappservices.in', 'fccid.fcappservices.in', 'fcfs.fcappservices.in', 'hindiparenting.firstcry.com', 'jarvis.fcappservices.in', 'marathiparenting.firstcry.com', 'parenting.firstcry.ae', 'parenting.firstcry.com', 'tatpdp.fcappservices.in', 'www.firstcry.ae', 'www.firstcry.com', 'www.firstcry.sa']
+[22:15:06 IST] done
