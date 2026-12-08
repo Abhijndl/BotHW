@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
-"""Probe #107: is the Ferrari 308 GTS (25052440) really selling? Cart count and isv every 15 s,
-page stock every 90 s, other pincodes once, the cart item's raw fields, and the Ford for reference."""
+"""Probe #108: the Dodge Challenger SRT (25052396) could be added to cart in the app at 22:12 while the bot saw
+its page at 0. Read www and m. product pages fresh, the cart, and look for other stock sources on the page."""
 import gzip, json, re, time, urllib.request, uuid
 
 T0 = time.time()
 UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
-FER, FORD = "25052440", "25052763"
-RUN_S = 11 * 60
+CARS = {"25052396": "Dodge", "25052440": "Ferrari", "25045673": "Porsche908"}
 
 
 def log(*a):
     print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
 
 
-def cart(pid, pin="248001", qty=1, raw=False):
-    hdr = {"User-Agent": UA, "Accept": "application/json, text/javascript, */*; q=0.01", "Accept-Encoding": "gzip",
+def cart(pid, pin="248001"):
+    hdr = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip",
            "Content-Type": "application/json; charset=utf-8", "Origin": "https://checkout.firstcry.com",
            "Referer": "https://checkout.firstcry.com/pay", "fcdid": str(uuid.uuid4()), "fingerprint": uuid.uuid4().hex}
-    body = {"pro": f"NO^{pid}^{qty}^0", "shipPin": pin, "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "", "FC_AUTH": "",
+    body = {"pro": f"NO^{pid}^1^0", "shipPin": pin, "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "", "FC_AUTH": "",
             "LT": "N", "UA": UA, "AddressType": "Home", "redesign": True}
     req = urllib.request.Request("https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc/json/LoadCart",
                                  data=json.dumps(body).encode(), headers=hdr, method="POST")
@@ -28,90 +27,50 @@ def cart(pid, pin="248001", qty=1, raw=False):
     x = json.loads(b).get("LoadCartResult")
     while isinstance(x, str):
         x = json.loads(x)
-    items = ((x or {}).get("pOrderSummary") or {}).get("PurchaseOrderItemList") or []
-    if raw:
-        return x, items
-    if not items:
-        return None
-    it = items[0]
-    return (it.get("CurrentStock"), it.get("IsServicable"), str(it.get("warehouseid")), it.get("TAT"),
-            str(it.get("EDDate"))[:10], it.get("Quantity"))
+    it = (((x or {}).get("pOrderSummary") or {}).get("PurchaseOrderItemList") or [{}])[0]
+    return it.get("CurrentStock"), it.get("IsServicable"), it.get("warehouseid"), it.get("TAT")
 
 
-try:
-    from curl_cffi import requests as cr
-except Exception:
-    cr = None
+from curl_cffi import requests as cr
 
 
-def page(pid):
-    url = f"https://www.firstcry.com/hot-wheels/x/{pid}/product-detail?fresh={int(time.time() * 1000) % 1_000_000_000}"
+def page(pid, host="www", extra=""):
+    url = f"https://{host}.firstcry.com/hot-wheels/x/{pid}/product-detail?fresh={int(time.time() * 1000) % 1_000_000_000}{extra}"
     r = cr.get(url, impersonate="chrome124", timeout=30,
                headers={"Cache-Control": "no-cache", "Pragma": "no-cache", "Accept-Language": "en-IN,en;q=0.9"})
-    if r.status_code != 200:
-        return f"http {r.status_code}"
-    m = re.search(r"CurrentProductDetailJSON\s*=\s*\{", r.text)
-    if not m:
-        return "no json"
-    seg = r.text[m.end() - 1:m.end() + 400000]
-    k = seg.find(f'"{pid}"')
-    if k < 0:
-        return "pid not on page"
-    blk = seg[k:k + 4000]
-    cs = re.search(r'"CS"\s*:\s*"?(-?\d+)', blk)
-    pre = re.search(r'"ispreorder"\s*:\s*"?(\w+)', blk)
-    return f"CS={cs.group(1) if cs else '?'} pre={pre.group(1) if pre else '?'}"
+    t = r.text
+    out = {"http": r.status_code, "len": len(t), "final": str(r.url)[:90]}
+    m = re.search(r"CurrentProductDetailJSON\s*=\s*\{", t)
+    if m:
+        seg = t[m.end() - 1:m.end() + 400000]
+        k = seg.find(f'"{pid}"')
+        blk = seg[k:k + 3000] if k >= 0 else ""
+        for key in ("CS", "ispreorder", "IsNotifyMe", "isnotify", "OOS", "stk", "st"):
+            mm = re.search(rf'"{key}"\s*:\s*"?([^",}}]*)', blk)
+            if mm:
+                out[key] = mm.group(1)
+    out["addtocart_btn"] = len(re.findall(r"(?i)add\s*to\s*cart", t))
+    out["notifyme"] = len(re.findall(r"(?i)notify\s*me", t))
+    return out, t
 
 
-# the cart item's raw fields (looking for max qty / reservation fields)
-try:
-    x, items = cart(FER, raw=True)
-    if items:
-        it = items[0]
-        keep = {k: v for k, v in it.items() if not isinstance(v, (list, dict)) and len(str(v)) < 80}
-        log("[RAW item]", json.dumps(keep)[:3000])
-    s = (x or {}).get("pOrderSummary") or {}
-    log("[RAW summary keys]", [k for k in s.keys()][:80])
-    for q in (5, 20, 25):
-        x2, it2 = cart(FER, qty=q, raw=True)
-        i2 = it2[0] if it2 else {}
-        msgs = {k: v for k, v in i2.items() if re.search(r"(?i)qty|quant|max|limit|msg|error|stock", k)
-                and not isinstance(v, (list, dict))}
-        log(f"[QTY {q}]", json.dumps(msgs)[:600])
-except Exception as e:
-    log("[RAW] failed", e)
-
-# other pincodes once
-for pin in ("110001", "400001", "560001", "700001", "600001", "500001", "302001", "160017"):
+hosts = set()
+for pid, nm in CARS.items():
     try:
-        log(f"[PIN {pin}]", cart(FER, pin))
+        log(f"[{nm} cart]", cart(pid))
     except Exception as e:
-        log(f"[PIN {pin}] failed", e)
-    time.sleep(0.5)
-
-try:
-    log("[FORD 248001]", cart(FORD), "page", page(FORD) if cr else "-")
-except Exception as e:
-    log("[FORD] failed", e)
-
-# the Ferrari over time
-last_c, last_p, next_p = None, None, 0
-while time.time() - T0 < RUN_S:
-    try:
-        c = cart(FER)
-        if c != last_c:
-            log("[FER cart] n,isv,wh,tat,edd,qty =", c)
-            last_c = c
-    except Exception as e:
-        log("[FER cart] failed", e)
-    if cr and time.time() >= next_p:
+        log(f"[{nm} cart] failed", e)
+    for host in ("www", "m"):
         try:
-            p = page(FER)
-            if p != last_p:
-                log("[FER page]", p)
-                last_p = p
+            o, t = page(pid, host)
+            log(f"[{nm} {host} page]", o)
+            if nm == "Dodge":
+                hosts.update(re.findall(r"https?://([a-z0-9.-]*(?:fcappservices|firstcry)[a-z0-9.-]*)/", t))
+                for pat in (r"[^\"'\s]{0,60}(?:stock|Stock)[^\"'\s]{0,40}\.svc[^\"'\s]{0,60}",
+                            r"[^\"'\s]{0,80}fcappservices[^\"'\s]{0,80}", r"[^\"'\s]{0,60}/svcs/[^\"'\s]{0,80}"):
+                    for mm in sorted(set(re.findall(pat, t)))[:12]:
+                        log(f"   [{host} ref]", mm[:200])
         except Exception as e:
-            log("[FER page] failed", e)
-        next_p = time.time() + 90
-    time.sleep(15)
-log("done; last cart", last_c, "last page", last_p)
+            log(f"[{nm} {host} page] failed", e)
+log("[hosts on Dodge pages]", sorted(hosts)[:40])
+log("done")
