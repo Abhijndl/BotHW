@@ -1,15 +1,7 @@
-[   0.2s] [COLS] 105 collections
-[   0.2s] [COLS] 'diwali-sale' title='DIWALI SALE' count=402 updated=2026-12-07T17:42:41+05:30
-[   0.2s] [COLS] 'pre-diwali-sale' title='FESTIVE SALE' count=28 updated=2026-12-07T17:42:41+05:30
-[   0.2s] [COLS] 'flash-sale' title='Flash Sale' count=71 updated=2026-12-07T17:42:41+05:30
-[   0.2s] [COLS] 'independence-day-sale' title='INDEPENDENCE DAY SALE' count=102 updated=2026-12-07T17:42:41+05:30
-[   0.2s] [COLS] 'partial-sale' title='Partials' count=174 updated=2026-12-06T17:43:12+05:30
-[   0.2s] [COLS] 'testers' title='Testers' count=196 updated=2026-12-06T17:43:12+05:30
-[   0.5s] [NEXT partial-bottles] 174 items, 11 in stock, Age=1452
-[   0.9s] [NEXT sale] 71 items, 60 in stock, Age=0
-[   1.1s] [NEXT testers] 192 items, 42 in stock, Age=3383
-[   2.3s] [MATCH] shopify 'flash-sale' (71 items, 60 in stock) vs page 'sale' (71): common=71 page-only=0 live-only=0 | page in/live out=[] | page out/live in=[]
-[   3.0s] [MATCH] shopify 'partial-sale' (174 items, 10 in stock) vs page 'partial-bottles' (174): common=174 page-only=0 live-only=0 | page in/live out=['ahmed-al-maghribi-kaaf-partial'] | page out/live in=[]
-[   3.4s] [MATCH] shopify 'testers' (192 items, 42 in stock) vs page 'testers' (192): common=192 page-only=0 live-only=0 | page in/live out=[] | page out/live in=[]
-[   3.7s] [API] keys: ['handle', 'title', 'images', 'description', 'decantIncludes', 'available', 'variants', 'sizes', 'variantDetails'] available: False variants: {"52673364197744": false} variantDetails: [{"id": "52673364197744", "title": "20 ML", "price": 1139, "available": false}] sizes: {"20 ml": false}
-[   3.7s] done
+[   0.5s] [SIZE] partial-sale: 200 174 products, 44022 bytes on the wire, 331485 unpacked, 0.45s
+[   0.5s] [SIZE] in stock now: ['rayhaan-pacific-aura-partial', 'rasasi-hawas-partial', 'lattafa-angham-second-song-partial', 'paris-corner-khair-peach-delulu-partial', 'ahmed-al-maghribi-blue-by-ahmed-partial', 'maison-alhambra-jean-lowe-immortal-partial', 'khadlaj-icon-partial', 'riiffs-tahira-extrait-de-parfum-partial', 'khadlaj-cloud-candy-partial', 'ajmal-shiro-partial']
+[   0.5s] [SIZE] sample body_html: <p>Rayhaan NOCTURNO ELIXIR Partial — An aromatic, citrus and fresh spicy fragrance. It opens with a bright lift of lemon zest, bergamot and mint, settles into a heart of lavender, geranium and pineapp
+[  90.5s] [PACE] 45 reads every ~2 s for 90 s: 200x45
+[  91.0s] [CART] /cart/52673487241584:1 -> 302 Location=https://0dzeak-1m.myshopify.com/checkouts/cn/hWNK2c97QH9MeRmF9yMOJupc/en-in?_r=AQABS2PpNv5ZmpK2wr6BsGPYhWP0DOUHQCtlMlINRsyH5dgwfwKS&cart_link_id=bKvWRscu
+[  91.4s] [HOME] 200 final=https://0dzeak-1m.myshopify.com/ title='\n      WHIFF CULTURE\n' password=False
+[  91.4s] done
