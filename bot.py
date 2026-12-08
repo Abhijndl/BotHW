@@ -579,7 +579,7 @@ def merge_and_save_seen(seen: dict, current: dict) -> None:
                   "fc_listed_at", "fc_api_seen_at", "fc_trusted", "fc_live", "fc_lst", "fc_gid", "fc_phantom",
                   "fc_new_pending", "fc_pb", "fc_arr", "fc_off", "fc_cart",
                   "fc_svc", "fc_lst_on", "fc_lst_seen", "last_ring", "fc_hold", "fc_gone", "alert_log",
-                  "fc_landed", "fc_pgin", "fc_lopen"):
+                  "fc_landed", "fc_pgin", "fc_lopen", "fc_open_at"):
             v = d.get(k, prev.get(k, ""))
             if k in ("hm_verified_at", "fc_listed_at", "fc_api_seen_at", "fc_lst_seen", "fc_pgin") and isinstance(v, str):
                 v = _bucket(v)
@@ -2440,6 +2440,8 @@ FC_OPEN_READS = max(0, int(os.getenv("FC_OPEN_READS", "3")))
 # v18.9: cars waiting to open, every pass, through the Favourites list's stock lookup (one call)
 FC_FAV_OPEN = os.getenv("FC_FAV_OPEN", "false").lower() == "true"
 FC_FAV_URL = "https://www.firstcry.com/api/product/info/ShowMyRecentShortList"
+# v18.9.1: one ON SALE NOW per car in this many hours (8 Dec: the Dodge Dart's page flickered, 4 alerts in 6 min)
+FC_OPEN_COOLDOWN_H = float(os.getenv("FC_OPEN_COOLDOWN_H", "12"))
 
 
 _FC_PGIN_SEED = {}
@@ -2457,6 +2459,23 @@ def _fc_pgin_seed() -> dict:
         except Exception:
             pass
     return _FC_PGIN_SEED
+
+
+_FC_OPEN_SEED = {}
+
+
+def _fc_open_seed() -> dict:
+    """When each car last opened, per the flip recorder (for alerts sent before v18.9.1)."""
+    if not _FC_OPEN_SEED and os.path.exists(FC_CARTLOG):
+        _FC_OPEN_SEED["_"] = ""
+        try:
+            for line in open(FC_CARTLOG, encoding="utf-8"):
+                ev = json.loads(line)
+                if ev.get("dec") == "open" and ev.get("t", "") > _FC_OPEN_SEED.get(ev.get("p"), ""):
+                    _FC_OPEN_SEED[ev["p"]] = ev["t"]
+        except Exception:
+            pass
+    return _FC_OPEN_SEED
 
 
 def _fc_tat_hi(a: dict) -> float | None:
@@ -5989,9 +6008,12 @@ def compute_changes(current: dict, seen: dict) -> dict:
                 and prev.get("fc_pb") == "cart" and not d.get("fc_first_read")):
             how = ("page" if d.get("fc_pb") != "cart" and _hours_since(d.get("fc_pgin", "")) * 60 <= 5
                    else "list" if d.get("fc_lopen") and not prev.get("fc_lopen") else "")
+            said = prev.get("fc_open_at") or _fc_open_seed().get(pid[3:] if pid.startswith("fc_") else pid, "")
+            if how and _hours_since(said) < FC_OPEN_COOLDOWN_H:
+                how = ""                   # (said once already: a flickering page doesn't say it again)
             if how:
                 restocks.append({**d, "fc_opened": how})
-                prev["last_restock_alert"] = now
+                prev["last_restock_alert"] = prev["fc_open_at"] = now
                 prev["alert_log"] = (log + [now])[-6:]
                 prev["fc_pb"] = d.get("fc_pb") or ""
                 prev["fc_lopen"] = d.get("fc_lopen") or ""
