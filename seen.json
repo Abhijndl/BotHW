@@ -4546,7 +4546,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23345424",
     "fc_cart": "n",
@@ -14757,16 +14757,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796770209
+        "ok": 1796770568
       },
       "fc_www": {
-        "ok": 1796770272
+        "ok": 1796770576
       },
       "fc_cart": {
-        "ok": 1796770273
+        "ok": 1796770577
       },
       "kd": {
-        "ok": 1796770273
+        "ok": 1796770577
       }
     },
     "sent": [
@@ -17756,7 +17756,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24514779",
     "fc_phantom": "2026-12-03T20:34:01",
@@ -27158,7 +27158,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-29T10:42:24",
@@ -28189,7 +28189,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -28482,7 +28482,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-08T07:28:25",
@@ -30325,7 +30325,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T17:14:52",
@@ -30387,7 +30387,7 @@
     "fc_listed_at": "2026-12-08T22:45:00",
     "fc_api_seen_at": "2026-12-08T22:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T17:59:08",
