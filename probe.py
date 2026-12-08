@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Probe #99: Whiff Culture's live Shopify stock (what its product page itself checks) vs its cached pages."""
+"""Probe #100: which live Shopify collection holds Whiff Culture's partials (and sale/testers)."""
 import gzip, json, re, time, urllib.error, urllib.request
 
 T0 = time.time()
 UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
 SHOP = "https://0dzeak-1m.myshopify.com"
 SITE = "https://www.whiffculture.com"
-SLUG = "ahmed-al-maghribi-kaaf-partial"
 
 
 def log(*a):
@@ -14,73 +13,75 @@ def log(*a):
 
 
 def get(url, headers=None, timeout=25):
-    h = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip", "Origin": SITE, "Referer": SITE + "/"}
+    h = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip"}
     h.update(headers or {})
-    t = time.time()
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
-            b, hd, code, fin = r.read(), dict(r.headers), r.status, r.geturl()
+            b, hd, code = r.read(), dict(r.headers), r.status
     except urllib.error.HTTPError as e:
-        b, hd, code, fin = e.read() or b"", dict(e.headers or {}), e.code, url
+        b, hd, code = e.read() or b"", dict(e.headers or {}), e.code
     except Exception as e:
-        return 0, f"{type(e).__name__}: {e}", {}, url, time.time() - t
+        return 0, f"{type(e).__name__}: {e}", {}
     if "gzip" in (hd.get("Content-Encoding") or "").lower():
         try:
             b = gzip.decompress(b)
         except Exception:
             pass
-    return code, b.decode("utf-8", "replace"), hd, fin, time.time() - t
+    return code, b.decode("utf-8", "replace"), hd
 
 
-def hh(h):
-    return {k: h.get(k) for k in ("Age", "Cache-Control", "X-Cache", "CF-Cache-Status", "Access-Control-Allow-Origin",
-                                   "X-Shopify-Stage", "X-Request-Id", "Retry-After") if h.get(k)}
+def next_list(slug):
+    c, t, h = get(f"{SITE}/collections/{slug}", {"RSC": "1", "Accept": "text/x-component"})
+    i = t.find('"initialProducts":')
+    arr = json.JSONDecoder().raw_decode(t, i + len('"initialProducts":'))[0] if i >= 0 else []
+    return {p.get("slug"): any(v.get("inStock") is True for v in p.get("variants") or []) for p in arr if isinstance(p, dict)}, h.get("Age")
 
 
-c, t, h, fin, dt = get(f"{SHOP}/products/{SLUG}.js")
-log(f"[ONE] {c} {dt:.2f}s final={fin} {hh(h)}")
-try:
-    p = json.loads(t)
-    log("[ONE] available:", p.get("available"), [(v.get("title"), v.get("available"), v.get("price")) for v in p.get("variants") or []])
-except Exception:
-    log("[ONE] body:", t[:300])
-c, t, h, fin, dt = get(f"{SITE}/api/stock?handle={SLUG}")
-log(f"[API] {c} {dt:.2f}s {hh(h)} :: {t[:500]}")
-
-for coll in ("partial-bottles", "sale", "testers"):
-    c, t, h, fin, dt = get(f"{SHOP}/collections/{coll}/products.json?limit=250")
-    log(f"[COLL {coll}] {c} {dt:.2f}s final={fin} {hh(h)}")
+cols = []
+for page in range(1, 6):
+    c, t, h = get(f"{SHOP}/collections.json?limit=250&page={page}")
     try:
-        ps = json.loads(t).get("products") or []
-        inn = [p for p in ps if any(v.get("available") for v in p.get("variants") or [])]
-        log(f"[COLL {coll}] products={len(ps)} in stock={len(inn)}")
-        k = [p for p in ps if p.get("handle") == SLUG]
-        if k:
-            log(f"[COLL {coll}] KAAF:", [(v.get("title"), v.get("available")) for v in k[0].get("variants") or []])
+        cs = json.loads(t).get("collections") or []
     except Exception:
-        log(f"[COLL {coll}] body:", t[:300])
+        log(f"[COLS] page {page}: {c} {t[:200]}")
+        break
+    cols += cs
+    if len(cs) < 250:
+        break
+log(f"[COLS] {len(cols)} collections")
+for col in cols:
+    if re.search(r"(?i)partial|sale|flash|tester|deal|offer|clearance", f"{col.get('handle')} {col.get('title')}"):
+        log(f"[COLS] {col.get('handle')!r} title={col.get('title')!r} count={col.get('products_count')} updated={col.get('updated_at')}")
 
-# the cached Next page, for comparison, item by item
-c, t, h, fin, dt = get(f"{SITE}/collections/partial-bottles", {"RSC": "1", "Accept": "text/x-component"})
-i = t.find('"initialProducts":')
-arr = json.JSONDecoder().raw_decode(t, i + len('"initialProducts":'))[0] if i >= 0 else []
-nxt = {p.get("slug"): any(v.get("inStock") is True for v in p.get("variants") or []) for p in arr if isinstance(p, dict)}
-c, t2, h2, fin2, dt2 = get(f"{SHOP}/collections/partial-bottles/products.json?limit=250")
-try:
-    live = {p["handle"]: any(v.get("available") for v in p.get("variants") or []) for p in json.loads(t2).get("products") or []}
-except Exception:
+pages = {}
+for slug in ("partial-bottles", "sale", "testers"):
+    pages[slug] = next_list(slug)
+    log(f"[NEXT {slug}] {len(pages[slug][0])} items, {sum(pages[slug][0].values())} in stock, Age={pages[slug][1]}")
+
+cands = [c_["handle"] for c_ in cols if re.search(r"(?i)partial|sale|flash|tester", f"{c_.get('handle')} {c_.get('title')}")][:14]
+for handle in cands:
     live = {}
-both = set(nxt) & set(live)
-log(f"[CMP] next page made Age={h.get('Age')}: {len(nxt)} items ({sum(nxt.values())} in stock); live: {len(live)} ({sum(live.values())} in stock); common {len(both)}")
-log("[CMP] page says in stock, live says sold out:", sorted(k for k in both if nxt[k] and not live[k])[:30])
-log("[CMP] page says sold out, live says in stock:", sorted(k for k in both if live[k] and not nxt[k])[:30])
-log("[CMP] only on page:", sorted(set(nxt) - set(live))[:15], " only live:", sorted(set(live) - set(nxt))[:15])
+    for page in range(1, 5):
+        c, t, h = get(f"{SHOP}/collections/{handle}/products.json?limit=250&page={page}")
+        try:
+            ps = json.loads(t).get("products") or []
+        except Exception:
+            break
+        live.update({p["handle"]: any(v.get("available") for v in p.get("variants") or []) for p in ps})
+        if len(ps) < 250:
+            break
+    for slug, (nxt, age) in pages.items():
+        both = set(nxt) & set(live)
+        if both:
+            log(f"[MATCH] shopify {handle!r} ({len(live)} items, {sum(live.values())} in stock) vs page {slug!r} ({len(nxt)}): "
+                f"common={len(both)} page-only={len(set(nxt) - set(live))} live-only={len(set(live) - set(nxt))} | "
+                f"page in/live out={sorted(k for k in both if nxt[k] and not live[k])[:8]} | page out/live in={sorted(k for k in both if live[k] and not nxt[k])[:8]}")
 
-# how hard can it be read: 20 quick reads of the live collection
-codes = []
-for n in range(20):
-    c, t, h, fin, dt = get(f"{SHOP}/collections/partial-bottles/products.json?limit=250&_={int(time.time() * 1000)}")
-    codes.append((c, round(dt, 2), h.get("Age"), h.get("X-Cache") or h.get("CF-Cache-Status")))
-    time.sleep(1.5)
-log("[RATE] 20 reads 1.5 s apart:", codes)
+c, t, h = get(f"{SITE}/api/stock?handle=ahmed-al-maghribi-kaaf-partial")
+try:
+    d = json.loads(t)
+    log("[API] keys:", list(d), "available:", d.get("available"), "variants:", json.dumps(d.get("variants"))[:400],
+        "variantDetails:", json.dumps(d.get("variantDetails"))[:300], "sizes:", json.dumps(d.get("sizes"))[:200])
+except Exception as e:
+    log("[API]", c, t[:300])
 log("done")
