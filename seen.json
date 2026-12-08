@@ -10659,19 +10659,18 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-08T15:45:00",
+    "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T15:54:00",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-08T15:45:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -11303,7 +11302,7 @@
   "fc_15238726": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel X-Blade Bike - Blue",
-    "price": "₹643",
+    "price": "₹629",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-x-blade-bike-blue/15238726/product-detail",
     "first_seen": "2026-09-01T13:58:45",
@@ -14745,16 +14744,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796745612
+        "ok": 1796745965
       },
       "fc_www": {
-        "ok": 1796745725
+        "ok": 1796746015
       },
       "fc_cart": {
-        "ok": 1796745726
+        "ok": 1796746016
       },
       "kd": {
-        "ok": 1796745714
+        "ok": 1796746016
       }
     },
     "sent": [
@@ -15105,7 +15104,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-08T15:52:44",
+    "fc_off": "2026-12-08T16:05:07",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15474,13 +15473,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-08T15:45:00",
+    "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T15:54:00",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15488,7 +15486,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-08T15:45:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -16792,7 +16790,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -27067,7 +27065,7 @@
     "fc_listed_at": "2026-12-08T16:00:00",
     "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-29T10:42:24",
@@ -28098,7 +28096,7 @@
     "fc_listed_at": "2026-12-08T16:00:00",
     "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -29206,7 +29204,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T15:00:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29530,11 +29528,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-08T15:00:00",
+    "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-08T16:05:07",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29542,7 +29541,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-08T15:00:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -29569,7 +29568,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T15:00:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -29643,7 +29642,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-08T15:00:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -29909,13 +29908,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T15:00:00",
-    "fc_api_seen_at": "2026-12-08T15:30:00",
+    "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-08T12:48:32",
-    "fc_off": "2026-12-08T15:32:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-07T04:11:58",
@@ -29925,7 +29923,7 @@
       "2026-12-08T12:39:21",
       "2026-12-08T15:12:44"
     ],
-    "fc_pgin": "2026-12-08T15:30:00"
+    "fc_pgin": "2026-12-08T16:00:00"
   },
   "fc_24700958": {
     "stock": "out_of_stock",
@@ -30160,7 +30158,7 @@
   "fc_25052045": {
     "stock": "in_stock",
     "name": "Hot Wheels Bully Goat Die cast car Metallic (HW Torque) #206/250 - Light Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-bully-goat-die-cast-car-metallic-hw-torque-206-250-light-blue/25052045/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -31070,7 +31068,7 @@
     "fc_listed_at": "2026-12-08T16:00:00",
     "fc_api_seen_at": "2026-12-08T16:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-08T09:31:40",
