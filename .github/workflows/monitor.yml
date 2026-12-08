@@ -150,6 +150,8 @@ jobs:
           MUTE_DAYS: "30"
           # v18.6: FirstCry coupon to copy from under alerts (checked each run; hidden if refused)
           FC_COUPON: "BUYNOW"
+          # v18.8: alert and ring again when a car alerted while its page said 0 really goes on sale
+          ALERT_OPENED: "true"
           # Keywords that get an extra 🎯 flag in alerts.
           WATCHLIST: "rlc,treasure hunt,team transport,car culture,boulevard,premium,silhouettes,kaido house,liberty walk"
 
