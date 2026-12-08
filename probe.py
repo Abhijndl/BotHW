@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Probe #98: why Whiff Culture's KAAF page says SOLD OUT while its data says inStock - which field drives the box."""
+"""Probe #99: Whiff Culture's live Shopify stock (what its product page itself checks) vs its cached pages."""
 import gzip, json, re, time, urllib.error, urllib.request
-from urllib.parse import urljoin
 
 T0 = time.time()
 UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+SHOP = "https://0dzeak-1m.myshopify.com"
 SITE = "https://www.whiffculture.com"
 SLUG = "ahmed-al-maghribi-kaaf-partial"
 
@@ -14,96 +14,73 @@ def log(*a):
 
 
 def get(url, headers=None, timeout=25):
-    h = {"User-Agent": UA, "Accept": "*/*", "Accept-Encoding": "gzip"}
+    h = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip", "Origin": SITE, "Referer": SITE + "/"}
     h.update(headers or {})
+    t = time.time()
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
-            b, hd, code = r.read(), dict(r.headers), r.status
+            b, hd, code, fin = r.read(), dict(r.headers), r.status, r.geturl()
     except urllib.error.HTTPError as e:
-        b, hd, code = e.read() or b"", dict(e.headers or {}), e.code
+        b, hd, code, fin = e.read() or b"", dict(e.headers or {}), e.code, url
     except Exception as e:
-        return 0, f"{type(e).__name__}: {e}", {}
+        return 0, f"{type(e).__name__}: {e}", {}, url, time.time() - t
     if "gzip" in (hd.get("Content-Encoding") or "").lower():
         try:
             b = gzip.decompress(b)
         except Exception:
             pass
-    return code, b.decode("utf-8", "replace"), hd
+    return code, b.decode("utf-8", "replace"), hd, fin, time.time() - t
 
 
-def flat(body):
-    parts = re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', body)
-    return "".join(json.loads(f'"{s}"') for s in parts) if parts else body
+def hh(h):
+    return {k: h.get(k) for k in ("Age", "Cache-Control", "X-Cache", "CF-Cache-Status", "Access-Control-Allow-Origin",
+                                   "X-Shopify-Stage", "X-Request-Id", "Retry-After") if h.get(k)}
 
 
-def objects_with(text, needle, n=3):
-    """Decode the JSON objects that contain needle (walk back to an opening brace that parses)."""
-    out, start = [], 0
-    dec = json.JSONDecoder()
-    while len(out) < n:
-        i = text.find(needle, start)
-        if i < 0:
-            break
-        start = i + 1
-        j = i
-        best = None
-        for _ in range(400):
-            j = text.rfind("{", 0, j)
-            if j < 0:
-                break
-            try:
-                obj, end = dec.raw_decode(text, j)
-                if end > i and isinstance(obj, dict):
-                    best = obj
-                    if "variants" in obj or "slug" in obj:
-                        break
-            except ValueError:
-                pass
-        if best is not None and best not in out:
-            out.append(best)
-    return out
+c, t, h, fin, dt = get(f"{SHOP}/products/{SLUG}.js")
+log(f"[ONE] {c} {dt:.2f}s final={fin} {hh(h)}")
+try:
+    p = json.loads(t)
+    log("[ONE] available:", p.get("available"), [(v.get("title"), v.get("available"), v.get("price")) for v in p.get("variants") or []])
+except Exception:
+    log("[ONE] body:", t[:300])
+c, t, h, fin, dt = get(f"{SITE}/api/stock?handle={SLUG}")
+log(f"[API] {c} {dt:.2f}s {hh(h)} :: {t[:500]}")
 
+for coll in ("partial-bottles", "sale", "testers"):
+    c, t, h, fin, dt = get(f"{SHOP}/collections/{coll}/products.json?limit=250")
+    log(f"[COLL {coll}] {c} {dt:.2f}s final={fin} {hh(h)}")
+    try:
+        ps = json.loads(t).get("products") or []
+        inn = [p for p in ps if any(v.get("available") for v in p.get("variants") or [])]
+        log(f"[COLL {coll}] products={len(ps)} in stock={len(inn)}")
+        k = [p for p in ps if p.get("handle") == SLUG]
+        if k:
+            log(f"[COLL {coll}] KAAF:", [(v.get("title"), v.get("available")) for v in k[0].get("variants") or []])
+    except Exception:
+        log(f"[COLL {coll}] body:", t[:300])
 
-def short(o):
-    if isinstance(o, dict):
-        return {k: (short(v) if k not in ("description", "notes", "story", "body", "content") else f"<{len(str(v))} chars>") for k, v in o.items()}
-    if isinstance(o, list):
-        return [short(x) for x in o[:6]]
-    if isinstance(o, str) and len(o) > 160:
-        return o[:160] + "…"
-    return o
+# the cached Next page, for comparison, item by item
+c, t, h, fin, dt = get(f"{SITE}/collections/partial-bottles", {"RSC": "1", "Accept": "text/x-component"})
+i = t.find('"initialProducts":')
+arr = json.JSONDecoder().raw_decode(t, i + len('"initialProducts":'))[0] if i >= 0 else []
+nxt = {p.get("slug"): any(v.get("inStock") is True for v in p.get("variants") or []) for p in arr if isinstance(p, dict)}
+c, t2, h2, fin2, dt2 = get(f"{SHOP}/collections/partial-bottles/products.json?limit=250")
+try:
+    live = {p["handle"]: any(v.get("available") for v in p.get("variants") or []) for p in json.loads(t2).get("products") or []}
+except Exception:
+    live = {}
+both = set(nxt) & set(live)
+log(f"[CMP] next page made Age={h.get('Age')}: {len(nxt)} items ({sum(nxt.values())} in stock); live: {len(live)} ({sum(live.values())} in stock); common {len(both)}")
+log("[CMP] page says in stock, live says sold out:", sorted(k for k in both if nxt[k] and not live[k])[:30])
+log("[CMP] page says sold out, live says in stock:", sorted(k for k in both if live[k] and not nxt[k])[:30])
+log("[CMP] only on page:", sorted(set(nxt) - set(live))[:15], " only live:", sorted(set(live) - set(nxt))[:15])
 
-
-c, rsc, h = get(f"{SITE}/products/{SLUG}", {"RSC": "1", "Accept": "text/x-component"})
-log(f"[PDP-RSC] {c} len={len(rsc)} date={h.get('Date')} age={h.get('Age')} cache={h.get('X-Vercel-Cache')} id={h.get('X-Vercel-Id')}")
-for o in objects_with(rsc, f'"slug":"{SLUG}"', 2):
-    log("[PDP-RSC] product:", json.dumps(short(o))[:3500])
-for k in ("inStock", "availableForSale", "quantityAvailable", "totalInventory", "soldOut", "isSoldOut", "inventory",
-          "outOfStock", "stock", "available"):
-    hits = re.findall(rf'"{k}":([^,}}\]]{{1,30}})', rsc)
-    if hits:
-        log(f"[PDP-RSC] {k}: {hits[:12]}")
-
-c, html, h = get(f"{SITE}/products/{SLUG}", {"Accept": "text/html"})
-txt = flat(html)
-log(f"[PDP-HTML] {c} len={len(html)} date={h.get('Date')} age={h.get('Age')} cache={h.get('X-Vercel-Cache')}")
-for pat in (r"(?i)currently sold out", r"(?i)temporarily out of stock", r"(?i)fresh retail juice", r"(?i)sold out", r"(?i)add to cart|buy it now"):
-    log(f"[PDP-HTML] /{pat}/ in raw html x{len(re.findall(pat, html))}, in flight data x{len(re.findall(pat, txt))}")
-
-scripts = list(dict.fromkeys(urljoin(SITE, s) for s in re.findall(r'<script[^>]+src="([^"]+)"', html)))
-log(f"[JS] {len(scripts)} scripts")
-for u in scripts:
-    c, t, _ = get(u, timeout=20)
-    for pat in (r"(?i)currently sold out", r"(?i)fresh retail juice", r"quantityAvailable|availableForSale|totalInventory",
-                r"/api/[a-zA-Z0-9_/\-]+", r"myshopify\.com|storefront|X-Shopify-Storefront-Access-Token"):
-        ms = list(re.finditer(pat, t))
-        if ms:
-            log(f"[JS] {u.rsplit('/', 1)[-1][:50]} /{pat[:30]}/ x{len(ms)}")
-            for m in ms[:2]:
-                log("      ", t[max(0, m.start() - 350):m.end() + 250].replace("\n", " "))
-
-for path in (f"/api/products/{SLUG}", f"/api/product/{SLUG}", f"/api/stock/{SLUG}", f"/api/inventory?handle={SLUG}",
-             f"/products/{SLUG}.js", f"/products/{SLUG}.json"):
-    c, t, h = get(SITE + path, {"Accept": "application/json"}, timeout=15)
-    log(f"[TRY] {path}: {c} ct={h.get('Content-Type')} :: {t[:300]}")
+# how hard can it be read: 20 quick reads of the live collection
+codes = []
+for n in range(20):
+    c, t, h, fin, dt = get(f"{SHOP}/collections/partial-bottles/products.json?limit=250&_={int(time.time() * 1000)}")
+    codes.append((c, round(dt, 2), h.get("Age"), h.get("X-Cache") or h.get("CF-Cache-Status")))
+    time.sleep(1.5)
+log("[RATE] 20 reads 1.5 s apart:", codes)
 log("done")
