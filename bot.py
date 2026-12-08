@@ -440,7 +440,8 @@ def alert_buttons(items: list) -> dict | None:
         row = [{"text": "🛒 Cart", "url": "https://www.firstcry.com/cart"}]
         if any(d.get("fc_fast") for d in items):
             row.append({"text": "♡ Shortlist", "url": "https://www.firstcry.com/myshortlist"})
-        if FC_COUPON:
+        fc = next((d for d in items if d.get("source") == "firstcry"), {})
+        if FC_COUPON and fc_coupon_ok(str(fc.get("id", ""))[3:]) is not False:
             row.append({"text": f"📋 {FC_COUPON}", "copy_text": {"text": FC_COUPON}})
         kb.insert(0, row)
     return {"inline_keyboard": kb} if kb else None
@@ -2431,8 +2432,8 @@ FC_RELEASE_UNITS_TARGET = max(0, int(os.getenv("FC_RELEASE_UNITS_TARGET", "3")))
 FC_RELEASE_CONFIRM_S = float(os.getenv("FC_RELEASE_CONFIRM_S", "5"))
 # v18.5: a just-landed batch shows a 12-15 day delivery and can't be ordered yet
 FC_RELEASE_TAT_MAX = float(os.getenv("FC_RELEASE_TAT_MAX", "10"))
-# v18.5: page-0 releases only for a car its page sold this recently (Dodge yes, Ford GT40 batch no)
-FC_RELEASE_LIVE_H = float(os.getenv("FC_RELEASE_LIVE_H", "12"))
+# v18.6: off - the Ford GT40 sold 235 units from Profile while its page never sold it
+FC_RELEASE_LIVE_H = float(os.getenv("FC_RELEASE_LIVE_H", "0"))
 
 
 _FC_PGIN_SEED = {}
@@ -2474,6 +2475,39 @@ FC_CARTLOG_MAX = max(0, int(os.getenv("FC_CARTLOG_MAX", "5000")))
 FC_CARTLOG_AGAIN_S = float(os.getenv("FC_CARTLOG_AGAIN_S", "1.5"))
 _FC_CARTLOG: list = []
 _FC_CARTLOG_THREADS: list = []
+
+
+_FC_COUPON_OK = [None]
+
+
+def fc_coupon_ok(pid: str) -> bool | None:
+    """v18.6: does FirstCry's cart take FC_COUPON on this car now? Asked once a run."""
+    if not FC_COUPON or not str(pid).isdigit():
+        return None
+    if _FC_COUPON_OK[0] is not None:
+        return _FC_COUPON_OK[0]
+    if not _FC_CART_DEV:
+        import uuid
+        _FC_CART_DEV.update(fcdid=str(uuid.uuid4()), fingerprint=uuid.uuid4().hex)
+    hdr = {**COMMON_HEADERS, "Accept": "application/json, text/javascript, */*; q=0.01",
+           "Content-Type": "application/json; charset=utf-8", "Origin": "https://checkout.firstcry.com",
+           "Referer": "https://checkout.firstcry.com/pay", **_FC_CART_DEV}
+    body = {"pro": f"NO^{pid}^1^0", "shipPin": str(FC_PINCODE), "SiteType": 0, "LC": 0, "CR": 0,
+            "Coupons": FC_COUPON, "CouponCodeToCheck": FC_COUPON, "FC_AUTH": "", "LT": "N",
+            "UA": hdr.get("User-Agent", ""), "AddressType": "Home", "redesign": True}
+    try:
+        r = http.post(FC_CART_URL, data=json.dumps(body), headers=hdr, timeout=FC_CART_TIMEOUT, **_IMPERSONATE)
+        x = r.json().get("LoadCartResult")
+        while isinstance(x, str):
+            x = json.loads(x)
+        cs = (x or {}).get("Coupons") or ((x or {}).get("pOrderSummary") or {}).get("Coupons") or []
+        ok = any(isinstance(c, dict) and str(c.get("Coupon", "")).upper() == FC_COUPON.upper() and c.get("IsApplied")
+                 for c in cs)
+    except Exception:
+        return None
+    _FC_COUPON_OK[0] = ok
+    print(f"  [FC] coupon {FC_COUPON}: {'works' if ok else 'not accepted'} on Hot Wheels")
+    return ok
 
 
 def fc_cart_check(pids, pincode: str | None = None):
@@ -6092,8 +6126,8 @@ def _line(d, extra="") -> str:
         info += f"\n🚚 cart says: delivery by {d['fc_cart_eta']}"
     if d.get("fc_fast"):
         # v17.4: a fresh release ahead of its product page
-        info += ("\n📄 stock just landed — its page may still say Out of Stock: tap ♡ to shortlist "
-                 "it, then add it to the cart from your Shortlist")
+        info += ("\n📄 on sale, but its page may still say Out of Stock: tap ♡ to shortlist it, "
+                 "then go to Profile → Shortlist and add it to the cart from there")
     if d.get("fc_cart_unchecked"):
         info += "\n⚠️ FirstCry's cart couldn't be checked this time — check delivery before paying"
     if d.get("fc_page_unchecked"):
@@ -6248,8 +6282,8 @@ def build_alert(ch: dict, shown: set | None = None) -> str | None:
             head, sep, rest = _line(d).partition("\n")
             note = f"  <i>{d['fc_landed_n']} units in FirstCry's cart</i>" if d.get("fc_landed_n") else ""
             parts.append("  " + head + note + sep + rest)
-        parts.append("  Its page still says Notify me and it can't go in your cart yet. "
-                     "I'll alert you the moment you can order it.")
+        parts.append("  FirstCry shows a 12-15 day delivery for it, so it isn't on sale yet. That usually "
+                     "changes within the hour - I'll alert you the moment it can be ordered.")
 
     if not parts:
         return None
@@ -6528,8 +6562,7 @@ def _ring_wa_text(picked: list) -> str:
             bits.append(f"⚠️ only {cnt} left{where}" if cnt <= FC_LOW_STOCK else f"✅ {cnt} left{where}")
         out.append(" · ".join(x for x in bits if x))
         if d.get("fc_fast"):
-            out.append("📄 stock just landed: if its page says Out of Stock, tap ♡ and add it to the cart "
-                       "from your Shortlist")
+            out.append("📄 if its page says Out of Stock, tap ♡, then add it to the cart from Profile → Shortlist")
         out.append(fc_fresh_link(d["url"]) if d.get("source") == "firstcry" else d.get("url", ""))
     if len(picked) > 5:
         out += ["", f"+{len(picked) - 5} more — see Telegram"]
@@ -7012,6 +7045,9 @@ def main():
     seen = load_seen()
     first_run = (len(seen) == 0)
     _fc_fresh_load(seen)
+    if FC_COUPON:                       # coupon check off the alert path
+        pid = next((k[3:] for k in seen if k.startswith("fc_") and k[3:].isdigit()), "")
+        threading.Thread(target=fc_coupon_ok, args=(pid,), daemon=True).start()
     if FC_LIVE:
         meta = seen.setdefault("_meta", {}) if isinstance(seen.get("_meta", {}), dict) else {}
         if not meta.get("fc_live_since"):

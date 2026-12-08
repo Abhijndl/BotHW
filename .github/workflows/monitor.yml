@@ -148,6 +148,8 @@ jobs:
           # /muted lists them, /unmuteall clears them).
           TG_BUTTONS: "true"
           MUTE_DAYS: "30"
+          # v18.6: FirstCry coupon to copy from under alerts (checked each run; hidden if refused)
+          FC_COUPON: "BUYNOW"
           # Keywords that get an extra 🎯 flag in alerts.
           WATCHLIST: "rlc,treasure hunt,team transport,car culture,boulevard,premium,silhouettes,kaido house,liberty walk"
 
