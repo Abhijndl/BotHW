@@ -1,76 +1,98 @@
 #!/usr/bin/env python3
-"""Probe #108: the Dodge Challenger SRT (25052396) could be added to cart in the app at 22:12 while the bot saw
-its page at 0. Read www and m. product pages fresh, the cart, and look for other stock sources on the page."""
-import gzip, json, re, time, urllib.request, uuid
+"""Probe #109: what does the Favourites (shortlist) / recently-viewed list read its stock from?
+Live comparison: the Dodge (25052396) is open in the app, the Ferrari (25052440) and Porsche 908 (25045673) not yet.
+Also: parse CurrentProductDetailJSON properly (is the page's CS flickering?)."""
+import json, re, time
+from curl_cffi import requests as cr
 
 T0 = time.time()
-UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
 CARS = {"25052396": "Dodge", "25052440": "Ferrari", "25045673": "Porsche908"}
+S = cr.Session(impersonate="chrome124")
+S.headers.update({"Accept-Language": "en-IN,en;q=0.9"})
 
 
 def log(*a):
     print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
 
 
-def cart(pid, pin="248001"):
-    hdr = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip",
-           "Content-Type": "application/json; charset=utf-8", "Origin": "https://checkout.firstcry.com",
-           "Referer": "https://checkout.firstcry.com/pay", "fcdid": str(uuid.uuid4()), "fingerprint": uuid.uuid4().hex}
-    body = {"pro": f"NO^{pid}^1^0", "shipPin": pin, "SiteType": 0, "LC": 0, "CR": 0, "Coupons": "", "FC_AUTH": "",
-            "LT": "N", "UA": UA, "AddressType": "Home", "redesign": True}
-    req = urllib.request.Request("https://CSC.fcappservices.in/ShoppingCart/ShoppingCart.svc/json/LoadCart",
-                                 data=json.dumps(body).encode(), headers=hdr, method="POST")
-    with urllib.request.urlopen(req, timeout=30) as r:
-        b = r.read()
-        if "gzip" in (r.headers.get("Content-Encoding") or ""):
-            b = gzip.decompress(b)
-    x = json.loads(b).get("LoadCartResult")
-    while isinstance(x, str):
-        x = json.loads(x)
-    it = (((x or {}).get("pOrderSummary") or {}).get("PurchaseOrderItemList") or [{}])[0]
-    return it.get("CurrentStock"), it.get("IsServicable"), it.get("warehouseid"), it.get("TAT")
+def json_after(txt, pat):
+    m = re.search(pat, txt)
+    if not m:
+        return None
+    i = txt.find("{", m.end() - 1)
+    depth, ins, esc = 0, False, False
+    for j in range(i, min(len(txt), i + 3_000_000)):
+        c = txt[j]
+        if ins:
+            if esc:
+                esc = False
+            elif c == "\\":
+                esc = True
+            elif c == '"':
+                ins = False
+        elif c == '"':
+            ins = True
+        elif c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if depth == 0:
+                try:
+                    return json.loads(txt[i:j + 1])
+                except Exception:
+                    return None
+    return None
 
 
-from curl_cffi import requests as cr
-
-
-def page(pid, host="www", extra=""):
-    url = f"https://{host}.firstcry.com/hot-wheels/x/{pid}/product-detail?fresh={int(time.time() * 1000) % 1_000_000_000}{extra}"
-    r = cr.get(url, impersonate="chrome124", timeout=30,
-               headers={"Cache-Control": "no-cache", "Pragma": "no-cache", "Accept-Language": "en-IN,en;q=0.9"})
-    t = r.text
-    out = {"http": r.status_code, "len": len(t), "final": str(r.url)[:90]}
-    m = re.search(r"CurrentProductDetailJSON\s*=\s*\{", t)
-    if m:
-        seg = t[m.end() - 1:m.end() + 400000]
-        k = seg.find(f'"{pid}"')
-        blk = seg[k:k + 3000] if k >= 0 else ""
-        for key in ("CS", "ispreorder", "IsNotifyMe", "isnotify", "OOS", "stk", "st"):
-            mm = re.search(rf'"{key}"\s*:\s*"?([^",}}]*)', blk)
-            if mm:
-                out[key] = mm.group(1)
-    out["addtocart_btn"] = len(re.findall(r"(?i)add\s*to\s*cart", t))
-    out["notifyme"] = len(re.findall(r"(?i)notify\s*me", t))
-    return out, t
-
-
-hosts = set()
-for pid, nm in CARS.items():
-    try:
-        log(f"[{nm} cart]", cart(pid))
-    except Exception as e:
-        log(f"[{nm} cart] failed", e)
-    for host in ("www", "m"):
+# 1) the page's own JSON, three reads each
+for rnd in range(3):
+    for pid, nm in CARS.items():
         try:
-            o, t = page(pid, host)
-            log(f"[{nm} {host} page]", o)
-            if nm == "Dodge":
-                hosts.update(re.findall(r"https?://([a-z0-9.-]*(?:fcappservices|firstcry)[a-z0-9.-]*)/", t))
-                for pat in (r"[^\"'\s]{0,60}(?:stock|Stock)[^\"'\s]{0,40}\.svc[^\"'\s]{0,60}",
-                            r"[^\"'\s]{0,80}fcappservices[^\"'\s]{0,80}", r"[^\"'\s]{0,60}/svcs/[^\"'\s]{0,80}"):
-                    for mm in sorted(set(re.findall(pat, t)))[:12]:
-                        log(f"   [{host} ref]", mm[:200])
-        except Exception as e:
-            log(f"[{nm} {host} page] failed", e)
-log("[hosts on Dodge pages]", sorted(hosts)[:40])
+            r = S.get(f"https://www.firstcry.com/hot-wheels/x/{pid}/product-detail?fresh={int(time.time() * 1000) % 10**9}",
+                      timeout=30, headers={"Cache-Control": "no-cache"})
+            cur = json_after(r.text, r"CurrentProductDetailJSON\s*=\s*\{") or {}
+            e = cur.get(pid) or {}
+            keys = {k: e.get(k) for k in list(e)[:0]}
+            log(f"[{nm} page #{rnd}] http {r.status_code} CS={e.get('CS')!r} keys={len(e)} "
+                f"other={ {k: v for k, v in e.items() if re.search('(?i)stock|stk|oos|notify|avail|qty|sell', k)} }")
+            if rnd == 0 and nm == "Dodge":
+                log("   dodge keys:", sorted(e.keys())[:80])
+        except Exception as ex:
+            log(f"[{nm} page #{rnd}] failed {ex}")
+    time.sleep(5)
+
+# 2) the shortlist page and the scripts it loads
+seen_js = set()
+for url in ("https://www.firstcry.com/myshortlist", "https://www.firstcry.com/myaccount",
+            "https://www.firstcry.com/hot-wheels/x/25052396/product-detail"):
+    try:
+        r = S.get(url, timeout=30, allow_redirects=True)
+        t = r.text
+        log(f"[PAGE] {url} -> {r.status_code} {str(r.url)[:100]} len={len(t)}")
+        js = [u if u.startswith("http") else "https:" + u for u in re.findall(r'<script[^>]+src="([^"]+)"', t)]
+        js = [u for u in js if "fcglcdn" in u or "firstcry" in u]
+        log("   scripts:", [u.rsplit("/", 1)[-1][:60] for u in js][:30])
+        for pat in (r"(?i)[^\"'\s]{0,80}shortlist[^\"'\s]{0,80}", r"(?i)[^\"'\s]{0,80}recentl?y?view[^\"'\s]{0,80}",
+                    r"[^\"'\s]{0,40}jarvis[^\"'\s]{0,80}"):
+            for mm in sorted(set(re.findall(pat, t)))[:10]:
+                log("   inline:", mm[:220])
+        for u in js:
+            if u in seen_js:
+                continue
+            seen_js.add(u)
+            try:
+                b = S.get(u, timeout=30).text
+            except Exception:
+                continue
+            hits = []
+            for pat in (r"(?i).{0,140}(?:GetShortlist|shortlistproduct|ShortList\w*\.svc|/shortlist\w*|wishlist\w*\.svc).{0,160}",
+                        r"(?i).{0,140}(?:recentlyviewed|RecentView\w*|recentlyview\w*).{0,160}",
+                        r".{0,100}jarvis\.fcappservices.{0,160}"):
+                hits += re.findall(pat, b)[:4]
+            if hits:
+                log(f"   [JS {u.rsplit('/', 1)[-1][:50]}] {len(b)} bytes")
+                for h in hits[:10]:
+                    log("      ", h.replace("\n", " ")[:300])
+    except Exception as ex:
+        log(f"[PAGE] {url} failed {ex}")
 log("done")
