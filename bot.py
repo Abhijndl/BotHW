@@ -6942,11 +6942,13 @@ def _process(seen: dict, products: list, store: str, quiet: bool) -> int:
         except Exception:
             print(f"[KD] unit count skipped:\n{traceback.format_exc()}")
     alerts = build_alert_msgs(changes) + [(t, []) for t in shop_notes]
+    meta = seen.setdefault("_meta", {}) if isinstance(seen.get("_meta", {}), dict) else {}
     for i, (alert, items) in enumerate(alerts):
         if i:
             time.sleep(0.4)            # Telegram: a burst of messages to one chat
         tg(alert, alert_buttons(items))
         print("\n" + alert)
+        meta["sent"] = [t for t in meta.get("sent", []) if time.time() - t < 172800] + [int(time.time())]
     # v17.5: the cars you can't miss also ring your phone (WhatsApp + a call)
     try:
         ring_for(seen, changes)
@@ -7040,6 +7042,92 @@ def run_pass(seen: dict, names: list, first_run: bool, fc_full: bool, label: str
                      {"new_listings": [], "restocks": [], "price_drops": [], "back_soon": [], "landed": []}))
 
 
+DIGEST_AT = os.getenv("DIGEST_AT", "21:00")     # v18.7: daily self-check, India time ("" = off)
+
+
+def _utc(ts: str) -> float:
+    try:
+        return calendar.timegm(time.strptime(ts, "%Y-%m-%dT%H:%M:%S"))
+    except Exception:
+        return 0.0
+
+
+def _ist(t: float) -> str:
+    return time.strftime("%H:%M", time.gmtime(t + 19800))
+
+
+def daily_check(seen: dict, now: float | None = None) -> str:
+    """The last 24 h: alerts sent, 🎯 cars FirstCry sold while the bot said nothing,
+    alerts that were gone within minutes, and stores it can't read."""
+    now = time.time() if now is None else now
+    since = now - 86400
+    meta = seen.get("_meta") if isinstance(seen.get("_meta"), dict) else {}
+    sent = sum(1 for t in meta.get("sent", []) if t >= since)
+    alerts = {k[3:]: sorted(_utc(a) for a in (v.get("alert_log") or []) + [v.get("last_restock_alert") or ""] if a)
+              for k, v in seen.items() if k.startswith("fc_") and isinstance(v, dict)}
+    evs = {}
+    try:
+        for line in open(FC_CARTLOG, encoding="utf-8"):
+            ev = json.loads(line)
+            evs.setdefault(ev.get("p"), []).append(ev)
+    except Exception:
+        pass
+    missed, quick = [], []
+    mute = muted_ids(seen)
+    for p, es in evs.items():
+        v = seen.get(f"fc_{p}") or {}
+        if not v.get("name") or f"fc_{p}" in mute or not _is_flagged({**v, "id": f"fc_{p}"}):
+            continue
+        es.sort(key=lambda e: e.get("t", ""))
+        start = n0 = None
+        for e in es:
+            t, f = _utc(e.get("t", "")), e.get("f") or {}
+            hi = _fc_tat_hi({"f": f})
+            sellable = e.get("now") == "y" and ((e.get("page") or 0) > 0 or (hi is not None and hi <= FC_RELEASE_TAT_MAX))
+            if sellable and start is None:
+                start, n0 = t, f.get("n") or 0
+            elif e.get("now") in ("n", "gone") and start is not None:
+                if t >= since and t - start >= 60 and not any(start - 120 <= a <= t for a in alerts.get(p, [])):
+                    missed.append((start, t, n0, v["name"]))
+                start = None
+        for a in alerts.get(p, []):
+            if a < since:
+                continue
+            out = next((_utc(e["t"]) for e in es if _utc(e.get("t", "")) > a and e.get("now") in ("n", "gone")), None)
+            if out and out - a < FC_PHANTOM_MIN * 60:
+                quick.append((a, out, v["name"]))
+    lines = [f"📋 <b>Daily check</b> · last 24 h · {sent} alert message(s) sent"]
+    if missed:
+        lines.append("❌ <b>Sold while I said nothing</b>")
+        lines += [f"  • {html.escape(nm[:70], quote=False)} · on sale {_ist(a)}–{_ist(b)}" + (f" · {n} units" if n else "")
+                  for a, b, n, nm in sorted(missed)[:10]]
+    else:
+        lines.append("✅ No 🎯 car sold without an alert")
+    if quick:
+        lines.append("⏱ <b>Gone within minutes of the alert</b>")
+        lines += [f"  • {html.escape(nm[:70], quote=False)} · alerted {_ist(a)}, gone {_ist(b)}" for a, b, nm in sorted(quick)[:10]]
+    bad = [n for n, r in (meta.get("health") or {}).items() if isinstance(r, dict) and r.get("warned")]
+    lines.append("⚠️ Can't read: " + ", ".join(_health_name(n) for n in bad) if bad else "Stores: all readable")
+    return "\n".join(lines)
+
+
+def daily_check_due(seen: dict) -> None:
+    """Once a day at DIGEST_AT, India time."""
+    m = re.fullmatch(r"\s*(\d{1,2}):(\d{2})\s*", DIGEST_AT or "")
+    if not m:
+        return
+    t = time.gmtime(time.time() + 19800)
+    if t.tm_hour * 60 + t.tm_min < int(m[1]) * 60 + int(m[2]):
+        return
+    meta = seen.setdefault("_meta", {})
+    day = time.strftime("%Y-%m-%d", t)
+    if meta.get("digest_on") == day:
+        return
+    meta["digest_on"] = day
+    _save_seen_file(seen)            # saved first: a crash can't repeat it
+    tg(daily_check(seen))
+
+
 def main():
     t_run = time.time()
     seen = load_seen()
@@ -7082,6 +7170,10 @@ def main():
             ring_setup(seen)          # v17.5: a test of the ringing alerts once they're set up
         except Exception:
             print(f"[RING] setup test skipped:\n{traceback.format_exc()}")
+        try:
+            daily_check_due(seen)     # v18.7
+        except Exception:
+            print(f"[!] daily check skipped:\n{traceback.format_exc()}")
 
     all_names = [n for n, _ in _source_table(seen, False)]
     # Runs are chained back to back. The first pass looks back a minute for
