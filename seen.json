@@ -126,7 +126,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -134,7 +134,7 @@
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T17:21:16",
-    "fc_pgin": "2026-12-08T22:15:00"
+    "fc_pgin": "2026-12-08T22:30:00"
   },
   "fc_21940376": {
     "stock": "in_stock",
@@ -3904,7 +3904,7 @@
     "fc_listed_at": "2026-12-08T22:30:00",
     "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "23345424",
     "fc_phantom": "2026-11-13T15:38:55",
@@ -10668,13 +10668,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T22:26:57",
+    "fc_off": "2026-12-08T22:37:37",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -11746,7 +11746,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11760,7 +11760,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-08T22:15:00"
+    "fc_pgin": "2026-12-08T22:30:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -12921,7 +12921,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -12938,7 +12938,7 @@
       "2026-12-06T11:37:35",
       "2026-12-07T08:40:41"
     ],
-    "fc_pgin": "2026-12-08T22:15:00"
+    "fc_pgin": "2026-12-08T22:30:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -14757,16 +14757,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796769362
+        "ok": 1796769615
       },
       "fc_www": {
-        "ok": 1796769362
+        "ok": 1796769676
       },
       "fc_cart": {
-        "ok": 1796769363
+        "ok": 1796769677
       },
       "kd": {
-        "ok": 1796769366
+        "ok": 1796769677
       }
     },
     "sent": [
@@ -15531,13 +15531,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-08T22:26:57",
+    "fc_off": "2026-12-08T22:37:37",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -28449,7 +28449,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T07:30:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -28464,7 +28464,7 @@
       "2026-12-08T06:21:46",
       "2026-12-08T11:26:55"
     ],
-    "fc_pgin": "2026-12-08T22:15:00"
+    "fc_pgin": "2026-12-08T22:30:00"
   },
   "fc_24961457": {
     "stock": "out_of_stock",
@@ -28512,7 +28512,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T07:00:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -28527,7 +28527,7 @@
       "2026-12-08T05:54:26",
       "2026-12-08T14:34:04"
     ],
-    "fc_pgin": "2026-12-08T22:15:00"
+    "fc_pgin": "2026-12-08T22:30:00"
   },
   "fc_24961455": {
     "stock": "out_of_stock",
@@ -28573,7 +28573,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T06:30:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -28590,7 +28590,7 @@
       "2026-12-07T15:10:54",
       "2026-12-07T17:04:47"
     ],
-    "fc_pgin": "2026-12-08T22:15:00"
+    "fc_pgin": "2026-12-08T22:30:00"
   },
   "kd_RWg8ZDyLKe": {
     "stock": "out_of_stock",
@@ -28773,7 +28773,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-08T22:15:00",
+    "fc_api_seen_at": "2026-12-08T22:30:00",
     "fc_trusted": true,
     "fc_live": "last unit",
     "fc_lst": "out",
