@@ -159,7 +159,7 @@ ch = B.compute_changes({k: v for k, v in out2.items() if k in seen}, seen)
 got = [d["id"] for k in ("new_listings", "restocks") for d in ch.get(k, [])]
 check("the Dodge Challenger alerts", "fc_25052396" in got, [(k, [d["id"] for d in v]) for k, v in ch.items()])
 txt = "\n".join(B._line(d) for k in ("new_listings", "restocks") for d in ch.get(k, []) if d["id"] == "fc_25052396")
-check("alert says how to order while the page says Out of Stock", "tap ♡ to shortlist" in txt and "Shortlist" in txt, txt)
+check("alert says how to order while the page says Out of Stock", "may still say Out of Stock" in txt, txt)
 print(txt)
 
 print(f"\n{PASS} PASS, {FAIL} FAIL")

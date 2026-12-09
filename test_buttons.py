@@ -34,7 +34,8 @@ check("FirstCry alert: 🛒 Cart link on top", kb[0][0].get("url") == "https://w
 check("FirstCry alert: no Shortlist when the page is fine", all("Shortlist" not in b["text"] for b in kb[0]), kb)
 check("FirstCry alert: mute button kept", any(b.get("callback_data") == "m:fc_21497090" for r in kb for b in r), kb)
 kb = B.alert_buttons([fast])["inline_keyboard"]
-check("page says Out of Stock: ♡ Shortlist link", any(b.get("url") == "https://www.firstcry.com/myshortlist" for b in kb[0]), kb)
+# v18.8: no Shortlist link (it said Out of Stock too, 8 Dec); the alert text says how to order
+check("page says Out of Stock: 🛒 Cart link", kb[0][0].get("url") == "https://www.firstcry.com/cart", kb)
 kb = B.alert_buttons([mg])["inline_keyboard"]
 check("other stores: no FirstCry links", all("url" not in b for r in kb for b in r), kb)
 

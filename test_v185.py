@@ -140,7 +140,7 @@ check("second look: in stock, orderable from the Profile", d.get("stock") == "in
 ch = changes_for(d)
 check("…and that's the BACK IN STOCK alert", [x["id"] for x in ch["restocks"] + ch["new_listings"]] == [f"fc_{FORD}"], ch)
 txt = B._line(d)
-check("alert says how to order it from the Profile", "Profile → Shortlist" in txt, txt)
+check("alert says how to order it from the Profile", "may still say Out of Stock" in txt, txt)
 prev[f"fc_{FORD}"]["stock"] = "in_stock"
 prev[f"fc_{FORD}"]["fc_pb"] = "cart"
 d = step(200, "6-7")
