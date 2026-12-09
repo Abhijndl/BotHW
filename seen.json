@@ -4201,7 +4201,7 @@
   "fc_23076121": {
     "stock": "in_stock",
     "name": "Hot Wheels Head Gasket (167/250) Die Cast Free Wheel Toy Car - Orange & Blue",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-head-gasket-167-250-die-cast-free-wheel-toy-car-orange-and-blue/23076121/product-detail",
     "first_seen": "2026-07-21T06:56:41",
@@ -5178,7 +5178,7 @@
   "fc_23346404": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Free Wheel 166/250 Twin Tags - Pink",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-166-250-twin-tags-pink/23346404/product-detail",
     "first_seen": "2026-07-30T05:22:14",
@@ -13135,7 +13135,7 @@
   "fc_22240184": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado (100/250) Toy Car - White & Silver",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-100-250-toy-car-white-and-silver/22240184/product-detail",
     "first_seen": "2026-09-12T13:28:40",
@@ -13245,7 +13245,7 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24194169",
     "fc_phantom": "2026-12-09T05:21:15",
@@ -14259,11 +14259,11 @@
     "fc_listed_at": "2026-12-08T19:30:00",
     "fc_api_seen_at": "2026-12-09T05:30:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-02T12:14:32",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T18:30:39",
     "fc_lst_seen": "2026-12-08T19:30:00",
@@ -14764,16 +14764,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796795420
+        "ok": 1796795768
       },
       "fc_www": {
-        "ok": 1796795489
+        "ok": 1796795778
       },
       "fc_cart": {
-        "ok": 1796795490
+        "ok": 1796795779
       },
       "kd": {
-        "ok": 1796795490
+        "ok": 1796795779
       }
     },
     "sent": [
@@ -19244,7 +19244,7 @@
     "fc_gone": "2026-11-22T15:51:07"
   },
   "fc_24476798": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels '23 RAM 1500 Die Cast Toy #234/250 -Purple",
     "price": "₹161",
     "source": "firstcry",
@@ -19256,23 +19256,23 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-09T05:30:00",
-    "fc_api_seen_at": "2026-12-09T05:30:00",
+    "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "24476138",
     "fc_phantom": "2026-12-09T05:04:25",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-09T05:53:44",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-09T05:16:54",
     "fc_lst_seen": "2026-12-09T05:30:00",
-    "fc_gone": "2026-12-09T05:04:25",
     "alert_log": [
       "2026-12-08T09:04:44",
       "2026-12-08T13:25:10",
       "2026-12-09T04:59:34"
     ],
-    "fc_pgin": "2026-12-09T05:30:00"
+    "fc_pgin": "2026-12-09T05:45:00"
   },
   "fc_24473498": {
     "stock": "out_of_stock",
@@ -19986,11 +19986,11 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22548051",
     "fc_phantom": "2026-12-08T08:31:32",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-08T08:07:50",
     "fc_lst_seen": "2026-12-08T09:30:00",
@@ -24637,7 +24637,7 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-09T05:15:24",
@@ -26370,11 +26370,11 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22592486",
     "fc_phantom": "2026-12-07T08:45:19",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-07T10:24:18",
     "fc_lst_seen": "2026-12-07T11:00:00",
@@ -26435,7 +26435,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -30386,7 +30386,7 @@
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:45:00",
-    "fc_gone": "2026-12-09T05:45:03",
+    "fc_gone": "2026-12-09T05:55:32",
     "alert_log": [
       "2026-12-08T15:14:25",
       "2026-12-08T16:44:04",
@@ -30452,7 +30452,7 @@
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:45:00",
     "last_ring": "2026-12-08T17:58:23",
-    "fc_gone": "2026-12-09T05:44:44",
+    "fc_gone": "2026-12-09T05:53:24",
     "alert_log": [
       "2026-12-08T15:45:25",
       "2026-12-08T17:58:21",
@@ -30477,7 +30477,7 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T18:29:25",
@@ -30840,7 +30840,7 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-02T14:32:08",
@@ -31079,7 +31079,7 @@
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31108,7 +31108,7 @@
   "fc_25045658": {
     "stock": "in_stock",
     "name": "Hot Wheels Mazda Rx-3 (Hw Compact Kings Series) Die Cast Model - Turquoise",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mazda-rx-3-hw-compact-kings-series-die-cast-model-turquoise/25045658/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31152,7 +31152,7 @@
     "fc_listed_at": "2026-12-09T05:45:00",
     "fc_api_seen_at": "2026-12-09T05:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-09T04:18:58",
@@ -31350,7 +31350,7 @@
   "fc_25044772": {
     "stock": "in_stock",
     "name": "Hot Wheels Cool Classics Mod Mill , Die Cast Toy Car - Red",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cool-classics-mod-mill-die-cast-toy-car-red/25044772/product-detail",
     "first_seen": "2026-11-25T13:00:00",
@@ -31422,7 +31422,6 @@
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:20:42",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:45:00",
     "fc_gone": "2026-12-08T18:20:42",
@@ -31454,7 +31453,7 @@
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-09T05:05:28",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:45:00",
     "fc_gone": "2026-12-09T05:43:27",
@@ -31999,7 +31998,7 @@
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:14:31",
     "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:45:00",
     "fc_gone": "2026-12-08T18:14:31",
