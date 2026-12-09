@@ -126,7 +126,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-09T07:00:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -134,7 +134,7 @@
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T17:21:16",
-    "fc_pgin": "2026-12-09T07:00:00"
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_21940376": {
     "stock": "in_stock",
@@ -4379,7 +4379,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-07T15:15:00",
-    "fc_api_seen_at": "2026-12-06T09:30:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4388,7 +4388,8 @@
     "fc_svc": "0",
     "fc_lst_on": "2026-11-07T14:45:52",
     "fc_lst_seen": "2026-11-07T15:15:00",
-    "fc_gone": "2026-11-26T12:30:46"
+    "fc_gone": "2026-11-26T12:30:46",
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_23074890": {
     "stock": "out_of_stock",
@@ -10680,19 +10681,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-09T07:15:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-09T07:28:33",
+    "fc_off": "2026-12-09T07:42:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-09T07:15:00"
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -11758,7 +11759,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-09T07:00:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11772,7 +11773,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-09T07:00:00"
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -12933,7 +12934,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-09T07:00:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -12948,7 +12949,7 @@
     "alert_log": [
       "2026-12-09T02:40:57"
     ],
-    "fc_pgin": "2026-12-09T07:00:00"
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -14766,16 +14767,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796801778
+        "ok": 1796802125
       },
       "fc_www": {
-        "ok": 1796801826
+        "ok": 1796802124
       },
       "fc_cart": {
-        "ok": 1796801827
+        "ok": 1796802126
       },
       "kd": {
-        "ok": 1796801829
+        "ok": 1796802137
       }
     },
     "sent": [
@@ -15590,13 +15591,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-09T07:15:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-09T07:28:33",
+    "fc_off": "2026-12-09T07:42:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15604,7 +15605,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-09T07:15:00"
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -28624,7 +28625,7 @@
   "fc_24961454": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Premium 2025 Scuderia Ferrari Hp #16 1:64 Scale formula 1 Die cast model Car",
-    "price": "₹719",
+    "price": "₹799",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-premium-2025-scuderia-ferrari-hp-16-1-64-scale-formula-1-die-cast-model-car/24961454/product-detail",
     "first_seen": "2026-11-12T18:45:00",
@@ -28833,7 +28834,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-09T07:00:00",
+    "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
     "fc_live": "last unit",
     "fc_lst": "out",
@@ -29689,6 +29690,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-09T07:37:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30447,7 +30449,7 @@
     "fc_listed_at": "2026-12-09T07:30:00",
     "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-09T04:53:00",
@@ -30706,7 +30708,7 @@
     "alert_log": [
       "2026-12-08T18:22:48"
     ],
-    "fc_pgin": "2026-12-09T07:15:00"
+    "fc_pgin": "2026-12-09T07:30:00"
   },
   "fc_25045466": {
     "stock": "out_of_stock",
@@ -30803,7 +30805,7 @@
   "fc_25045684": {
     "stock": "in_stock",
     "name": "Hot Wheels Ultra Turbofire Die Cast Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ultra-turbofire-die-cast-car-red/25045684/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30941,7 +30943,7 @@
     "fc_listed_at": "2026-12-09T07:30:00",
     "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-09T00:05:44",
@@ -31005,7 +31007,7 @@
     "fc_listed_at": "2026-12-09T07:30:00",
     "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-08T18:37:10",
@@ -31054,7 +31056,7 @@
   "fc_25045668": {
     "stock": "in_stock",
     "name": "Hot Wheels Forward Force Diecast Model (X-Raycers Series) - Black",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-forward-force-diecast-model-x-raycers-series-black/25045668/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31083,7 +31085,7 @@
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31112,7 +31114,7 @@
   "fc_25045658": {
     "stock": "in_stock",
     "name": "Hot Wheels Mazda Rx-3 (Hw Compact Kings Series) Die Cast Model - Turquoise",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mazda-rx-3-hw-compact-kings-series-die-cast-model-turquoise/25045658/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31245,7 +31247,7 @@
     "fc_listed_at": "2026-12-09T07:30:00",
     "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-09T05:23:40",
@@ -31422,7 +31424,7 @@
     "fc_listed_at": "2026-12-09T07:30:00",
     "fc_api_seen_at": "2026-12-09T07:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:20:42",
