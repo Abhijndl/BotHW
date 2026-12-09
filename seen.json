@@ -11749,7 +11749,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-09T02:15:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11763,7 +11763,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -12911,7 +12911,7 @@
     "fc_gone": "2026-11-22T15:51:07"
   },
   "fc_23033009": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Ferrari Free Wheel Model With Smooth Rolling Wheels Diecast Toy Cars Pack of 5 - Multicolor",
     "price": "₹809",
     "source": "firstcry",
@@ -12919,29 +12919,26 @@
     "first_seen": "2026-09-08T13:23:02",
     "last_seen": "2026-12-09T02:30:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-07T08:40:41",
+    "last_restock_alert": "2026-12-09T02:40:57",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-09T02:15:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-07T08:51:02",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-02T15:49:17",
     "fc_lst_seen": "2026-12-02T16:00:00",
     "last_ring": "2026-11-22T02:56:52",
-    "fc_gone": "2026-12-07T09:53:41",
     "alert_log": [
-      "2026-12-06T11:06:53",
-      "2026-12-06T11:37:35",
-      "2026-12-07T08:40:41"
+      "2026-12-09T02:40:57"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -14064,7 +14061,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24473723": {
     "stock": "out_of_stock",
@@ -14081,7 +14078,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-03T08:18:55",
@@ -14105,7 +14102,7 @@
     "fc_listed_at": "2026-12-08T06:30:00",
     "fc_api_seen_at": "2026-12-09T02:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-19T03:06:40",
@@ -14117,7 +14114,7 @@
     "alert_log": [
       "2026-11-22T18:16:56"
     ],
-    "fc_pgin": "2026-12-09T02:00:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24473513": {
     "stock": "out_of_stock",
@@ -14134,7 +14131,7 @@
     "fc_listed_at": "2026-12-01T06:45:00",
     "fc_api_seen_at": "2026-12-09T02:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-15T03:04:43",
@@ -14143,7 +14140,7 @@
     "fc_lst_on": "2026-12-01T06:17:35",
     "fc_lst_seen": "2026-12-01T06:45:00",
     "fc_gone": "2026-11-22T16:50:45",
-    "fc_pgin": "2026-12-09T02:00:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24473512": {
     "stock": "in_stock",
@@ -14172,7 +14169,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24473515": {
     "stock": "in_stock",
@@ -14200,7 +14197,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24453129": {
     "stock": "out_of_stock",
@@ -14232,7 +14229,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-10-27T18:48:49",
@@ -14256,7 +14253,7 @@
     "fc_listed_at": "2026-12-08T19:30:00",
     "fc_api_seen_at": "2026-12-09T02:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-02T12:14:32",
@@ -14268,7 +14265,7 @@
     "alert_log": [
       "2026-12-08T18:14:42"
     ],
-    "fc_pgin": "2026-12-09T02:00:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24473511": {
     "stock": "out_of_stock",
@@ -14285,7 +14282,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-10-29T06:36:07",
@@ -14310,7 +14307,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_cart": "n",
@@ -14760,16 +14757,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796783767
+        "ok": 1796784007
       },
       "fc_www": {
-        "ok": 1796783775
+        "ok": 1796784077
       },
       "fc_cart": {
-        "ok": 1796783776
+        "ok": 1796784076
       },
       "kd": {
-        "ok": 1796783777
+        "ok": 1796784076
       }
     },
     "sent": [
@@ -15162,13 +15159,12 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-22T15:00:00",
-    "fc_api_seen_at": "2026-12-09T02:15:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-09T02:25:05",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15176,7 +15172,7 @@
     "alert_log": [
       "2026-12-04T23:03:44"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_23811697": {
     "stock": "out_of_stock",
@@ -16224,7 +16220,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -20243,7 +20239,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -28490,7 +28486,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-08T07:28:25",
@@ -28583,13 +28579,12 @@
     "fc_listed_at": "2026-12-08T06:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-09T02:36:16",
-    "fc_off": "2026-12-09T02:36:03",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-08T05:50:42",
     "fc_lst_seen": "2026-12-08T06:30:00",
     "last_ring": "2026-12-09T02:34:19",
@@ -28780,7 +28775,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-09T02:15:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "last unit",
     "fc_lst": "out",
@@ -30011,13 +30006,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T20:00:00",
-    "fc_api_seen_at": "2026-12-09T02:15:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-08T12:48:32",
-    "fc_off": "2026-12-09T02:26:00",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T18:30:39",
@@ -30027,7 +30021,7 @@
       "2026-12-08T12:39:21",
       "2026-12-08T15:12:44"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_24700958": {
     "stock": "out_of_stock",
@@ -30605,7 +30599,7 @@
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-08T18:20:42",
     "fc_cart": "n",
@@ -30728,7 +30722,7 @@
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T07:31:51",
     "fc_cart": "n",
@@ -31095,12 +31089,12 @@
     "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045654",
-    "fc_phantom": "2026-12-09T02:33:54",
+    "fc_phantom": "2026-12-09T02:38:48",
     "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T15:30:46",
     "fc_lst_seen": "2026-12-09T02:30:00",
-    "fc_gone": "2026-12-09T02:33:54",
+    "fc_gone": "2026-12-09T02:38:48",
     "alert_log": [
       "2026-12-08T15:16:53",
       "2026-12-09T02:24:23"
@@ -31214,7 +31208,7 @@
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-08T18:12:57",
     "fc_new_pending": "2026-11-24T17:10:43",
@@ -31339,7 +31333,7 @@
     "alert_log": [
       "2026-11-30T09:49:05"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_25053201": {
     "stock": "out_of_stock",
@@ -31356,7 +31350,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:20:42",
@@ -31414,13 +31408,12 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T13:30:00",
-    "fc_api_seen_at": "2026-12-09T02:15:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-02T07:30:12",
-    "fc_off": "2026-12-09T02:25:05",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T09:09:04",
@@ -31428,7 +31421,7 @@
     "alert_log": [
       "2026-12-08T13:33:52"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_25053198": {
     "stock": "in_stock",
@@ -31530,7 +31523,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-01T04:49:48",
@@ -31884,7 +31877,7 @@
     "alert_log": [
       "2026-12-02T09:22:18"
     ],
-    "fc_pgin": "2026-12-09T02:15:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_25053199": {
     "stock": "out_of_stock",
@@ -31899,9 +31892,9 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T19:00:00",
-    "fc_api_seen_at": "2026-12-09T00:45:00",
+    "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T17:07:58",
@@ -31913,7 +31906,7 @@
     "alert_log": [
       "2026-12-08T17:03:27"
     ],
-    "fc_pgin": "2026-12-09T00:45:00"
+    "fc_pgin": "2026-12-09T02:30:00"
   },
   "fc_25053200": {
     "stock": "out_of_stock",
@@ -31931,7 +31924,7 @@
     "fc_listed_at": "2026-12-09T02:30:00",
     "fc_api_seen_at": "2026-12-09T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-08T18:14:31",
