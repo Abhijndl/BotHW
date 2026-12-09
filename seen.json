@@ -14297,7 +14297,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-02T12:14:32",
@@ -14784,7 +14784,7 @@
       "wa": "",
       "call": "Checking Authorization for …... Using bot: @CallMeBot_API8 Autorization OK User:… Text to speech:Hello! This is your Hot Wheels tracker. Calls are working. When a car on your list comes in stock, your phone will ring like this, and the alert is in Telegram. Converting mp3 file. Starting Telegram Audio Call. Checking if line is busy... Script started! Script ended before Timeout. Result: Call Rejected by user End.-"
     },
-    "ring_call": "2026-12-09T10:53:43",
+    "ring_call": "2026-12-09T15:06:30",
     "fc_fresh": {
       "s": "none",
       "since": "2026-11-22T13:30:00"
@@ -14806,16 +14806,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796828417
+        "ok": 1796828765
       },
       "fc_www": {
-        "ok": 1796828484
+        "ok": 1796828787
       },
       "fc_cart": {
-        "ok": 1796828482
+        "ok": 1796828790
       },
       "kd": {
-        "ok": 1796828483
+        "ok": 1796828774
       }
     },
     "sent": [
@@ -14949,7 +14949,9 @@
       1796827339,
       1796827348,
       1796827349,
-      1796827724
+      1796827724,
+      1796828788,
+      1796828790
     ],
     "digest_on": "2026-12-08",
     "big_shadow": [
@@ -14994,7 +14996,7 @@
   "fc_24473502": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado Die-Cast Toy Car -Red",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-die-cast-toy-car-red/24473502/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -22558,7 +22560,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-08T08:39:27",
@@ -22822,7 +22824,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-08T18:32:22",
@@ -23321,7 +23323,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_24775936": {
     "stock": "out_of_stock",
@@ -23612,7 +23614,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-08T18:13:08",
@@ -23768,7 +23770,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_24776076": {
     "stock": "in_stock",
@@ -23796,7 +23798,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_24776070": {
     "stock": "in_stock",
@@ -23824,7 +23826,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "mg_9dc55db8-837e-4280-b1d8-5fc5810cc8ec": {
     "stock": "out_of_stock",
@@ -27266,34 +27268,33 @@
     ]
   },
   "fc_22063527": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Mercedes AMG SL63 Deluxe Die Cast Toy Car - White & Red",
-    "price": "₹599",
+    "price": "₹584",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-mercedes-amg-sl63-deluxe-die-cast-toy-car-white-and-red/22063527/product-detail",
     "first_seen": "2026-11-10T17:15:00",
     "last_seen": "2026-12-09T15:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-03T13:52:36",
+    "last_restock_alert": "2026-12-09T15:06:27",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T19:45:00",
     "fc_api_seen_at": "2026-12-09T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-02T13:49:04",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-03T14:19:50",
     "fc_lst_seen": "2026-12-03T16:15:00",
-    "fc_gone": "2026-12-03T15:42:18",
     "alert_log": [
-      "2026-12-03T13:52:36"
+      "2026-12-09T15:06:27"
     ],
-    "fc_pgin": "2026-12-09T14:30:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_22618398": {
     "stock": "out_of_stock",
@@ -27325,7 +27326,7 @@
     ]
   },
   "fc_22125600": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Safari Die-Cast Car White",
     "price": "₹161",
     "source": "firstcry",
@@ -27333,26 +27334,25 @@
     "first_seen": "2026-11-10T17:15:00",
     "last_seen": "2026-12-09T15:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-08T09:13:05",
+    "last_restock_alert": "2026-12-09T15:06:27",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-09T03:30:00",
     "fc_api_seen_at": "2026-12-09T03:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "22176036",
     "fc_phantom": "2026-11-29T10:42:24",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-08T09:42:56",
     "fc_lst_seen": "2026-12-09T03:30:00",
-    "fc_gone": "2026-12-08T11:39:45",
     "alert_log": [
-      "2026-12-08T09:13:05"
+      "2026-12-09T15:06:27"
     ],
-    "fc_pgin": "2026-12-09T03:30:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_22063529": {
     "stock": "in_stock",
@@ -27665,35 +27665,34 @@
     "fc_gone": "2026-12-03T18:53:28"
   },
   "fc_19991392": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Porsche Deluxe Free Wheel Safty Car Porche 911 Carrera RS 2.7 - Yellow",
-    "price": "₹599",
+    "price": "₹584",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-porsche-deluxe-free-wheel-safty-car-porche-911-carrera-rs-2-7-yellow/19991392/product-detail",
     "first_seen": "2026-11-10T17:15:00",
     "last_seen": "2026-12-09T15:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-07T17:59:27",
+    "last_restock_alert": "2026-12-09T15:06:27",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T08:00:00",
     "fc_api_seen_at": "2026-12-08T08:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "19931382",
     "fc_phantom": "2026-12-07T18:26:56",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-07T04:14:15",
     "fc_lst_seen": "2026-12-07T19:15:00",
-    "last_ring": "2026-12-07T17:59:28",
-    "fc_gone": "2026-12-07T18:26:56",
+    "last_ring": "2026-12-09T15:06:30",
     "alert_log": [
-      "2026-12-07T04:29:56",
-      "2026-12-07T17:59:27"
-    ]
+      "2026-12-09T15:06:27"
+    ],
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_22065562": {
     "stock": "in_stock",
@@ -31079,7 +31078,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-09T00:05:44",
@@ -31589,9 +31588,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-09T07:15:00",
-    "fc_api_seen_at": "2026-12-09T14:45:00",
+    "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "cat",
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-09T05:05:28",
@@ -31606,7 +31605,7 @@
       "2026-12-09T04:24:20",
       "2026-12-09T04:38:48"
     ],
-    "fc_pgin": "2026-12-09T14:45:00",
+    "fc_pgin": "2026-12-09T15:00:00",
     "fc_open_at": "2026-12-09T04:38:48"
   },
   "fc_25053798": {
@@ -31663,7 +31662,7 @@
     "alert_log": [
       "2026-11-30T09:20:53"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_25053195": {
     "stock": "in_stock",
@@ -31691,7 +31690,7 @@
     "alert_log": [
       "2026-11-26T02:14:59"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_25053075": {
     "stock": "in_stock",
@@ -31719,7 +31718,7 @@
     "alert_log": [
       "2026-11-26T03:34:23"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_25053204": {
     "stock": "out_of_stock",
@@ -31737,7 +31736,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-09T10:55:18",
@@ -31881,7 +31880,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-09T09:41:14",
@@ -32040,7 +32039,7 @@
     "fc_svc": "1",
     "fc_lst_on": "2026-11-27T20:07:10",
     "fc_lst_seen": "2026-12-09T15:00:00",
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_25052778": {
     "stock": "in_stock",
@@ -32068,7 +32067,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T14:45:00"
+    "fc_pgin": "2026-12-09T15:00:00"
   },
   "fc_25053203": {
     "stock": "in_stock",
@@ -32143,7 +32142,7 @@
     "fc_listed_at": "2026-12-09T15:00:00",
     "fc_api_seen_at": "2026-12-09T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-09T08:39:49",
