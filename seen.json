@@ -3990,7 +3990,7 @@
     "fc_listed_at": "2026-12-09T23:30:00",
     "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23074178",
     "fc_phantom": "2026-10-25T05:28:41",
@@ -13178,7 +13178,7 @@
   "fc_22240184": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado (100/250) Toy Car - White & Silver",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-100-250-toy-car-white-and-silver/22240184/product-detail",
     "first_seen": "2026-09-12T13:28:40",
@@ -14229,7 +14229,7 @@
   "fc_24473515": {
     "stock": "in_stock",
     "name": "Hot Wheels Go Realla Fast Die-Cast Toy Car - Black & Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-go-realla-fast-die-cast-toy-car-black-and-yellow/24473515/product-detail",
     "first_seen": "2026-09-17T04:26:39",
@@ -14818,16 +14818,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796859125
+        "ok": 1796859363
       },
       "fc_www": {
-        "ok": 1796859175
+        "ok": 1796859470
       },
       "fc_cart": {
-        "ok": 1796859173
+        "ok": 1796859468
       },
       "kd": {
-        "ok": 1796859158
+        "ok": 1796859468
       }
     },
     "sent": [
@@ -15071,7 +15071,7 @@
   "fc_24476799": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Volkswagen Golf Mk1 Die Cast Car #172/250 -Yelllow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-volkswagen-golf-mk1-die-cast-car-172-250-yelllow/24476799/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -15183,7 +15183,7 @@
   "fc_24475217": {
     "stock": "in_stock",
     "name": "Hot Wheels Polestar Die cast Toy car 84/250 -White & Black",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-polestar-die-cast-toy-car-84-250-white-and-black/24475217/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15827,7 +15827,7 @@
   "fc_24475499": {
     "stock": "in_stock",
     "name": "Hot Wheels Die-Cast Vehicle Surf and Turf Blue 240/250 - Blue",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-vehicle-surf-and-turf-blue-240-250-blue/24475499/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -15880,7 +15880,7 @@
   "fc_24476257": {
     "stock": "in_stock",
     "name": "Hot Wheels Morgan Super 3 Die Cast Car #138/250- Light Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-morgan-super-3-die-cast-car-138-250-light-yellow/24476257/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -22607,7 +22607,7 @@
     "fc_listed_at": "2026-12-09T23:30:00",
     "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-08T08:39:27",
@@ -23661,7 +23661,7 @@
     "fc_listed_at": "2026-12-09T23:30:00",
     "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-08T18:13:08",
@@ -27329,13 +27329,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T19:45:00",
-    "fc_api_seen_at": "2026-12-09T23:15:00",
+    "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-02T13:49:04",
-    "fc_off": "2026-12-09T23:22:48",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-03T14:19:50",
@@ -27343,7 +27342,7 @@
     "alert_log": [
       "2026-12-09T15:06:27"
     ],
-    "fc_pgin": "2026-12-09T23:15:00"
+    "fc_pgin": "2026-12-09T23:30:00"
   },
   "fc_22618398": {
     "stock": "in_stock",
@@ -27419,13 +27418,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T09:45:00",
-    "fc_api_seen_at": "2026-12-09T23:15:00",
+    "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "22005522",
     "fc_phantom": "2026-11-23T11:09:30",
-    "fc_off": "2026-12-09T23:22:48",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T09:21:50",
@@ -27433,7 +27431,7 @@
     "alert_log": [
       "2026-12-09T14:42:59"
     ],
-    "fc_pgin": "2026-12-09T23:15:00"
+    "fc_pgin": "2026-12-09T23:30:00"
   },
   "fc_22063531": {
     "stock": "in_stock",
@@ -28061,15 +28059,14 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-18T00:15:00",
-    "fc_api_seen_at": "2026-12-09T23:15:00",
+    "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24178925",
-    "fc_off": "2026-12-09T23:25:55",
     "fc_cart": "y",
     "fc_svc": "1",
-    "fc_pgin": "2026-12-09T23:15:00"
+    "fc_pgin": "2026-12-09T23:30:00"
   },
   "fc_24178921": {
     "stock": "in_stock",
@@ -28120,7 +28117,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24178920",
-    "fc_off": "2026-12-09T23:21:12",
+    "fc_off": "2026-12-09T23:36:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-17T03:33:49",
@@ -28666,7 +28663,7 @@
     "fc_lst": "out",
     "fc_gid": "24178923",
     "fc_phantom": "2026-11-16T07:18:32",
-    "fc_off": "2026-12-09T23:21:12",
+    "fc_off": "2026-12-09T23:36:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-30T12:42:03",
@@ -31133,7 +31130,7 @@
     "fc_listed_at": "2026-12-09T23:30:00",
     "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-09T00:05:44",
@@ -31935,7 +31932,7 @@
     "fc_listed_at": "2026-12-09T23:30:00",
     "fc_api_seen_at": "2026-12-09T23:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-09T09:41:14",
