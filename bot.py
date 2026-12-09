@@ -579,7 +579,7 @@ def merge_and_save_seen(seen: dict, current: dict) -> None:
                   "fc_listed_at", "fc_api_seen_at", "fc_trusted", "fc_live", "fc_lst", "fc_gid", "fc_phantom",
                   "fc_new_pending", "fc_pb", "fc_arr", "fc_off", "fc_cart",
                   "fc_svc", "fc_lst_on", "fc_lst_seen", "last_ring", "fc_hold", "fc_gone", "alert_log",
-                  "fc_landed", "fc_pgin", "fc_lopen", "fc_open_at"):
+                  "fc_landed", "fc_pgin", "fc_lopen", "fc_open_at", "fc_big_at"):
             v = d.get(k, prev.get(k, ""))
             if k in ("hm_verified_at", "fc_listed_at", "fc_api_seen_at", "fc_lst_seen", "fc_pgin") and isinstance(v, str):
                 v = _bucket(v)
@@ -3730,6 +3730,7 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
             if cs_:
                 n = min(n, cs_) if n else cs_
             r["stock_count"] = n or None
+            r["fc_cart_n"] = a.get("n") or 0
             r["fc_cart_eta"] = _fc_eta(a.get("eta", ""))
             r["fc_live"] = "ok"
             r["fc_live_now"] = True
@@ -3761,6 +3762,7 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
             r["stock_count"] = None
             r["fc_pb"] = ""
             r["fc_lopen"] = ""
+            r.pop("fc_cart_n", None)
             if short:
                 r["fc_live"] = "last unit"          # on sale, but fewer units than you asked for
             elif hold:
@@ -5905,6 +5907,15 @@ PRICE_COOLDOWN_H   = 24     # min hours between price-drop alerts per product   
 # chase pieces aren't capped (their cooldown still applies)
 ALERT_CAP_TARGET = int(os.getenv("ALERT_CAP_TARGET", "3"))
 ALERT_CAP_OTHER = int(os.getenv("ALERT_CAP_OTHER", "1"))
+# v18.10: a 🎯 comeback with this many units in FirstCry's cart skips the cap and cooldown (8 Dec: Corvette 685, Porsche 911 Turbo 830 held back)
+FC_BIG_UNITS = max(1, int(os.getenv("FC_BIG_UNITS", "10")))
+FC_BIG_ON = os.getenv("FC_BIG_ON", "false").lower() == "true"     # off: only logs [BIG-SHADOW]
+FC_BIG_GAP_MIN = float(os.getenv("FC_BIG_GAP_MIN", "60"))         # once per car in this many minutes
+
+
+def _fc_big(d, prev):
+    return (d.get("source") == "firstcry" and _is_flagged(d) and (d.get("fc_cart_n") or 0) >= FC_BIG_UNITS
+            and _hours_since(prev.get("fc_big_at", "")) * 60 >= FC_BIG_GAP_MIN)
 
 
 def _alert_cap(d):
@@ -6017,15 +6028,27 @@ def compute_changes(current: dict, seen: dict) -> dict:
                 prev["alert_log"] = (log + [now])[-6:]
                 prev["fc_pb"] = d.get("fc_pb") or ""
                 prev["fc_lopen"] = d.get("fc_lopen") or ""
-        if (back and not is_correction
-                and _hours_since(prev.get("last_restock_alert", "")) >= cooldown):
+        cooled = _hours_since(prev.get("last_restock_alert", "")) >= cooldown
+        capped = _alert_cap(d) is not None and len(log) >= _alert_cap(d)
+        big = back and not is_correction and (not cooled or capped) and _fc_big(d, prev)
+        if big and not FC_BIG_ON:
+            print(f"  [BIG-SHADOW] {d['name'][:60]}: {d.get('fc_cart_n')} units, would alert (held by {'cooldown' if not cooled else 'cap'})")
+            sh = seen.setdefault("_meta", {}).setdefault("big_shadow", [])
+            sh.append({"t": now, "id": pid, "n": d.get("fc_cart_n"), "by": "cooldown" if not cooled else "cap"})
+            del sh[:-50]
+            prev["fc_big_at"] = now
+            big = False
+        if big:
+            prev["fc_big_at"] = now
+            capped = False
+        if (back and not is_correction and (cooled or big)):
             # a new listing first seen sold out (its NEW alert went unsent) that
             # comes in within a day is news as NEW, not "back"
             if prev.get("fc_new_pending") and _hours_since(prev["fc_new_pending"]) < 24:
                 new_listings.append({**d, "_known": True})
                 prev.pop("fc_new_pending", None)
                 prev["last_restock_alert"] = now
-            elif _alert_cap(d) is not None and len(log) >= _alert_cap(d):
+            elif capped:
                 print(f"  [=] {d['name'][:60]}: back again — {len(log)} alert(s) in 24 h already, kept quiet")
             else:
                 restocks.append(d)
@@ -7234,6 +7257,9 @@ def daily_check(seen: dict, now: float | None = None) -> str:
         lines.append(f"⏱ <b>{len(quick)} alert(s) were gone within 5 minutes</b>")
         lines += [f"  • {html.escape(nm[:70], quote=False)} · alerted {_ist(a, day)}, gone {_ist(b, day)}"
                   for a, b, nm in quick[:3]]
+    big = [b for b in meta.get("big_shadow") or [] if isinstance(b, dict) and _utc(b.get("t", "")) >= since]
+    if big and not FC_BIG_ON:
+        lines.append(f"🔎 {len(big)} big 🎯 batch(es) held back by the alert cap/cooldown (FC_BIG_ON would have alerted)")
     bad = [n for n, r in (meta.get("health") or {}).items() if isinstance(r, dict) and r.get("warned")]
     lines.append("⚠️ Can't read: " + ", ".join(_health_name(n) for n in bad) if bad else "Stores: all readable")
     return "\n".join(lines)
