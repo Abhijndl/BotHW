@@ -6848,9 +6848,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-29T07:15:00",
-    "fc_api_seen_at": "2026-12-09T06:15:00",
+    "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24248198",
     "fc_phantom": "2026-11-15T04:59:11",
@@ -13135,7 +13135,7 @@
   "fc_22240184": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado (100/250) Toy Car - White & Silver",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-100-250-toy-car-white-and-silver/22240184/product-detail",
     "first_seen": "2026-09-12T13:28:40",
@@ -14764,16 +14764,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796797922
+        "ok": 1796798174
       },
       "fc_www": {
-        "ok": 1796797921
+        "ok": 1796798242
       },
       "fc_cart": {
-        "ok": 1796797922
+        "ok": 1796798245
       },
       "kd": {
-        "ok": 1796797950
+        "ok": 1796798246
       }
     },
     "sent": [
@@ -15209,13 +15209,13 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-22T15:00:00",
-    "fc_api_seen_at": "2026-12-09T06:15:00",
+    "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-09T06:22:41",
+    "fc_off": "2026-12-09T06:33:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15223,7 +15223,7 @@
     "alert_log": [
       "2026-12-04T23:03:44"
     ],
-    "fc_pgin": "2026-12-09T06:15:00"
+    "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_23811697": {
     "stock": "out_of_stock",
@@ -17668,7 +17668,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-09T06:15:00"
+    "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_24514786": {
     "stock": "in_stock",
@@ -17696,7 +17696,7 @@
     "alert_log": [
       "2026-12-04T19:32:42"
     ],
-    "fc_pgin": "2026-12-09T06:15:00"
+    "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_24503307": {
     "stock": "out_of_stock",
@@ -17848,7 +17848,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-09T06:15:00"
+    "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_591683": {
     "stock": "out_of_stock",
@@ -29572,7 +29572,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T06:15:00"
+    "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_19991406": {
     "stock": "out_of_stock",
@@ -30317,13 +30317,13 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T17:30:00",
-    "fc_api_seen_at": "2026-12-09T06:15:00",
+    "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:01",
-    "fc_off": "2026-12-09T06:23:31",
+    "fc_off": "2026-12-09T06:35:21",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T09:50:48",
@@ -30331,7 +30331,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T06:15:00"
+    "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_25045669": {
     "stock": "in_stock",
@@ -30781,11 +30781,11 @@
     "fc_listed_at": "2026-12-09T06:30:00",
     "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "page 0",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T07:31:51",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:45:00",
@@ -30824,7 +30824,7 @@
     "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_25045681": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '22 Ford Maverick Custom/Personnalise Die Cast Car- Maroon",
     "price": "₹161",
     "source": "firstcry",
@@ -30838,22 +30838,23 @@
     "fc_listed_at": "2026-12-09T06:30:00",
     "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-02T14:32:08",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T06:30:00",
+    "fc_gone": "2026-12-09T06:33:54",
     "alert_log": [
       "2026-12-08T18:06:32"
     ],
     "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_25045680": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Porsche 911 Turbo Cabriolet Die Cast Car- Silver With Black",
     "price": "₹161",
     "source": "firstcry",
@@ -30868,17 +30869,16 @@
     "fc_listed_at": "2026-12-09T06:30:00",
     "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-09T05:18:22",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-09T05:47:08",
     "fc_lst_seen": "2026-12-09T06:30:00",
     "last_ring": "2026-12-08T17:06:19",
-    "fc_gone": "2026-12-09T06:29:07",
     "alert_log": [
       "2026-12-08T17:06:17",
       "2026-12-09T03:38:40",
@@ -30887,9 +30887,9 @@
     "fc_pgin": "2026-12-09T06:30:00"
   },
   "fc_25045674": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '68 Dodge Dart Die Cast Car - Dark Blue",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-68-dodge-dart-die-cast-car-dark-blue/25045674/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30901,15 +30901,15 @@
     "fc_listed_at": "2026-12-09T06:30:00",
     "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_live": "not in cart",
+    "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-08T17:49:03",
-    "fc_off": "2026-12-09T06:31:11",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
-    "fc_lst_on": "2026-12-08T17:50:43",
-    "fc_lst_seen": "2026-12-09T05:30:00",
+    "fc_lst_on": "2026-12-09T06:33:14",
+    "fc_lst_seen": "2026-12-09T06:30:00",
+    "fc_gone": "2026-12-09T06:36:13",
     "alert_log": [
       "2026-12-08T17:42:58",
       "2026-12-08T17:44:48",
@@ -30936,12 +30936,12 @@
     "fc_listed_at": "2026-12-09T06:30:00",
     "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-09T00:05:44",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:30:00",
     "last_ring": "2026-12-08T20:06:07",
@@ -31153,11 +31153,10 @@
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-09T04:18:58",
-    "fc_off": "2026-12-09T06:31:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T15:30:46",
-    "fc_lst_seen": "2026-12-09T06:15:00",
+    "fc_lst_seen": "2026-12-09T06:30:00",
     "alert_log": [
       "2026-12-08T15:16:53",
       "2026-12-09T02:24:23",
@@ -31446,12 +31445,12 @@
     "fc_listed_at": "2026-12-09T06:30:00",
     "fc_api_seen_at": "2026-12-09T06:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-09T05:05:28",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T06:30:00",
     "fc_gone": "2026-12-09T06:25:27",
