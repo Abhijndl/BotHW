@@ -10678,19 +10678,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-09T06:30:00",
+    "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-09T06:41:09",
+    "fc_off": "2026-12-09T06:53:38",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-09T06:30:00"
+    "fc_pgin": "2026-12-09T06:45:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -14764,16 +14764,16 @@
     "tg_upd": 377047320,
     "health": {
       "mg": {
-        "ok": 1796799126
+        "ok": 1796799378
       },
       "fc_www": {
-        "ok": 1796799147
+        "ok": 1796799437
       },
       "fc_cart": {
-        "ok": 1796799146
+        "ok": 1796799438
       },
       "kd": {
-        "ok": 1796799149
+        "ok": 1796799445
       }
     },
     "sent": [
@@ -14926,7 +14926,7 @@
   "fc_24476799": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Volkswagen Golf Mk1 Die Cast Car #172/250 -Yelllow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-volkswagen-golf-mk1-die-cast-car-172-250-yelllow/24476799/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -15038,7 +15038,7 @@
   "fc_24475217": {
     "stock": "in_stock",
     "name": "Hot Wheels Polestar Die cast Toy car 84/250 -White & Black",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-polestar-die-cast-toy-car-84-250-white-and-black/24475217/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15587,13 +15587,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-09T06:30:00",
+    "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-09T06:41:09",
+    "fc_off": "2026-12-09T06:53:38",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15601,7 +15601,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-09T06:30:00"
+    "fc_pgin": "2026-12-09T06:45:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -15681,7 +15681,7 @@
   "fc_24475499": {
     "stock": "in_stock",
     "name": "Hot Wheels Die-Cast Vehicle Surf and Turf Blue 240/250 - Blue",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-vehicle-surf-and-turf-blue-240-250-blue/24475499/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -15734,7 +15734,7 @@
   "fc_24476257": {
     "stock": "in_stock",
     "name": "Hot Wheels Morgan Super 3 Die Cast Car #138/250- Light Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-morgan-super-3-die-cast-car-138-250-light-yellow/24476257/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -16136,7 +16136,7 @@
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-08T18:27:01",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T06:17:43",
     "fc_lst_seen": "2026-12-09T06:45:00",
     "fc_gone": "2026-12-09T06:43:45",
@@ -24672,9 +24672,10 @@
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-09T05:11:13",
+    "fc_off": "2026-12-09T06:53:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T05:31:56",
@@ -28217,7 +28218,7 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-09T06:15:46",
@@ -29680,12 +29681,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-09T06:30:00",
+    "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-09T06:43:17",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29693,7 +29693,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-09T06:30:00"
+    "fc_pgin": "2026-12-09T06:45:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -30364,7 +30364,7 @@
     "fc_pgin": "2026-12-09T06:45:00"
   },
   "fc_25052396": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '15 Dodge Challenger SRT Die cast car (Speed Blur Series) #24/250 - White",
     "price": "₹161",
     "source": "firstcry",
@@ -30379,15 +30379,16 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-09T05:03:07",
     "fc_new_pending": "2026-11-24T04:00:52",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T06:45:00",
+    "fc_gone": "2026-12-09T06:54:05",
     "alert_log": [
       "2026-12-08T15:14:25",
       "2026-12-08T16:44:04",
@@ -30453,7 +30454,7 @@
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T06:45:00",
     "last_ring": "2026-12-08T17:58:23",
-    "fc_gone": "2026-12-09T06:41:21",
+    "fc_gone": "2026-12-09T06:54:41",
     "alert_log": [
       "2026-12-08T15:45:25",
       "2026-12-08T17:58:21",
@@ -30627,7 +30628,7 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T04:23:53",
@@ -30643,7 +30644,7 @@
     "fc_pgin": "2026-12-09T05:30:00"
   },
   "fc_25045641": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Toyota AE86 Sprinter Trueno Die Cast Free Wheel Car - Cream",
     "price": "₹161",
     "source": "firstcry",
@@ -30658,14 +30659,15 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
-    "fc_phantom": "2026-12-09T06:51:17",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-09T06:53:39",
+    "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-09T06:48:40",
     "fc_lst_seen": "2026-12-09T06:45:00",
+    "fc_gone": "2026-12-09T06:53:39",
     "alert_log": [
       "2026-12-08T17:43:17",
       "2026-12-08T18:13:19",
@@ -30719,7 +30721,7 @@
     "fc_listed_at": "2026-12-09T05:30:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "cat",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T04:33:19",
@@ -30751,7 +30753,7 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -30903,12 +30905,12 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-08T17:49:03",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T06:33:14",
     "fc_lst_seen": "2026-12-09T06:45:00",
     "fc_gone": "2026-12-09T06:44:50",
@@ -30938,13 +30940,13 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-09T00:05:44",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T06:48:40",
     "fc_lst_seen": "2026-12-09T06:45:00",
     "last_ring": "2026-12-08T20:06:07",
@@ -30987,7 +30989,7 @@
     "fc_pgin": "2026-12-09T06:45:00"
   },
   "fc_25045671": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '94 Audi Avant Rs2 Die Cast Car- Yellow",
     "price": "₹161",
     "source": "firstcry",
@@ -31002,14 +31004,15 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-08T18:37:10",
-    "fc_cart": "y",
-    "fc_svc": "1",
+    "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T06:48:40",
     "fc_lst_seen": "2026-12-09T06:45:00",
+    "fc_gone": "2026-12-09T06:53:13",
     "alert_log": [
       "2026-12-08T09:06:41",
       "2026-12-08T13:36:49",
@@ -31030,7 +31033,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-09T06:30:00",
-    "fc_api_seen_at": "2026-12-09T06:30:00",
+    "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -31038,14 +31041,14 @@
     "fc_phantom": "2026-11-27T10:31:00",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-09T04:45:45",
     "fc_lst_seen": "2026-12-09T05:30:00",
     "fc_gone": "2026-12-08T00:59:16",
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-09T06:30:00"
+    "fc_pgin": "2026-12-09T06:45:00"
   },
   "fc_25045668": {
     "stock": "in_stock",
@@ -31246,7 +31249,7 @@
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-09T05:23:40",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_off": "2026-12-09T06:48:46",
+    "fc_off": "2026-12-09T06:56:58",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T06:17:43",
@@ -31274,7 +31277,7 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-08T18:12:57",
@@ -31450,7 +31453,7 @@
     "fc_listed_at": "2026-12-09T06:45:00",
     "fc_api_seen_at": "2026-12-09T06:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052763",
     "fc_phantom": "2026-12-09T05:05:28",
