@@ -10735,7 +10735,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T21:59:21",
+    "fc_off": "2026-12-10T22:10:58",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -13271,7 +13271,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14840,16 +14840,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796940362
+        "ok": 1796940603
       },
       "fc_www": {
-        "ok": 1796940405
+        "ok": 1796940695
       },
       "fc_cart": {
-        "ok": 1796940406
+        "ok": 1796940693
       },
       "kd": {
-        "ok": 1796940406
+        "ok": 1796940693
       }
     },
     "sent": [
@@ -15109,7 +15109,7 @@
   "fc_24473502": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Dorado Die-Cast Toy Car -Red",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-dorado-die-cast-toy-car-red/24473502/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -15824,7 +15824,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T21:59:21",
+    "fc_off": "2026-12-10T22:10:58",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -17901,6 +17901,7 @@
     "fc_lst": "list",
     "fc_gid": "24514779",
     "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-10T22:00:00",
     "alert_log": [
@@ -17928,6 +17929,7 @@
     "fc_gid": "24514779",
     "fc_phantom": "2026-12-04T20:01:45",
     "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-04T20:35:17",
     "fc_lst_seen": "2026-12-10T22:00:00",
     "alert_log": [
@@ -18023,6 +18025,7 @@
     "fc_lst": "list",
     "fc_gid": "24514779",
     "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-10T17:40:38",
     "fc_lst_seen": "2026-12-10T22:00:00",
     "alert_log": [
@@ -18078,6 +18081,7 @@
     "fc_lst": "list",
     "fc_gid": "24514779",
     "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-10T22:00:00",
     "alert_log": [
@@ -22958,11 +22962,11 @@
     "fc_listed_at": "2026-12-10T22:00:00",
     "fc_api_seen_at": "2026-12-10T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-10T16:41:49",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T20:39:14",
     "fc_lst_seen": "2026-12-10T22:00:00",
@@ -24765,7 +24769,7 @@
   "fc_24783698": {
     "stock": "in_stock",
     "name": "Hot Wheels Duck N Roll Toy Car - PInk",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-duck-n-roll-toy-car-pink/24783698/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -24819,7 +24823,7 @@
   "fc_24783758": {
     "stock": "in_stock",
     "name": "Hot Wheels Chop N Bloc (182/250) Toy Car - Red/White",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-chop-n-bloc-182-250-toy-car-red-white/24783758/product-detail",
     "first_seen": "2026-10-21T15:30:00",
@@ -28503,7 +28507,7 @@
     "fc_listed_at": "2026-12-10T10:30:00",
     "fc_api_seen_at": "2026-12-10T17:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-10T09:20:40",
@@ -29988,7 +29992,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-10T21:52:42",
+    "fc_off": "2026-12-10T22:10:43",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -31662,7 +31666,7 @@
   "fc_25044772": {
     "stock": "in_stock",
     "name": "Hot Wheels Cool Classics Mod Mill , Die Cast Toy Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cool-classics-mod-mill-die-cast-toy-car-red/25044772/product-detail",
     "first_seen": "2026-11-25T13:00:00",
