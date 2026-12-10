@@ -230,11 +230,11 @@
     "fc_listed_at": "2026-12-09T22:00:00",
     "fc_api_seen_at": "2026-12-09T22:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "last unit",
     "fc_lst": "cat",
     "fc_gid": "22600382",
     "fc_phantom": "2026-11-22T14:11:26",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-09T18:48:46",
     "fc_lst_seen": "2026-12-09T22:00:00",
@@ -242,7 +242,7 @@
     "alert_log": [
       "2026-11-24T05:58:52"
     ],
-    "fc_pgin": "2026-12-09T22:00:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "mg_c54400b4-7b93-434f-8d78-b5cf97f72208": {
     "stock": "out_of_stock",
@@ -4565,7 +4565,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23345424",
     "fc_cart": "n",
@@ -10726,13 +10726,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-10T09:45:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T09:50:39",
+    "fc_off": "2026-12-10T10:05:03",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -12990,9 +12990,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-10T09:45:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-10T09:56:21",
@@ -13007,7 +13007,7 @@
       "2026-12-10T03:12:41",
       "2026-12-10T09:44:13"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -13996,7 +13996,7 @@
   "fc_24476800": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Purple Passion Die Cast Toy #148/250 -Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-purple-passion-die-cast-toy-148-250-green/24476800/product-detail",
     "first_seen": "2026-09-16T17:44:34",
@@ -14689,7 +14689,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14838,16 +14838,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796896802
+        "ok": 1796897161
       },
       "fc_www": {
-        "ok": 1796896867
+        "ok": 1796897163
       },
       "fc_cart": {
-        "ok": 1796896865
+        "ok": 1796897162
       },
       "kd": {
-        "ok": 1796896853
+        "ok": 1796897166
       }
     },
     "sent": [
@@ -15049,7 +15049,8 @@
       1796891211,
       1796892505,
       1796893637,
-      1796894672
+      1796894672,
+      1796897054
     ],
     "digest_on": "2026-12-09",
     "big_shadow": [
@@ -15159,7 +15160,7 @@
   "fc_24476799": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Volkswagen Golf Mk1 Die Cast Car #172/250 -Yelllow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-volkswagen-golf-mk1-die-cast-car-172-250-yelllow/24476799/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -15827,13 +15828,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-10T09:45:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T09:50:39",
+    "fc_off": "2026-12-10T10:05:03",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15961,7 +15962,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473477",
     "fc_cart": "n",
@@ -15974,7 +15975,7 @@
   "fc_24476257": {
     "stock": "in_stock",
     "name": "Hot Wheels Morgan Super 3 Die Cast Car #138/250- Light Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-morgan-super-3-die-cast-car-138-250-light-yellow/24476257/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -16371,7 +16372,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-08T18:27:01",
@@ -16490,7 +16491,7 @@
   "fc_24525301": {
     "stock": "in_stock",
     "name": "Hot Wheels Semi Twin Mill Die Cast Toy Truck - Blue/Grey",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-semi-twin-mill-die-cast-toy-truck-blue-grey/24525301/product-detail",
     "first_seen": "2026-09-19T03:26:05",
@@ -16517,7 +16518,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -17051,7 +17052,7 @@
   "fc_24476803": {
     "stock": "in_stock",
     "name": "Hot Wheels '76 Chevy Chevette Die cast toy car #76/250 -Light Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-76-chevy-chevette-die-cast-toy-car-76-250-light-green/24476803/product-detail",
     "first_seen": "2026-09-19T22:25:57",
@@ -20237,7 +20238,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22548051",
     "fc_phantom": "2026-12-08T08:31:32",
@@ -20249,7 +20250,7 @@
     "alert_log": [
       "2026-12-08T08:29:13"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24248194": {
     "stock": "in_stock",
@@ -22822,7 +22823,7 @@
   "fc_24762190": {
     "stock": "in_stock",
     "name": "Hot Wheels Mailed It Die Cast Free Wheel Toy Car - Silver",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mailed-it-die-cast-free-wheel-toy-car-silver/24762190/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22849,7 +22850,7 @@
   "fc_24762188": {
     "stock": "in_stock",
     "name": "Hot Wheels Gone Mad Die Cast Free Wheel Toy Car - Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-gone-mad-die-cast-free-wheel-toy-car-green/24762188/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22876,7 +22877,7 @@
   "fc_24762186": {
     "stock": "in_stock",
     "name": "Hot Wheels Mid Mill Die Cast Free Wheel Toy Car - Black & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mid-mill-die-cast-free-wheel-toy-car-black-and-orange/24762186/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -23840,7 +23841,7 @@
   "fc_24776079": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Tags (166/250) Die Cast Toy Car - Red & White",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-tags-166-250-die-cast-toy-car-red-and-white/24776079/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -23867,7 +23868,7 @@
   "fc_24776078": {
     "stock": "in_stock",
     "name": "Hot Wheels Birthday Burner (82/250) Toy Car - Red",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-birthday-burner-82-250-toy-car-red/24776078/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -24779,7 +24780,7 @@
   "fc_24783698": {
     "stock": "in_stock",
     "name": "Hot Wheels Duck N Roll Toy Car - PInk",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-duck-n-roll-toy-car-pink/24783698/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -24833,7 +24834,7 @@
   "fc_24783758": {
     "stock": "in_stock",
     "name": "Hot Wheels Chop N Bloc (182/250) Toy Car - Red/White",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-chop-n-bloc-182-250-toy-car-red-white/24783758/product-detail",
     "first_seen": "2026-10-21T15:30:00",
@@ -27900,7 +27901,7 @@
   "fc_19991394": {
     "stock": "in_stock",
     "name": "Majorette Porsche Deluxe Free Wheel Safty Car Porsche 935 K3 - Green",
-    "price": "₹435",
+    "price": "₹434",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-porsche-deluxe-free-wheel-safty-car-porsche-935-k3-green/19991394/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -28512,12 +28513,12 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-10T09:20:40",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-10T09:50:34",
     "fc_lst_seen": "2026-12-10T10:00:00",
     "fc_gone": "2026-12-10T09:54:29",
@@ -28525,7 +28526,7 @@
       "2026-12-09T11:25:03",
       "2026-12-10T09:07:16"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24387510": {
     "stock": "out_of_stock",
@@ -28614,7 +28615,7 @@
     "alert_log": [
       "2026-12-04T22:59:34"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24178928": {
     "stock": "out_of_stock",
@@ -28809,9 +28810,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T07:45:00",
-    "fc_api_seen_at": "2026-12-10T08:45:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-10T07:02:31",
@@ -28824,10 +28825,10 @@
       "2026-12-09T11:30:55",
       "2026-12-10T06:48:31"
     ],
-    "fc_pgin": "2026-12-10T08:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24961457": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Premium 1:64 Scale Formula 1 2025 Atlassian Williams Racing #23 Die cast model car- Blue",
     "price": "₹719",
     "source": "firstcry",
@@ -28835,27 +28836,28 @@
     "first_seen": "2026-11-12T18:45:00",
     "last_seen": "2026-12-10T10:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-10T08:12:21",
+    "last_restock_alert": "2026-12-10T10:04:13",
     "last_price_alert": "2026-12-02T08:52:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T09:00:00",
-    "fc_api_seen_at": "2026-12-10T09:00:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-10T08:17:19",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-10T10:05:03",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-10T08:52:05",
     "fc_lst_seen": "2026-12-10T09:00:00",
-    "fc_gone": "2026-12-10T08:17:19",
     "alert_log": [
       "2026-12-09T17:06:38",
-      "2026-12-10T08:12:21"
+      "2026-12-10T08:12:21",
+      "2026-12-10T10:04:13"
     ],
-    "fc_pgin": "2026-12-10T09:00:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24961456": {
     "stock": "out_of_stock",
@@ -28871,9 +28873,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-07T07:00:00",
-    "fc_api_seen_at": "2026-12-10T08:45:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-10T03:27:32",
@@ -28886,7 +28888,7 @@
       "2026-12-10T02:12:05",
       "2026-12-10T03:17:00"
     ],
-    "fc_pgin": "2026-12-10T08:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24961455": {
     "stock": "out_of_stock",
@@ -28904,7 +28906,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-09T11:53:06",
@@ -28933,7 +28935,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-10T08:11:12",
@@ -29658,7 +29660,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29984,11 +29986,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-10T09:45:00",
+    "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-10T10:01:50",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29996,7 +29999,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -30023,7 +30026,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -30097,7 +30100,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -30412,7 +30415,7 @@
       "2026-12-09T18:15:17",
       "2026-12-10T04:18:10"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_24700957": {
     "stock": "in_stock",
@@ -30443,7 +30446,7 @@
       "2026-12-09T15:48:29",
       "2026-12-09T18:20:20"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "kd_eKLwYqlgv0": {
     "stock": "out_of_stock",
@@ -30597,7 +30600,7 @@
       "2026-12-08T18:02:52",
       "2026-12-09T02:43:28"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "kd_QJgnwDdNl6": {
     "stock": "out_of_stock",
@@ -30633,7 +30636,7 @@
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:01",
-    "fc_off": "2026-12-10T09:54:07",
+    "fc_off": "2026-12-10T10:05:03",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T08:20:55",
@@ -30668,7 +30671,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_25052396": {
     "stock": "out_of_stock",
@@ -30847,7 +30850,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
@@ -30938,7 +30941,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T13:18:24",
@@ -31114,7 +31117,7 @@
   "fc_25045684": {
     "stock": "in_stock",
     "name": "Hot Wheels Ultra Turbofire Die Cast Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ultra-turbofire-die-cast-car-red/25045684/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31365,7 +31368,7 @@
   "fc_25045668": {
     "stock": "in_stock",
     "name": "Hot Wheels Forward Force Diecast Model (X-Raycers Series) - Black",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-forward-force-diecast-model-x-raycers-series-black/25045668/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31389,12 +31392,12 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31418,7 +31421,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_25045658": {
     "stock": "in_stock",
@@ -31449,7 +31452,7 @@
       "2026-12-08T04:21:16",
       "2026-12-08T10:39:22"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_25045657": {
     "stock": "out_of_stock",
@@ -31467,7 +31470,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-10T08:31:25",
@@ -31481,7 +31484,7 @@
       "2026-12-10T02:52:07",
       "2026-12-10T08:26:50"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_25045655": {
     "stock": "out_of_stock",
@@ -31539,7 +31542,7 @@
     "alert_log": [
       "2026-12-08T15:23:29"
     ],
-    "fc_pgin": "2026-12-10T09:45:00"
+    "fc_pgin": "2026-12-10T10:00:00"
   },
   "fc_25045653": {
     "stock": "out_of_stock",
@@ -31625,7 +31628,6 @@
     "fc_phantom": "2026-12-03T07:05:05",
     "fc_new_pending": "2026-11-24T17:10:43",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-03T10:17:41",
     "fc_lst_seen": "2026-12-03T10:15:00",
     "last_ring": "2026-12-03T07:04:51",
@@ -32899,7 +32901,7 @@
     "fc_listed_at": "2026-12-10T10:00:00",
     "fc_api_seen_at": "2026-12-10T10:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22005521",
     "fc_phantom": "2026-12-10T08:53:17",
