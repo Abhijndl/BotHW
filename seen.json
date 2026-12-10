@@ -6378,7 +6378,7 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24246598",
     "fc_cart": "n",
@@ -6694,11 +6694,11 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24248198",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-10T04:00:44",
     "fc_lst_seen": "2026-12-10T06:15:00",
     "fc_gone": "2026-12-10T06:15:01",
@@ -10723,7 +10723,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T06:11:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -11971,7 +11970,7 @@
     "fc_gone": "2026-11-22T15:38:14"
   },
   "fc_24247511": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Pt Fast Die-Cast Free Wheel Toy Car (187/250) - Royal Blue",
     "price": "₹161",
     "source": "firstcry",
@@ -11985,7 +11984,7 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "24248198",
     "fc_phantom": "2026-12-09T13:07:51",
@@ -11993,6 +11992,7 @@
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T04:04:57",
     "fc_lst_seen": "2026-12-10T06:15:00",
+    "fc_gone": "2026-12-10T06:23:05",
     "alert_log": [
       "2026-12-09T13:05:29"
     ],
@@ -14829,16 +14829,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796883604
+        "ok": 1796883966
       },
       "fc_www": {
-        "ok": 1796883673
+        "ok": 1796883966
       },
       "fc_cart": {
-        "ok": 1796883675
+        "ok": 1796883967
       },
       "kd": {
-        "ok": 1796883652
+        "ok": 1796883980
       }
     },
     "sent": [
@@ -15797,7 +15797,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T06:11:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -23796,7 +23795,7 @@
   "fc_24776079": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Tags (166/250) Die Cast Toy Car - Red & White",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-tags-166-250-die-cast-toy-car-red-and-white/24776079/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -25638,7 +25637,7 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24854849",
     "fc_phantom": "2026-10-26T16:32:40",
@@ -25648,7 +25647,7 @@
     "fc_gone": "2026-11-22T15:40:56"
   },
   "fc_24854849": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Premium Car culture team Transport Rob 'N Pinks Car and 17 FOrd F-150 Raptor in White",
     "price": "₹1259",
     "source": "firstcry",
@@ -25664,17 +25663,18 @@
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
-    "fc_lst": "out",
+    "fc_lst": "list",
     "fc_gid": "24854849",
     "fc_phantom": "2026-11-29T07:13:26",
     "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T06:02:29",
     "fc_lst_seen": "2026-12-10T06:15:00",
+    "fc_gone": "2026-12-10T06:21:58",
     "alert_log": [
       "2026-12-10T04:56:32"
     ],
-    "fc_pgin": "2026-12-10T05:45:00"
+    "fc_pgin": "2026-12-10T06:15:00"
   },
   "fc_24854851": {
     "stock": "out_of_stock",
@@ -25690,9 +25690,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T18:15:00",
-    "fc_api_seen_at": "2026-12-10T05:45:00",
+    "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24854849",
     "fc_phantom": "2026-12-09T17:01:03",
@@ -25705,7 +25705,7 @@
     "alert_log": [
       "2026-12-09T16:46:29"
     ],
-    "fc_pgin": "2026-12-10T05:45:00"
+    "fc_pgin": "2026-12-10T06:15:00"
   },
   "mg_e776abc8-3533-4c2f-a573-6dbc47b8f435": {
     "stock": "out_of_stock",
@@ -28672,7 +28672,7 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22618401",
     "fc_phantom": "2026-12-10T05:42:38",
@@ -29629,7 +29629,7 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "0",
     "fc_phantom": "2026-12-10T06:05:34",
@@ -30799,11 +30799,11 @@
     "fc_listed_at": "2026-12-10T06:15:00",
     "fc_api_seen_at": "2026-12-10T06:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-10T06:02:29",
     "fc_lst_seen": "2026-12-10T06:15:00",
