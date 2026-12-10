@@ -1,46 +1,32 @@
 #!/usr/bin/env python3
-"""Probe #111: are Sovereign Scents partials and Acordell partials/decants really empty?"""
+"""Probe #112: Sovereign Scents - which products are partials, and which API filter returns them?"""
 import json, time
 from curl_cffi import requests as cr
 
 S = cr.Session(impersonate="chrome124")
+B = "https://www.sovereignscents.in"
 
 
 def log(*a):
     print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
 
 
-def get(u):
+allp, page = [], 1
+while page <= 20:
+    d = S.get(f"{B}/api/products?limit=1000&page={page}", timeout=30).json()
+    allp += d.get("products") or []
+    log("page", page, len(d.get("products") or []), d.get("pagination"))
+    if not (d.get("pagination") or {}).get("hasMore"):
+        break
+    page += 1
+parts = [p for p in allp if p.get("isPartial")]
+log("all", len(allp), "isPartial", len(parts), "isPartial+inStock", sum(1 for p in parts if p.get("inStock")))
+for p in parts[:8]:
+    log("  ", p.get("name"), p.get("brand"), p.get("inStock"), p.get("manuallyDisabled"), p.get("category"), p.get("sizes"))
+for q in ("partials=only", "partials=true", "isPartial=true", "partial=true", "collection=partials", "type=partials", "partials=1"):
     try:
-        r = S.get(u, timeout=30)
-        return r.status_code, r.text
-    except Exception as e:
-        return None, str(e)
-
-
-for u in ("https://www.sovereignscents.in/api/products?partials=only&limit=1000&page=1",
-          "https://www.sovereignscents.in/api/products?limit=50&page=1"):
-    c, b = get(u)
-    log("[SOV]", u, c, len(b))
-    try:
-        d = json.loads(b)
+        d = S.get(f"{B}/api/products?{q}&limit=1000&page=1", timeout=30).json()
         ps = d.get("products") or []
-        log("  keys", list(d)[:8], "products", len(ps), "instock", sum(1 for p in ps if p.get("inStock")))
-        for p in ps[:5]:
-            log("   ", p.get("name"), p.get("inStock"), p.get("category"), list(p)[:20])
-    except Exception:
-        log("  not json:", b[:300])
-c, b = get("https://www.sovereignscents.in/shop?collection=partials")
-log("[SOV page]", c, len(b), "partial" in b.lower())
-
-for t in ("partial", "decant", "sample"):
-    u = f"https://acordell.com/wp-json/wc/store/v1/products?per_page=100&page=1&search={t}"
-    c, b = get(u)
-    log("[ACO]", t, c, len(b))
-    try:
-        d = json.loads(b)
-        log("  n", len(d), [(p.get("name"), p.get("is_in_stock")) for p in d[:8]])
-    except Exception:
-        log("  not json:", b[:300])
-c, b = get("https://acordell.com/wp-json/wc/store/v1/products?per_page=20")
-log("[ACO all]", c, len(b), b[:400])
+        log("[Q]", q, len(ps), "partial", sum(1 for p in ps if p.get("isPartial")))
+    except Exception as e:
+        log("[Q]", q, "err", e)
