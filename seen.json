@@ -3990,7 +3990,7 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23074178",
     "fc_phantom": "2026-10-25T05:28:41",
@@ -6308,7 +6308,7 @@
   "fc_24248207": {
     "stock": "in_stock",
     "name": "Hot Wheels Die Cast Toy Car (175/250) Audi Avant RS2 94 with Free Wheel Feature - Grey",
-    "price": "₹179",
+    "price": "₹161",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-toy-car-175-250-audi-avant-rs2-94-with-free-wheel-feature-grey/24248207/product-detail",
     "first_seen": "2026-08-10T19:46:53",
@@ -10723,7 +10723,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T04:12:05",
+    "fc_off": "2026-12-10T04:23:34",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -13985,7 +13985,7 @@
   "fc_24476800": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Purple Passion Die Cast Toy #148/250 -Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-purple-passion-die-cast-toy-148-250-green/24476800/product-detail",
     "first_seen": "2026-09-16T17:44:34",
@@ -13998,7 +13998,7 @@
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_cart": "y",
     "fc_svc": "1",
@@ -14827,16 +14827,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796876420
+        "ok": 1796876765
       },
       "fc_www": {
-        "ok": 1796876487
+        "ok": 1796876781
       },
       "fc_cart": {
-        "ok": 1796876488
+        "ok": 1796876782
       },
       "kd": {
-        "ok": 1796876488
+        "ok": 1796876782
       }
     },
     "sent": [
@@ -15055,6 +15055,12 @@
         "id": "fc_24248207",
         "n": 11,
         "by": "cap"
+      },
+      {
+        "t": "2026-12-10T04:24:28",
+        "id": "fc_22618401",
+        "n": 23,
+        "by": "cooldown"
       }
     ]
   },
@@ -15102,7 +15108,7 @@
   "fc_24476799": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Volkswagen Golf Mk1 Die Cast Car #172/250 -Yelllow",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-volkswagen-golf-mk1-die-cast-car-172-250-yelllow/24476799/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -15394,6 +15400,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-10T04:22:19",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15769,7 +15776,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-10T04:12:05",
+    "fc_off": "2026-12-10T04:23:34",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15794,7 +15801,7 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24472644",
     "fc_phantom": "2026-11-15T03:54:45",
@@ -15910,7 +15917,7 @@
   "fc_24476257": {
     "stock": "in_stock",
     "name": "Hot Wheels Morgan Super 3 Die Cast Car #138/250- Light Yellow",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-morgan-super-3-die-cast-car-138-250-light-yellow/24476257/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -16426,7 +16433,7 @@
   "fc_24525301": {
     "stock": "in_stock",
     "name": "Hot Wheels Semi Twin Mill Die Cast Toy Truck - Blue/Grey",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-semi-twin-mill-die-cast-toy-truck-blue-grey/24525301/product-detail",
     "first_seen": "2026-09-19T03:26:05",
@@ -16453,7 +16460,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -16888,11 +16895,11 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T10:16:47",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T04:04:57",
     "fc_lst_seen": "2026-12-10T04:15:00",
@@ -16987,7 +16994,7 @@
   "fc_24476803": {
     "stock": "in_stock",
     "name": "Hot Wheels '76 Chevy Chevette Die cast toy car #76/250 -Light Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-76-chevy-chevette-die-cast-toy-car-76-250-light-green/24476803/product-detail",
     "first_seen": "2026-09-19T22:25:57",
@@ -28084,15 +28091,15 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-18T00:15:00",
-    "fc_api_seen_at": "2026-12-10T03:45:00",
+    "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24178925",
-    "fc_off": "2026-12-10T03:52:40",
+    "fc_off": "2026-12-10T04:22:46",
     "fc_cart": "y",
     "fc_svc": "1",
-    "fc_pgin": "2026-12-10T03:45:00"
+    "fc_pgin": "2026-12-10T04:15:00"
   },
   "fc_24178921": {
     "stock": "in_stock",
@@ -28114,7 +28121,6 @@
     "fc_lst": "out",
     "fc_gid": "24178921",
     "fc_phantom": "2026-11-18T06:05:48",
-    "fc_off": "2026-12-10T04:11:18",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T05:47:30",
@@ -28455,7 +28461,7 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -28617,7 +28623,7 @@
     "fc_pgin": "2026-12-10T03:30:00"
   },
   "fc_22618401": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Porsche 718 Cayman GT4 Metal street Cars - Purple",
     "price": "₹164",
     "source": "firstcry",
@@ -28632,20 +28638,20 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "22618401",
     "fc_phantom": "2026-12-10T04:19:32",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T04:14:16",
     "fc_lst_seen": "2026-12-10T04:15:00",
     "last_ring": "2026-12-10T04:13:37",
-    "fc_gone": "2026-12-10T04:19:32",
     "alert_log": [
       "2026-12-10T04:13:36"
     ],
-    "fc_pgin": "2026-12-10T04:15:00"
+    "fc_pgin": "2026-12-10T04:15:00",
+    "fc_big_at": "2026-12-10T04:24:28"
   },
   "fc_24178933": {
     "stock": "out_of_stock",
@@ -29311,13 +29317,13 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-08T08:00:00",
-    "fc_api_seen_at": "2026-12-10T03:45:00",
+    "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24178922",
     "fc_phantom": "2026-12-02T06:40:09",
-    "fc_off": "2026-12-10T03:50:07",
+    "fc_off": "2026-12-10T04:25:54",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-02T06:30:36",
@@ -29325,7 +29331,7 @@
     "alert_log": [
       "2026-12-09T14:42:15"
     ],
-    "fc_pgin": "2026-12-10T03:45:00"
+    "fc_pgin": "2026-12-10T04:15:00"
   },
   "kd_P7pRZXypjm": {
     "stock": "out_of_stock",
@@ -29570,7 +29576,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T03:45:00"
+    "fc_pgin": "2026-12-10T04:15:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29895,12 +29901,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-10T03:45:00",
+    "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-10T03:52:40",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29908,7 +29913,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-10T03:45:00"
+    "fc_pgin": "2026-12-10T04:15:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -29935,7 +29940,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T03:45:00"
+    "fc_pgin": "2026-12-10T04:15:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -30009,7 +30014,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T03:45:00"
+    "fc_pgin": "2026-12-10T04:15:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -30343,7 +30348,7 @@
     "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-09T18:20:53",
-    "fc_off": "2026-12-10T04:12:05",
+    "fc_off": "2026-12-10T04:22:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T04:45:45",
@@ -31023,7 +31028,7 @@
   "fc_25045684": {
     "stock": "in_stock",
     "name": "Hot Wheels Ultra Turbofire Die Cast Car - Red",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ultra-turbofire-die-cast-car-red/25045684/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31271,7 +31276,7 @@
   "fc_25045668": {
     "stock": "in_stock",
     "name": "Hot Wheels Forward Force Diecast Model (X-Raycers Series) - Black",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-forward-force-diecast-model-x-raycers-series-black/25045668/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31300,7 +31305,7 @@
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31404,7 +31409,7 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-03T16:03:01",
@@ -31469,7 +31474,6 @@
     "fc_phantom": "2026-12-09T11:55:40",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-09T12:11:52",
     "fc_lst_seen": "2026-12-09T17:15:00",
     "fc_gone": "2026-12-10T02:47:21",
@@ -31818,7 +31822,7 @@
     "fc_listed_at": "2026-12-10T04:15:00",
     "fc_api_seen_at": "2026-12-10T04:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25053200",
     "fc_phantom": "2026-12-09T10:55:18",
@@ -32227,12 +32231,12 @@
     "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25053200",
-    "fc_phantom": "2026-12-10T04:15:30",
+    "fc_phantom": "2026-12-10T04:24:06",
     "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T12:01:48",
     "fc_lst_seen": "2026-12-09T18:30:00",
-    "fc_gone": "2026-12-10T04:15:30",
+    "fc_gone": "2026-12-10T04:24:06",
     "alert_log": [
       "2026-12-09T08:38:22",
       "2026-12-10T01:58:08",
@@ -32635,7 +32639,7 @@
     "fc_gid": "19931382",
     "fc_phantom": "2026-12-10T04:20:59",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-10T02:52:59",
     "fc_lst_seen": "2026-12-10T04:15:00",
     "last_ring": "2026-12-10T02:53:22",
