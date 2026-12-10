@@ -3665,7 +3665,7 @@
     "fc_listed_at": "2026-12-10T08:00:00",
     "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23074178",
     "fc_phantom": "2026-10-21T19:33:58",
@@ -4322,9 +4322,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T12:00:00",
-    "fc_api_seen_at": "2026-12-10T07:45:00",
+    "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23074178",
     "fc_phantom": "2026-12-03T11:24:34",
@@ -4337,7 +4337,7 @@
       "2026-12-03T10:00:28",
       "2026-12-03T11:24:24"
     ],
-    "fc_pgin": "2026-12-10T07:45:00"
+    "fc_pgin": "2026-12-10T08:00:00"
   },
   "hm_hot-wheels-vintage-2025-mix-2-assorted-3y-multicolour-17124130": {
     "stock": "in_stock",
@@ -6327,7 +6327,7 @@
     "fc_listed_at": "2026-12-10T08:00:00",
     "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24246598",
     "fc_phantom": "2026-12-10T05:01:41",
@@ -12990,9 +12990,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-10T07:30:00",
+    "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-10T03:20:56",
@@ -13007,7 +13007,7 @@
       "2026-12-09T11:25:18",
       "2026-12-10T03:12:41"
     ],
-    "fc_pgin": "2026-12-10T07:30:00"
+    "fc_pgin": "2026-12-10T08:00:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -13996,7 +13996,7 @@
   "fc_24476800": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Purple Passion Die Cast Toy #148/250 -Green",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-purple-passion-die-cast-toy-148-250-green/24476800/product-detail",
     "first_seen": "2026-09-16T17:44:34",
@@ -14838,16 +14838,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796889602
+        "ok": 1796889965
       },
       "fc_www": {
-        "ok": 1796889672
+        "ok": 1796889964
       },
       "fc_cart": {
-        "ok": 1796889673
+        "ok": 1796889965
       },
       "kd": {
-        "ok": 1796889673
+        "ok": 1796889969
       }
     },
     "sent": [
@@ -15152,7 +15152,7 @@
   "fc_24476799": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Volkswagen Golf Mk1 Die Cast Car #172/250 -Yelllow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-volkswagen-golf-mk1-die-cast-car-172-250-yelllow/24476799/product-detail",
     "first_seen": "2026-09-17T08:42:39",
@@ -15264,7 +15264,7 @@
   "fc_24475217": {
     "stock": "in_stock",
     "name": "Hot Wheels Polestar Die cast Toy car 84/250 -White & Black",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-polestar-die-cast-toy-car-84-250-white-and-black/24475217/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15913,7 +15913,7 @@
   "fc_24475499": {
     "stock": "in_stock",
     "name": "Hot Wheels Die-Cast Vehicle Surf and Turf Blue 240/250 - Blue",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-vehicle-surf-and-turf-blue-240-250-blue/24475499/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -15966,7 +15966,7 @@
   "fc_24476257": {
     "stock": "in_stock",
     "name": "Hot Wheels Morgan Super 3 Die Cast Car #138/250- Light Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-morgan-super-3-die-cast-car-138-250-light-yellow/24476257/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -16944,7 +16944,7 @@
     "fc_listed_at": "2026-12-10T08:00:00",
     "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T10:16:47",
@@ -20819,7 +20819,7 @@
     "fc_listed_at": "2026-12-10T08:00:00",
     "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22592495",
     "fc_cart": "n",
@@ -28927,7 +28927,7 @@
     "fc_listed_at": "2026-12-10T08:00:00",
     "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-09T11:12:00",
@@ -29653,7 +29653,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T07:45:00"
+    "fc_pgin": "2026-12-10T08:00:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29979,12 +29979,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-10T07:45:00",
+    "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-10T07:52:42",
+    "fc_off": "2026-12-10T08:04:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29992,7 +29992,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-10T07:45:00"
+    "fc_pgin": "2026-12-10T08:00:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -30019,7 +30019,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T07:45:00"
+    "fc_pgin": "2026-12-10T08:00:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -30093,7 +30093,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-10T07:45:00"
+    "fc_pgin": "2026-12-10T08:00:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -30842,7 +30842,7 @@
     "fc_listed_at": "2026-12-10T08:00:00",
     "fc_api_seen_at": "2026-12-10T08:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:56",
@@ -31109,7 +31109,7 @@
   "fc_25045684": {
     "stock": "in_stock",
     "name": "Hot Wheels Ultra Turbofire Die Cast Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ultra-turbofire-die-cast-car-red/25045684/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31360,7 +31360,7 @@
   "fc_25045668": {
     "stock": "in_stock",
     "name": "Hot Wheels Forward Force Diecast Model (X-Raycers Series) - Black",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-forward-force-diecast-model-x-raycers-series-black/25045668/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31389,7 +31389,7 @@
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31418,7 +31418,7 @@
   "fc_25045658": {
     "stock": "in_stock",
     "name": "Hot Wheels Mazda Rx-3 (Hw Compact Kings Series) Die Cast Model - Turquoise",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mazda-rx-3-hw-compact-kings-series-die-cast-model-turquoise/25045658/product-detail",
     "first_seen": "2026-11-24T15:00:00",
