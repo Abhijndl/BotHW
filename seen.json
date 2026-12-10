@@ -12993,14 +12993,14 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-10T16:45:00",
+    "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-10T09:56:21",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T15:49:17",
     "fc_lst_seen": "2026-12-02T16:00:00",
     "last_ring": "2026-11-22T02:56:52",
@@ -13010,7 +13010,7 @@
       "2026-12-10T09:44:13",
       "2026-12-10T16:12:43"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -13271,7 +13271,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14317,7 +14317,7 @@
     "fc_pgin": "2026-12-10T05:15:00"
   },
   "fc_24473516": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Mini Jcw Electric Die-Cast Toy Car - Light Green",
     "price": "₹161",
     "source": "firstcry",
@@ -14325,13 +14325,13 @@
     "first_seen": "2026-09-17T05:26:39",
     "last_seen": "2026-12-10T17:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-08T18:14:42",
+    "last_restock_alert": "2026-12-10T17:06:14",
     "last_price_alert": "2026-11-04T20:04:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T12:15:00",
     "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-02T12:14:32",
@@ -14339,9 +14339,8 @@
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T11:28:08",
     "fc_lst_seen": "2026-12-10T12:15:00",
-    "fc_gone": "2026-12-08T18:53:22",
     "alert_log": [
-      "2026-12-08T18:14:42"
+      "2026-12-10T17:06:14"
     ],
     "fc_pgin": "2026-12-10T17:00:00"
   },
@@ -14840,21 +14839,19 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796922006
+        "ok": 1796922377
       },
       "fc_www": {
-        "ok": 1796922085
+        "ok": 1796922378
       },
       "fc_cart": {
-        "ok": 1796922079
+        "ok": 1796922378
       },
       "kd": {
-        "ok": 1796922057
+        "ok": 1796922381
       }
     },
     "sent": [
-      1796749266,
-      1796749408,
       1796749578,
       1796749579,
       1796749892,
@@ -15059,7 +15056,8 @@
       1796919747,
       1796921068,
       1796921812,
-      1796921813
+      1796921813,
+      1796922376
     ],
     "digest_on": "2026-12-10",
     "big_shadow": [
@@ -15310,7 +15308,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24473478": {
     "stock": "in_stock",
@@ -15353,9 +15351,9 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T06:30:00",
-    "fc_api_seen_at": "2026-12-10T15:45:00",
+    "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_cart": "n",
@@ -15960,7 +15958,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24473494": {
     "stock": "out_of_stock",
@@ -16954,7 +16952,7 @@
     "fc_gone": "2026-11-22T16:01:46"
   },
   "fc_24476003": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels 96 Chevrolet Impala SS Die Cast Toy car 242/250 - Metallic green",
     "price": "₹161",
     "source": "firstcry",
@@ -16962,13 +16960,13 @@
     "first_seen": "2026-09-19T19:17:20",
     "last_seen": "2026-12-10T17:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-09T10:45:56",
+    "last_restock_alert": "2026-12-10T17:06:14",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T16:00:00",
     "fc_api_seen_at": "2026-12-10T16:45:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T10:16:47",
@@ -16977,9 +16975,8 @@
     "fc_lst_on": "2026-12-10T15:52:02",
     "fc_lst_seen": "2026-12-10T16:00:00",
     "last_ring": "2026-11-09T05:16:09",
-    "fc_gone": "2026-12-09T15:48:11",
     "alert_log": [
-      "2026-12-09T10:45:56"
+      "2026-12-10T17:06:14"
     ],
     "fc_pgin": "2026-12-10T17:00:00"
   },
@@ -17038,7 +17035,7 @@
     "alert_log": [
       "2026-12-06T08:44:00"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24472665": {
     "stock": "out_of_stock",
@@ -19522,13 +19519,12 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-09T18:45:00",
-    "fc_api_seen_at": "2026-12-10T16:45:00",
+    "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24476138",
     "fc_phantom": "2026-12-09T18:12:26",
-    "fc_off": "2026-12-10T16:52:27",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-09T18:13:27",
@@ -19538,7 +19534,7 @@
       "2026-12-09T17:53:53",
       "2026-12-10T16:38:59"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24473498": {
     "stock": "out_of_stock",
@@ -27326,7 +27322,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-10T16:51:56",
+    "fc_off": "2026-12-10T17:06:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27931,7 +27927,7 @@
     "fc_listed_at": "2026-12-10T17:00:00",
     "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "19931382",
     "fc_cart": "n",
@@ -28529,9 +28525,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T10:30:00",
-    "fc_api_seen_at": "2026-12-10T16:30:00",
+    "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-10T09:20:40",
@@ -28544,7 +28540,7 @@
       "2026-12-09T11:25:03",
       "2026-12-10T09:07:16"
     ],
-    "fc_pgin": "2026-12-10T16:30:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24387510": {
     "stock": "out_of_stock",
@@ -28560,9 +28556,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T05:30:00",
-    "fc_api_seen_at": "2026-12-10T16:30:00",
+    "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "cat",
     "fc_gid": "24387506",
     "fc_phantom": "2026-12-07T10:43:20",
@@ -28574,10 +28570,10 @@
     "alert_log": [
       "2026-12-09T11:25:03"
     ],
-    "fc_pgin": "2026-12-10T16:30:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24387509": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Majorette 1986 BMW M3 Metal Die Cast Model Car with Display Case and Rubber Tires - Red",
     "price": "₹809",
     "source": "firstcry",
@@ -28592,19 +28588,21 @@
     "fc_listed_at": "2026-12-10T17:00:00",
     "fc_api_seen_at": "2026-12-10T17:00:00",
     "fc_trusted": true,
-    "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_live": "not in cart",
+    "fc_lst": "out",
     "fc_gid": "24387506",
-    "fc_phantom": "2026-12-10T16:26:50",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-10T17:02:22",
+    "fc_off": "2026-12-10T17:02:14",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T16:31:27",
     "fc_lst_seen": "2026-12-10T17:00:00",
+    "fc_gone": "2026-12-10T17:02:22",
     "alert_log": [
       "2026-12-10T16:03:26",
       "2026-12-10T16:56:50"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24387508": {
     "stock": "in_stock",
@@ -28633,7 +28631,7 @@
     "alert_log": [
       "2026-12-04T22:59:34"
     ],
-    "fc_pgin": "2026-12-10T16:45:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24178928": {
     "stock": "out_of_stock",
@@ -29768,20 +29766,21 @@
     "fc_listed_at": "2026-12-10T11:30:00",
     "fc_api_seen_at": "2026-12-10T11:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "unlisted",
     "fc_lst": "list",
     "fc_gid": "22618403",
     "fc_phantom": "2026-12-10T10:32:23",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-10T03:59:13",
     "fc_lst_seen": "2026-12-10T11:30:00",
+    "fc_hold": "2026-12-10T17:06:14",
     "fc_gone": "2026-12-10T10:32:23",
     "alert_log": [
       "2026-12-09T14:42:26",
       "2026-12-10T10:30:50"
     ],
-    "fc_pgin": "2026-12-10T11:15:00"
+    "fc_pgin": "2026-12-10T17:00:00"
   },
   "fc_24963177": {
     "stock": "out_of_stock",
@@ -31135,7 +31134,7 @@
   "fc_25045684": {
     "stock": "in_stock",
     "name": "Hot Wheels Ultra Turbofire Die Cast Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ultra-turbofire-die-cast-car-red/25045684/product-detail",
     "first_seen": "2026-11-24T15:00:00",
