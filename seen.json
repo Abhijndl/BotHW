@@ -3780,7 +3780,7 @@
     "fc_listed_at": "2026-12-11T15:15:00",
     "fc_api_seen_at": "2026-12-11T15:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-17T12:59:02",
@@ -4642,9 +4642,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T18:00:00",
-    "fc_api_seen_at": "2026-12-11T15:00:00",
+    "fc_api_seen_at": "2026-12-11T15:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23345759",
     "fc_phantom": "2026-12-07T07:43:15",
@@ -10735,7 +10735,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-11T15:14:00",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14840,16 +14839,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797002406
+        "ok": 1797002647
       },
       "fc_www": {
-        "ok": 1797002469
+        "ok": 1797002760
       },
       "fc_cart": {
-        "ok": 1797002471
+        "ok": 1797002761
       },
       "kd": {
-        "ok": 1797002470
+        "ok": 1797002753
       }
     },
     "sent": [
@@ -15764,7 +15763,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-11T15:14:00",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -22680,7 +22678,7 @@
   "fc_24768902": {
     "stock": "in_stock",
     "name": "Hot Wheels Deora Tooned Die Cast Free Wheel Toy Car - Maroon",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-deora-tooned-die-cast-free-wheel-toy-car-maroon/24768902/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -28017,7 +28015,7 @@
     "fc_listed_at": "2026-12-11T15:15:00",
     "fc_api_seen_at": "2026-12-11T15:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23942357",
     "fc_phantom": "2026-12-07T17:34:09",
@@ -29933,12 +29931,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-11T15:00:00",
+    "fc_api_seen_at": "2026-12-11T15:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-11T15:13:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
