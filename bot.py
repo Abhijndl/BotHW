@@ -208,6 +208,7 @@ FirstCry's product page confirmed them, 24 h otherwise.
 
 import os
 import re
+import sys
 import json
 import html
 import time
@@ -313,6 +314,10 @@ FC_CATALOGUE_EVERY = float(os.getenv("FC_CATALOGUE_EVERY", "120"))
 # Each store is checked when it is due, whatever triggered the run, so one
 # every-minute trigger covers everything. Seconds between checks; -1 = never.
 _ON_GITHUB = os.getenv("GITHUB_ACTIONS", "").lower() == "true"
+# v18.11: a run stuck this long prints every thread's stack, saves and exits 0 (10 Dec: 6 runs hit the 10 min timeout, state lost)
+HANG_EXIT_S = float(os.getenv("HANG_EXIT_S", "") or (RUN_SECONDS + RUN_EXTEND_S + 120 if RUN_SECONDS > 0 else 0))
+# v18.11: a 🎯 car FirstCry puts on sale under an old id is learnt silently; "shadow" logs it, "on" alerts it as NEW
+FC_ABSORB_NEW = os.getenv("FC_ABSORB_NEW", "shadow").strip().lower()
 MG_WATCH = os.getenv("MG_WATCH", "true").lower() == "true"
 # v17.7: Karz & Dolls' busiest shelves (KD_FAST_URLS) are read this often, in
 # every pass; the full set of shelves stays at KD_EVERY_S. 0 = off.
@@ -5934,6 +5939,21 @@ def _fc_was_gone(prev: dict, d: dict) -> bool:
     return prev.get("fc_cart") != "y"
 
 
+def _absorb_worth(d: dict, seen: dict) -> bool:
+    """v18.11: an absorbed 🎯 car on sale — shadow-logged, or (FC_ABSORB_NEW=on) left to alert as NEW."""
+    if FC_ABSORB_NEW not in ("on", "shadow") or d.get("source") != "firstcry":
+        return False
+    if d.get("stock") != "in_stock" or not _is_flagged(d):
+        return False
+    if FC_ABSORB_NEW == "on":
+        return True
+    print(f"  [ABSORB-SHADOW] {d['name'][:60]}: on sale under an old id, would alert as NEW")
+    sh = seen.setdefault("_meta", {}).setdefault("absorb_shadow", [])
+    sh.append({"t": time.strftime("%Y-%m-%dT%H:%M:%S"), "id": d["id"], "n": d.get("fc_cart_n")})
+    del sh[:-50]
+    return False
+
+
 def compute_changes(current: dict, seen: dict) -> dict:
     """Diff current observations against permanent memory.
 
@@ -7015,6 +7035,8 @@ def _process(seen: dict, products: list, store: str, quiet: bool) -> int:
     # the same colour set) start being tracked silently — they aren't new.
     for pid, d in current.items():
         if d.get("fc_absorb") and pid not in seen:
+            if _absorb_worth(d, seen):
+                continue
             seen[pid] = {"alerted_new": True}
 
     changes = compute_changes(current, seen)
@@ -7260,6 +7282,9 @@ def daily_check(seen: dict, now: float | None = None) -> str:
     big = [b for b in meta.get("big_shadow") or [] if isinstance(b, dict) and _utc(b.get("t", "")) >= since]
     if big and not FC_BIG_ON:
         lines.append(f"🔎 {len(big)} big 🎯 batch(es) held back by the alert cap/cooldown (FC_BIG_ON would have alerted)")
+    ab = [b for b in meta.get("absorb_shadow") or [] if isinstance(b, dict) and _utc(b.get("t", "")) >= since]
+    if ab and FC_ABSORB_NEW != "on":
+        lines.append(f"🔎 {len(ab)} 🎯 car(s) went on sale under an old id and were learnt silently (FC_ABSORB_NEW=on would alert)")
     bad = [n for n, r in (meta.get("health") or {}).items() if isinstance(r, dict) and r.get("warned")]
     lines.append("⚠️ Can't read: " + ", ".join(_health_name(n) for n in bad) if bad else "Stores: all readable")
     return "\n".join(lines)
@@ -7282,9 +7307,38 @@ def daily_check_due(seen: dict) -> None:
     tg(daily_check(seen))
 
 
+def _hang_guard(seen: dict, limit: float, exit_fn=None) -> threading.Thread:
+    """v18.11: past `limit` s, print where every thread is, save what we have and exit 0."""
+    def run():
+        time.sleep(limit)
+        print(f"\n[!] run stuck after {limit:.0f}s — saving and stopping; threads:", flush=True)
+        try:
+            import faulthandler
+            faulthandler.dump_traceback(file=sys.stdout, all_threads=True)
+        except Exception:
+            print(traceback.format_exc())
+        for _ in range(3):
+            try:
+                _save_seen_file(seen)
+                break
+            except Exception:
+                time.sleep(0.2)
+        try:
+            _fc_cartlog_save()
+        except Exception:
+            pass
+        sys.stdout.flush()
+        (exit_fn or os._exit)(0)
+    th = threading.Thread(target=run, name="hang-guard", daemon=True)
+    th.start()
+    return th
+
+
 def main():
     t_run = time.time()
     seen = load_seen()
+    if HANG_EXIT_S > 0:
+        _hang_guard(seen, HANG_EXIT_S)
     first_run = (len(seen) == 0)
     _fc_fresh_load(seen)
     if FC_COUPON:                       # coupon check off the alert path

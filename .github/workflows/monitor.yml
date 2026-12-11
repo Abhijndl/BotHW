@@ -150,6 +150,8 @@ jobs:
           MUTE_DAYS: "30"
           # v18.6: FirstCry coupon to copy from under alerts (checked each run; hidden if refused)
           FC_COUPON: "BUYNOW"
+          # v18.11: 🎯 cars put on sale under an old id (10 Dec: Majorette Chiron, Countach, CLE53): "shadow" logs, "on" alerts as NEW
+          FC_ABSORB_NEW: "shadow"
           # v18.8: alert and ring again when a car alerted while its page said 0 really goes on sale
           ALERT_OPENED: "true"
           # v18.9: cars waiting to open checked every pass through the Favourites stock lookup
@@ -253,7 +255,7 @@ jobs:
           SRC_WORKERS: "6"
           FC_WORKERS: "10"
           HM_WORKERS: "8"
-        run: python bot.py
+        run: python -u bot.py   # -u: lines show live, and a stuck run still shows where it stuck
 
       - name: Save state
         run: |
