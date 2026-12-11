@@ -14114,7 +14114,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14840,16 +14840,17 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1796972042
+        "ok": 1796972068
       },
       "fc_www": {
-        "ok": 1796972050
+        "ok": 1796972094
       },
       "fc_cart": {
-        "ok": 1796972051
+        "ok": 1796972096
       },
       "kd": {
-        "ok": 1796972049
+        "ok": 1796972049,
+        "since": 1796972049
       }
     },
     "sent": [
@@ -15416,6 +15417,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-11T06:54:54",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -16962,7 +16964,7 @@
   "fc_24475737": {
     "stock": "in_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -17116,7 +17118,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -17265,7 +17267,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹165",
+    "price": "₹161",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -27273,6 +27275,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-11T06:54:54",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29820,7 +29823,6 @@
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-02T11:01:02",
     "fc_lst_seen": "2026-12-02T12:00:00",
     "last_ring": "2026-12-02T11:00:21",
@@ -31629,7 +31631,6 @@
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-29T06:09:25",
     "fc_lst_seen": "2026-11-29T09:15:00",
     "last_ring": "2026-11-29T02:52:24",
