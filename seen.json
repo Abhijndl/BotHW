@@ -10735,6 +10735,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-11T15:01:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14839,16 +14840,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797001208
+        "ok": 1797001562
       },
       "fc_www": {
-        "ok": 1797001274
+        "ok": 1797001570
       },
       "fc_cart": {
-        "ok": 1797001275
+        "ok": 1797001571
       },
       "kd": {
-        "ok": 1797001256
+        "ok": 1797001566
       }
     },
     "sent": [
@@ -15381,7 +15382,6 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-11T14:51:53",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15763,6 +15763,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-11T15:01:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -17230,7 +17231,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -27239,6 +27240,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-11T15:03:29",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28014,7 +28016,7 @@
     "fc_listed_at": "2026-12-11T15:00:00",
     "fc_api_seen_at": "2026-12-11T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23942357",
     "fc_phantom": "2026-12-07T17:34:09",
