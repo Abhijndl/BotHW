@@ -1,8 +1,31 @@
-[07:53:18 IST] [urllib] https://acordell.com/wp-json/wc/store/v1/products?per_page=100&page=1&search=partial 403 hcdn {'x-frame-options': 'SAMEORIGIN', 'Server': 'hcdn', 'x-hcdn-request-id': '8e06503fb75bfcc2fb8bd92de768a665-phx-edge12'} b'<!DOCTYPE html>\n<html>\n<head>\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n    <meta http-equiv="X-UA-Compatible" content="IE=edge">\n    <meta http-equiv="Content-Type" content="text/html; charset=windows-1252">\n    <title>Bot Verification</title>\n    <s'
-[07:53:21 IST] [urllib] https://acordell.com/shop/ 403 hcdn {'x-frame-options': 'SAMEORIGIN', 'Server': 'hcdn', 'x-hcdn-request-id': '0aa5bb198338c75f4a22ef52d7bb519b-phx-edge11'} b'<!DOCTYPE html>\n<html>\n<head>\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n    <meta http-equiv="X-UA-Compatible" content="IE=edge">\n    <meta http-equiv="Content-Type" content="text/html; charset=windows-1252">\n    <title>Bot Verification</title>\n    <s'
-[07:53:30 IST] [urllib] https://acordell.com/ 403 hcdn {'x-frame-options': 'SAMEORIGIN', 'Server': 'hcdn', 'x-hcdn-request-id': '5a03aecfbfb1f76d3f9e01ca73eaa733-phx-edge13'} b'<!DOCTYPE html>\n<html>\n<head>\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n    <meta http-equiv="X-UA-Compatible" content="IE=edge">\n    <meta http-equiv="Content-Type" content="text/html; charset=windows-1252">\n    <title>Bot Verification</title>\n    <s'
-[07:53:30 IST] [urllib] https://acordell.com/robots.txt 200 hcdn b'User-agent: *\r\nDisallow: /wp-content/uploads/wc-logs/\r\nDisallow: /wp-content/uploads/woocommerce_transient_files/\r\nDisallow: /wp-content/uploads/woocommerce_uploads/\r\nDisallow: /*?add-to-cart=\r\nDisall'
-[07:53:40 IST] [cffi] https://acordell.com/wp-json/wc/store/v1/products?per_page=100&page=1&search=partial 403 hcdn {'x-frame-options': 'SAMEORIGIN', 'x-hcdn-request-id': 'ed86bec0fe06c6140a1437e5423021b9-phx-edge12'} <!DOCTYPE html> <html> <head>     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">     <meta http-equiv="X-UA-Compatible" content="IE=edge">     <meta http-equiv=
-[07:53:50 IST] [cffi] https://acordell.com/shop/ 403 hcdn {'x-frame-options': 'SAMEORIGIN', 'x-hcdn-request-id': '90f2b12e6f7d585f3c74d5d257452d78-phx-edge12'} <!DOCTYPE html> <html> <head>     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">     <meta http-equiv="X-UA-Compatible" content="IE=edge">     <meta http-equiv=
-[07:53:50 IST] [cffi] https://acordell.com/ 403 hcdn {'x-hcdn-request-id': '3cf218f0c2a71c4517f2203d5d75d115-phx-edge12'} <!DOCTYPE html> <html style="height:100%"> <head> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /> <title> 403 Forbidden </title><style>@media (prefers-color-s
-[07:53:50 IST] [cffi] https://acordell.com/robots.txt 403 hcdn {'x-hcdn-request-id': 'ff3c4c3b1a77a48eca73342cae2b0617-phx-edge12'} <!DOCTYPE html> <html style="height:100%"> <head> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /> <title> 403 Forbidden </title><style>@media (prefers-color-s
+[13:13:28 IST] [Porsche911GT3RS cart 248001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:29 IST] [Porsche911GT3RS cart 110001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:30 IST] [Porsche911GT3RS cart 400001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:31 IST] [Porsche911GT3RS cart 560001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:31 IST] [Porsche911GT3RS cart 411001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:32 IST] [Porsche911GT3RS cart 700001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:33 IST] [Porsche911GT3RS page] http 200 CS=0
+[13:13:34 IST] [McLarenF1 cart 248001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:35 IST] [McLarenF1 cart 110001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:36 IST] [McLarenF1 cart 400001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:37 IST] [McLarenF1 cart 560001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:38 IST] [McLarenF1 cart 411001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:39 IST] [McLarenF1 cart 700001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:13:39 IST] [McLarenF1 page] http 200 CS=6
+[13:13:40 IST] [Favourites] [('25045656', '673', '8'), ('25045642', '44', '8')]
+[13:14:01 IST] [Porsche911GT3RS cart 248001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:01 IST] [Porsche911GT3RS cart 110001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:02 IST] [Porsche911GT3RS cart 400001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:03 IST] [Porsche911GT3RS cart 560001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:04 IST] [Porsche911GT3RS cart 411001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:05 IST] [Porsche911GT3RS cart 700001] (673, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:06 IST] [Porsche911GT3RS page] http 200 CS=0
+[13:14:07 IST] [McLarenF1 cart 248001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:08 IST] [McLarenF1 cart 110001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:09 IST] [McLarenF1 cart 400001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:09 IST] [McLarenF1 cart 560001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:10 IST] [McLarenF1 cart 411001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:11 IST] [McLarenF1 cart 700001] (44, 0, '0', '12-15', '2026-12-26', 10)
+[13:14:12 IST] [McLarenF1 page] http 200 CS=6
+[13:14:12 IST] [Favourites] [('25045656', '673', '8'), ('25045642', '44', '8')]
+[13:14:32 IST] done
