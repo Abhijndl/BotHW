@@ -1,32 +1,28 @@
 #!/usr/bin/env python3
-"""Probe #112: Sovereign Scents - which products are partials, and which API filter returns them?"""
-import json, time
+"""Probe: Acordell 403 since 10 Dec 23:56 UTC - who is blocking, and does a browser-like client get through?"""
+import time, urllib.request, json
 from curl_cffi import requests as cr
-
-S = cr.Session(impersonate="chrome124")
-B = "https://www.sovereignscents.in"
-
 
 def log(*a):
     print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
 
-
-allp, page = [], 1
-while page <= 20:
-    d = S.get(f"{B}/api/products?limit=1000&page={page}", timeout=30).json()
-    allp += d.get("products") or []
-    log("page", page, len(d.get("products") or []), d.get("pagination"))
-    if not (d.get("pagination") or {}).get("hasMore"):
-        break
-    page += 1
-parts = [p for p in allp if p.get("isPartial")]
-log("all", len(allp), "isPartial", len(parts), "isPartial+inStock", sum(1 for p in parts if p.get("inStock")))
-for p in parts[:8]:
-    log("  ", p.get("name"), p.get("brand"), p.get("inStock"), p.get("manuallyDisabled"), p.get("category"), p.get("sizes"))
-for q in ("partials=only", "partials=true", "isPartial=true", "partial=true", "collection=partials", "type=partials", "partials=1"):
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+URLS = ["https://acordell.com/wp-json/wc/store/v1/products?per_page=100&page=1&search=partial",
+        "https://acordell.com/shop/", "https://acordell.com/", "https://acordell.com/robots.txt"]
+for u in URLS:
     try:
-        d = S.get(f"{B}/api/products?{q}&limit=1000&page=1", timeout=30).json()
-        ps = d.get("products") or []
-        log("[Q]", q, len(ps), "partial", sum(1 for p in ps if p.get("isPartial")))
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "application/json,text/html"}), timeout=20)
+        log("[urllib]", u, r.status, r.headers.get("server"), r.read(200)[:200])
+    except urllib.error.HTTPError as e:
+        log("[urllib]", u, e.code, dict(e.headers).get("Server") or dict(e.headers).get("server"), {k: v for k, v in e.headers.items() if k.lower().startswith(("cf-", "x-", "server"))}, e.read(300)[:300])
     except Exception as e:
-        log("[Q]", q, "err", e)
+        log("[urllib]", u, type(e).__name__, e)
+S = cr.Session(impersonate="chrome124")
+for u in URLS:
+    try:
+        r = S.get(u, timeout=25)
+        log("[cffi]", u, r.status_code, r.headers.get("server"), {k: v for k, v in r.headers.items() if k.lower().startswith(("cf-", "x-"))}, r.text[:200].replace("\n", " "))
+        if r.status_code == 200 and "wc/store" in u:
+            d = r.json(); log("   products", len(d), [p.get("name") for p in d[:5]])
+    except Exception as e:
+        log("[cffi]", u, type(e).__name__, e)
