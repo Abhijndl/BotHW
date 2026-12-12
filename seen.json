@@ -7040,18 +7040,18 @@
     ]
   },
   "kd_PzNbBorNbQ": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "HOT WHEELS PREMIUM MOONEYES 2026 DIORAMA BOX SET 952H",
     "price": "₹2399",
     "source": "karzdolls",
     "url": "https://www.karzanddolls.com/details/hot-wheels-premium-mooneyes-2026-diorama-box-set-952h?pid=PzNbBorNbQ",
     "first_seen": "2026-09-01T13:58:45",
-    "last_seen": "2026-12-12T18:30:00",
+    "last_seen": "2026-12-12T19:00:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-09T08:15:10",
+    "last_restock_alert": "2026-12-12T19:05:03",
     "last_price_alert": "",
     "alert_log": [
-      "2026-12-09T08:15:10"
+      "2026-12-12T19:05:03"
     ]
   },
   "kd_ykL04a6LRZ": {
@@ -14843,24 +14843,19 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797102008
+        "ok": 1797102375
       },
       "fc_www": {
-        "ok": 1797102099
+        "ok": 1797102391
       },
       "fc_cart": {
-        "ok": 1797102100
+        "ok": 1797102392
       },
       "kd": {
-        "ok": 1797102100
+        "ok": 1797102383
       }
     },
     "sent": [
-      1796924567,
-      1796924677,
-      1796925137,
-      1796928725,
-      1796929250,
       1796953955,
       1796961353,
       1796967883,
@@ -14883,7 +14878,8 @@
       1797089905,
       1797093398,
       1797095155,
-      1797097110
+      1797097110,
+      1797102306
     ],
     "digest_on": "2026-12-12",
     "big_shadow": [
@@ -15291,7 +15287,6 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-12T18:54:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -27151,7 +27146,6 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-12T18:54:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27592,7 +27586,7 @@
     "fc_listed_at": "2026-12-12T19:00:00",
     "fc_api_seen_at": "2026-12-12T19:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23934590",
     "fc_phantom": "2026-12-12T17:39:24",
@@ -29851,6 +29845,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-12T19:04:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30527,7 +30522,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-12T18:45:00"
+    "fc_pgin": "2026-12-12T19:00:00"
   },
   "fc_25052396": {
     "stock": "out_of_stock",
@@ -30675,7 +30670,7 @@
     "fc_listed_at": "2026-12-12T19:00:00",
     "fc_api_seen_at": "2026-12-12T19:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-12T17:21:11",
@@ -31245,7 +31240,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-12T18:45:00"
+    "fc_pgin": "2026-12-12T19:00:00"
   },
   "fc_25045663": {
     "stock": "in_stock",
@@ -31274,7 +31269,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-12T18:45:00"
+    "fc_pgin": "2026-12-12T19:00:00"
   },
   "fc_25045658": {
     "stock": "out_of_stock",
@@ -31290,9 +31285,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-12T11:30:00",
-    "fc_api_seen_at": "2026-12-12T18:45:00",
+    "fc_api_seen_at": "2026-12-12T19:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-10T12:38:23",
@@ -31322,9 +31317,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T10:15:00",
-    "fc_api_seen_at": "2026-12-12T18:45:00",
+    "fc_api_seen_at": "2026-12-12T19:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-10T16:46:41",
@@ -31413,9 +31408,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-12T10:30:00",
-    "fc_api_seen_at": "2026-12-12T18:45:00",
+    "fc_api_seen_at": "2026-12-12T19:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-10T12:00:46",
@@ -31478,9 +31473,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-11T07:30:00",
-    "fc_api_seen_at": "2026-12-12T18:45:00",
+    "fc_api_seen_at": "2026-12-12T19:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-03T07:05:05",
