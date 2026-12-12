@@ -127,7 +127,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -135,7 +135,7 @@
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T17:21:16",
-    "fc_pgin": "2026-12-12T11:30:00"
+    "fc_pgin": "2026-12-12T12:00:00"
   },
   "fc_21940376": {
     "stock": "in_stock",
@@ -4642,7 +4642,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T18:00:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4656,7 +4656,7 @@
     "alert_log": [
       "2026-12-07T07:43:02"
     ],
-    "fc_pgin": "2026-12-12T11:30:00"
+    "fc_pgin": "2026-12-12T12:00:00"
   },
   "fc_23973356": {
     "stock": "out_of_stock",
@@ -4817,7 +4817,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T18:45:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4828,7 +4828,7 @@
     "fc_lst_on": "2026-12-03T18:05:33",
     "fc_lst_seen": "2026-12-03T18:45:00",
     "fc_gone": "2026-11-23T22:40:50",
-    "fc_pgin": "2026-12-12T11:30:00"
+    "fc_pgin": "2026-12-12T12:00:00"
   },
   "fc_24007870": {
     "stock": "out_of_stock",
@@ -11810,7 +11810,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11824,7 +11824,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-12T11:30:00"
+    "fc_pgin": "2026-12-12T12:00:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -12993,7 +12993,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -13010,7 +13010,7 @@
       "2026-12-10T09:44:13",
       "2026-12-10T16:12:43"
     ],
-    "fc_pgin": "2026-12-12T11:30:00"
+    "fc_pgin": "2026-12-12T12:00:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -13764,7 +13764,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-07T16:30:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -13775,7 +13775,7 @@
     "fc_lst_on": "2026-12-07T15:26:47",
     "fc_lst_seen": "2026-12-07T16:30:00",
     "fc_gone": "2026-11-23T22:40:50",
-    "fc_pgin": "2026-12-12T11:30:00"
+    "fc_pgin": "2026-12-12T12:00:00"
   },
   "fc_2232875": {
     "stock": "in_stock",
@@ -14840,16 +14840,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797077286
+        "ok": 1797077530
       },
       "fc_www": {
-        "ok": 1797077333
+        "ok": 1797077630
       },
       "fc_cart": {
-        "ok": 1797077335
+        "ok": 1797077631
       },
       "kd": {
-        "ok": 1797077335
+        "ok": 1797077632
       }
     },
     "sent": [
@@ -16339,7 +16339,7 @@
   "fc_24525301": {
     "stock": "in_stock",
     "name": "Hot Wheels Semi Twin Mill Die Cast Toy Truck - Blue/Grey",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-semi-twin-mill-die-cast-toy-truck-blue-grey/24525301/product-detail",
     "first_seen": "2026-09-19T03:26:05",
@@ -16366,7 +16366,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -28995,7 +28995,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-12T11:30:00",
+    "fc_api_seen_at": "2026-12-12T12:00:00",
     "fc_trusted": true,
     "fc_live": "sold out",
     "fc_lst": "out",
