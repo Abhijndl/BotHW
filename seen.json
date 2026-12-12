@@ -10735,7 +10735,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-12T09:56:53",
+    "fc_off": "2026-12-12T10:08:38",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14840,16 +14840,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797069848
+        "ok": 1797070205
       },
       "fc_www": {
-        "ok": 1797069933
+        "ok": 1797070247
       },
       "fc_cart": {
-        "ok": 1797069935
+        "ok": 1797070248
       },
       "kd": {
-        "ok": 1797069935
+        "ok": 1797070248
       }
     },
     "sent": [
@@ -15311,6 +15311,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-12T10:06:18",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -15692,7 +15693,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-12T09:56:53",
+    "fc_off": "2026-12-12T10:08:38",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16375,7 +16376,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -27170,6 +27171,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-12T10:06:18",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -30810,7 +30812,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-12T05:30:00",
+    "fc_listed_at": "2026-12-12T10:00:00",
     "fc_api_seen_at": "2026-12-12T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
@@ -31428,7 +31430,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-12T05:30:00",
+    "fc_listed_at": "2026-12-12T10:00:00",
     "fc_api_seen_at": "2026-12-12T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
@@ -32719,7 +32721,7 @@
     "fc_listed_at": "2026-12-12T10:00:00",
     "fc_api_seen_at": "2026-12-12T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22005521",
     "fc_cart": "n",
