@@ -1,31 +1,12 @@
-[13:13:28 IST] [Porsche911GT3RS cart 248001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:29 IST] [Porsche911GT3RS cart 110001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:30 IST] [Porsche911GT3RS cart 400001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:31 IST] [Porsche911GT3RS cart 560001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:31 IST] [Porsche911GT3RS cart 411001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:32 IST] [Porsche911GT3RS cart 700001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:33 IST] [Porsche911GT3RS page] http 200 CS=0
-[13:13:34 IST] [McLarenF1 cart 248001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:35 IST] [McLarenF1 cart 110001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:36 IST] [McLarenF1 cart 400001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:37 IST] [McLarenF1 cart 560001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:38 IST] [McLarenF1 cart 411001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:39 IST] [McLarenF1 cart 700001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:13:39 IST] [McLarenF1 page] http 200 CS=6
-[13:13:40 IST] [Favourites] [('25045656', '673', '8'), ('25045642', '44', '8')]
-[13:14:01 IST] [Porsche911GT3RS cart 248001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:01 IST] [Porsche911GT3RS cart 110001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:02 IST] [Porsche911GT3RS cart 400001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:03 IST] [Porsche911GT3RS cart 560001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:04 IST] [Porsche911GT3RS cart 411001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:05 IST] [Porsche911GT3RS cart 700001] (673, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:06 IST] [Porsche911GT3RS page] http 200 CS=0
-[13:14:07 IST] [McLarenF1 cart 248001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:08 IST] [McLarenF1 cart 110001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:09 IST] [McLarenF1 cart 400001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:09 IST] [McLarenF1 cart 560001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:10 IST] [McLarenF1 cart 411001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:11 IST] [McLarenF1 cart 700001] (44, 0, '0', '12-15', '2026-12-26', 10)
-[13:14:12 IST] [McLarenF1 page] http 200 CS=6
-[13:14:12 IST] [Favourites] [('25045656', '673', '8'), ('25045642', '44', '8')]
-[13:14:32 IST] done
+[07:52:10 IST] dns acordell.com ['145.223.124.198', '147.79.72.25', '2a02:4780:4a:85ae:13ed:6967:7ad0:668b', '2a02:4780:4d:cf8e:af41:32a8:172e:b0bb']
+[07:52:10 IST] dns www.acordell.com ['145.223.124.210', '2a02:4780:4a:199f:6de2:ed3c:52f5:59d9', '2a02:4780:4c:e4cb:396b:5b76:c5e1:d4f8', '88.223.87.161']
+[07:52:10 IST] dns acordell.in FAIL gaierror(-2, 'Name or service not known')
+[07:52:10 IST] dns www.acordell.in FAIL gaierror(-2, 'Name or service not known')
+[07:52:11 IST] get https://acordell.com/wp-json/wc/store/v1/products?per_page=5&search=decant HTTP 403 hcdn
+[07:52:11 IST] get https://www.acordell.com/wp-json/wc/store/v1/products?per_page=5&search=decant HTTP 403 hcdn
+[07:52:11 IST] get https://acordell.com/ HTTP 403 hcdn
+[07:52:11 IST] get http://acordell.com/ HTTP 403 hcdn
+[07:52:11 IST] get https://www.acordell.com/ HTTP 403 hcdn
+[07:52:11 IST] get https://acordell.in/ FAIL URLError(gaierror(-2, 'Name or service not known'))
+[07:52:11 IST] get https://www.acordell.in/ FAIL URLError(gaierror(-2, 'Name or service not known'))
+[07:52:11 IST] done
