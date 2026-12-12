@@ -6333,6 +6333,7 @@
     "fc_gid": "24246598",
     "fc_phantom": "2026-12-10T05:01:41",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-10T04:45:42",
     "fc_lst_seen": "2026-12-10T05:30:00",
     "fc_gone": "2026-12-10T04:19:27",
@@ -10735,7 +10736,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-12T11:13:59",
+    "fc_off": "2026-12-12T11:26:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -13271,7 +13272,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14840,16 +14841,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797074521
+        "ok": 1797074766
       },
       "fc_www": {
-        "ok": 1797074578
+        "ok": 1797074872
       },
       "fc_cart": {
-        "ok": 1797074579
+        "ok": 1797074873
       },
       "kd": {
-        "ok": 1797074579
+        "ok": 1797074873
       }
     },
     "sent": [
@@ -15693,7 +15694,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-12T11:13:59",
+    "fc_off": "2026-12-12T11:26:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
