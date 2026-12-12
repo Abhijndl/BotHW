@@ -1,12 +1,7 @@
-[07:52:10 IST] dns acordell.com ['145.223.124.198', '147.79.72.25', '2a02:4780:4a:85ae:13ed:6967:7ad0:668b', '2a02:4780:4d:cf8e:af41:32a8:172e:b0bb']
-[07:52:10 IST] dns www.acordell.com ['145.223.124.210', '2a02:4780:4a:199f:6de2:ed3c:52f5:59d9', '2a02:4780:4c:e4cb:396b:5b76:c5e1:d4f8', '88.223.87.161']
-[07:52:10 IST] dns acordell.in FAIL gaierror(-2, 'Name or service not known')
-[07:52:10 IST] dns www.acordell.in FAIL gaierror(-2, 'Name or service not known')
-[07:52:11 IST] get https://acordell.com/wp-json/wc/store/v1/products?per_page=5&search=decant HTTP 403 hcdn
-[07:52:11 IST] get https://www.acordell.com/wp-json/wc/store/v1/products?per_page=5&search=decant HTTP 403 hcdn
-[07:52:11 IST] get https://acordell.com/ HTTP 403 hcdn
-[07:52:11 IST] get http://acordell.com/ HTTP 403 hcdn
-[07:52:11 IST] get https://www.acordell.com/ HTTP 403 hcdn
-[07:52:11 IST] get https://acordell.in/ FAIL URLError(gaierror(-2, 'Name or service not known'))
-[07:52:11 IST] get https://www.acordell.in/ FAIL URLError(gaierror(-2, 'Name or service not known'))
-[07:52:11 IST] done
+[07:55:06 IST] bot get 403 
+[07:55:06 IST] bot get 403 
+[07:55:06 IST] cffi chrome124 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
+[07:55:06 IST] cffi shop chrome124 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
+[07:55:06 IST] cffi safari17_0 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
+[07:55:06 IST] cffi shop safari17_0 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
+[07:55:06 IST] done
