@@ -4642,7 +4642,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T18:00:00",
-    "fc_api_seen_at": "2026-12-12T14:30:00",
+    "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4656,7 +4656,7 @@
     "alert_log": [
       "2026-12-07T07:43:02"
     ],
-    "fc_pgin": "2026-12-12T14:30:00"
+    "fc_pgin": "2026-12-12T14:45:00"
   },
   "fc_23973356": {
     "stock": "out_of_stock",
@@ -4817,7 +4817,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T18:45:00",
-    "fc_api_seen_at": "2026-12-12T14:30:00",
+    "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4828,7 +4828,7 @@
     "fc_lst_on": "2026-12-03T18:05:33",
     "fc_lst_seen": "2026-12-03T18:45:00",
     "fc_gone": "2026-11-23T22:40:50",
-    "fc_pgin": "2026-12-12T14:30:00"
+    "fc_pgin": "2026-12-12T14:45:00"
   },
   "fc_24007870": {
     "stock": "out_of_stock",
@@ -13767,7 +13767,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-07T16:30:00",
-    "fc_api_seen_at": "2026-12-12T14:30:00",
+    "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -13778,7 +13778,7 @@
     "fc_lst_on": "2026-12-07T15:26:47",
     "fc_lst_seen": "2026-12-07T16:30:00",
     "fc_gone": "2026-11-23T22:40:50",
-    "fc_pgin": "2026-12-12T14:30:00"
+    "fc_pgin": "2026-12-12T14:45:00"
   },
   "fc_2232875": {
     "stock": "in_stock",
@@ -14694,7 +14694,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14843,16 +14843,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797087002
+        "ok": 1797087262
       },
       "fc_www": {
-        "ok": 1797087043
+        "ok": 1797087330
       },
       "fc_cart": {
-        "ok": 1797087044
+        "ok": 1797087331
       },
       "kd": {
-        "ok": 1797087044
+        "ok": 1797087322
       }
     },
     "sent": [
@@ -15305,6 +15305,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-12T14:54:17",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T04:45:17",
@@ -16342,7 +16343,7 @@
   "fc_24525301": {
     "stock": "in_stock",
     "name": "Hot Wheels Semi Twin Mill Die Cast Toy Truck - Blue/Grey",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-semi-twin-mill-die-cast-toy-truck-blue-grey/24525301/product-detail",
     "first_seen": "2026-09-19T03:26:05",
@@ -16369,7 +16370,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -27164,6 +27165,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-12T14:54:17",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29710,7 +29712,7 @@
     "fc_listed_at": "2026-12-12T14:45:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -29769,7 +29771,7 @@
     "fc_listed_at": "2026-11-19T13:45:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -29856,7 +29858,7 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-12T14:30:00",
+    "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
@@ -30672,9 +30674,9 @@
     "fc_open_at": "2026-12-09T08:58:47"
   },
   "fc_25052627": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Pagani Zonda Cinque Die cast car (HW Euro series) #42/250 - Lime Green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-pagani-zonda-cinque-die-cast-car-hw-euro-series-42-250-lime-green/25052627/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -30687,15 +30689,16 @@
     "fc_listed_at": "2026-12-12T14:45:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T17:06:31",
     "fc_new_pending": "2026-11-24T04:00:52",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T17:30:43",
     "fc_lst_seen": "2026-12-12T14:45:00",
+    "fc_gone": "2026-12-12T14:53:00",
     "alert_log": [
       "2026-12-08T17:06:17"
     ],
@@ -30807,7 +30810,7 @@
     "fc_listed_at": "2026-12-12T11:30:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T13:18:24",
@@ -30933,7 +30936,7 @@
     "fc_listed_at": "2026-12-12T14:15:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -31456,7 +31459,7 @@
     "fc_listed_at": "2026-12-11T05:30:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-10T15:52:45",
@@ -31522,7 +31525,7 @@
     "fc_listed_at": "2026-12-12T14:45:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -32448,7 +32451,7 @@
     "fc_listed_at": "2026-12-12T14:45:00",
     "fc_api_seen_at": "2026-12-12T14:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-06T08:38:44",
