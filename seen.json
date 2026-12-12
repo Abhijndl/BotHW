@@ -3780,7 +3780,7 @@
     "fc_listed_at": "2026-12-12T16:45:00",
     "fc_api_seen_at": "2026-12-12T16:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-17T12:59:02",
@@ -4642,9 +4642,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-03T18:00:00",
-    "fc_api_seen_at": "2026-12-12T16:30:00",
+    "fc_api_seen_at": "2026-12-12T16:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "23345759",
     "fc_phantom": "2026-12-07T07:43:15",
@@ -5209,11 +5209,11 @@
     "fc_listed_at": "2026-12-12T16:45:00",
     "fc_api_seen_at": "2026-12-12T16:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-04T10:42:25",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T17:39:41",
     "fc_lst_seen": "2026-12-12T16:45:00",
@@ -10738,7 +10738,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-12T16:41:04",
+    "fc_off": "2026-12-12T16:53:10",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14843,16 +14843,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797094205
+        "ok": 1797094563
       },
       "fc_www": {
-        "ok": 1797094310
+        "ok": 1797094604
       },
       "fc_cart": {
-        "ok": 1797094312
+        "ok": 1797094605
       },
       "kd": {
-        "ok": 1797094312
+        "ok": 1797094605
       }
     },
     "sent": [
@@ -15678,7 +15678,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-12T16:41:04",
+    "fc_off": "2026-12-12T16:53:10",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -29849,12 +29849,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-12T16:30:00",
+    "fc_api_seen_at": "2026-12-12T16:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-12T16:40:44",
+    "fc_off": "2026-12-12T16:55:45",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30881,9 +30881,9 @@
     "fc_pgin": "2026-12-12T16:45:00"
   },
   "fc_25045466": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Mercedes-Benz CLA HW (HW EURO ) Die cast car Orange",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mercedes-benz-cla-hw-hw-euro-die-cast-car-orange/25045466/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30896,14 +30896,15 @@
     "fc_listed_at": "2026-12-12T16:45:00",
     "fc_api_seen_at": "2026-12-12T16:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
-    "fc_phantom": "2026-12-12T16:45:46",
-    "fc_cart": "y",
-    "fc_svc": "0",
+    "fc_phantom": "2026-12-12T16:53:01",
+    "fc_cart": "n",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-12T16:24:09",
     "fc_lst_seen": "2026-12-12T16:45:00",
+    "fc_gone": "2026-12-12T16:53:11",
     "alert_log": [
       "2026-12-12T08:39:22",
       "2026-12-12T16:36:37"
