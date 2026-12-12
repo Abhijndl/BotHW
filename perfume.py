@@ -31,9 +31,7 @@ WHIFF_SHOP = os.getenv("WHIFF_SHOP", "https://0dzeak-1m.myshopify.com").rstrip("
 SCENTORIA = "https://www.scentoria.co.in"
 SCENTIRA = "https://www.scentira.in"
 SILLAGE = "https://www.sillageperfumes.in"
-SNIFF = "https://sniff.co.in"
 SOVEREIGN = "https://www.sovereignscents.in"
-ACORDELL = "https://acordell.com"
 FHEAVEN = "https://www.fragranceheaven.in"
 SPLASH = "https://splashfragrance.in"
 TSS = "https://thescentstories.com"
@@ -62,8 +60,6 @@ WATCHES = [
     W("scentira-partials", "Scentira", SCENTIRA, "partials", "partials", "NEW PARTIAL", 20, variants=r"\bpartial\b"),
     W("sovereign-partials", "Sovereign Scents", SOVEREIGN, "", "partials", "NEW PARTIAL", 15, kind="sovereign",
       query="partials=only", page=f"{SOVEREIGN}/shop?collection=partials"),
-    W("acordell-partials", "Acordell", ACORDELL, "", "partials & decants", "NEW PARTIAL / DECANT", 60, kind="woo",
-      search=["partial", "decant", "sample"], match=r"\b(partials?|decants?|samples?)\b", page=f"{ACORDELL}/shop/"),
     W("whiff-flash", "Whiff Culture", WHIFF, "sale", "flash sale", "NEW IN FLASH SALE", 30, notes=True, kind="next",
       live=f"{WHIFF_SHOP}/collections/flash-sale"),
     W("whiff-testers", "Whiff Culture", WHIFF, "testers", "testers", "NEW TESTER", 30, notes=True, kind="next",
@@ -74,7 +70,6 @@ WATCHES = [
     W("scentira-offers", "Scentira", SCENTIRA, "new-offers", "offers", "NEW OFFER", 30),
     W("sillage-steals", "Sillage", SILLAGE, "clearance-sale", "clearance", "NEW IN CLEARANCE", 30),
     W("sillage-sale", "Sillage", SILLAGE, "sale", "sale", "NEW IN SALE", 30),
-    W("sniff-50ml", "Sniff", SNIFF, "50ml-sale", "50ml sale", "NEW IN 50ML SALE", 30, gone=True),
     W("sillage-decants", "Sillage", SILLAGE, "decants", "decants", "NEW DECANT", 60),
     W("scentoria-minis", "Scentoria", SCENTORIA, "minis", "miniatures", "NEW MINIATURE", 60, variants=r"\bminiature\b"),
     W("fheaven-minis", "The Fragrance Heaven", FHEAVEN, "miniatures", "miniatures", "NEW MINIATURE", 60),
@@ -522,7 +517,7 @@ def link(w, p, vs):
 
 
 CHECKOUT = os.getenv("PERFUME_CHECKOUT", "true").lower() == "true"
-# codes per shop, e.g. "scentoria.co.in=CODE,sniff.co.in=CODE2"
+# codes per shop, e.g. "scentoria.co.in=CODE,www.scentira.in=CODE2"
 CODES = {k.strip().lower().removeprefix("www."): re.sub(r"[^A-Za-z0-9_-]", "", v)
          for k, _, v in (x.partition("=") for x in re.split(r"[\s,;]+", os.getenv("PERFUME_CODES", "")) if "=" in x)}
 
