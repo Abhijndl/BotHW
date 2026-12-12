@@ -14840,16 +14840,16 @@
     "tg_upd": 377047321,
     "health": {
       "mg": {
-        "ok": 1797042008
+        "ok": 1797042247
       },
       "fc_www": {
-        "ok": 1797042048
+        "ok": 1797042344
       },
       "fc_cart": {
-        "ok": 1797042049
+        "ok": 1797042345
       },
       "kd": {
-        "ok": 1797042050
+        "ok": 1797042345
       }
     },
     "sent": [
@@ -29906,12 +29906,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-12T02:00:00",
+    "fc_api_seen_at": "2026-12-12T02:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-12T02:10:50",
+    "fc_off": "2026-12-12T02:22:58",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30840,7 +30840,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-12T02:00:00"
+    "fc_pgin": "2026-12-12T02:15:00"
   },
   "fc_25045647": {
     "stock": "out_of_stock",
@@ -30856,9 +30856,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-11T16:30:00",
-    "fc_api_seen_at": "2026-12-12T02:00:00",
+    "fc_api_seen_at": "2026-12-12T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T13:18:24",
@@ -30873,10 +30873,10 @@
       "2026-12-09T04:23:03",
       "2026-12-09T13:17:56"
     ],
-    "fc_pgin": "2026-12-12T02:00:00"
+    "fc_pgin": "2026-12-12T02:15:00"
   },
   "fc_25045641": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Toyota AE86 Sprinter Trueno Die Cast Free Wheel Car - Cream",
     "price": "₹164",
     "source": "firstcry",
@@ -30891,14 +30891,15 @@
     "fc_listed_at": "2026-12-12T02:15:00",
     "fc_api_seen_at": "2026-12-12T02:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-11T21:27:36",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-11T21:30:35",
     "fc_lst_seen": "2026-12-12T02:15:00",
+    "fc_gone": "2026-12-12T02:21:34",
     "alert_log": [
       "2026-12-11T01:52:34",
       "2026-12-11T03:55:52",
@@ -30906,7 +30907,7 @@
       "2026-12-11T09:06:02",
       "2026-12-11T21:22:52"
     ],
-    "fc_pgin": "2026-12-12T02:00:00",
+    "fc_pgin": "2026-12-12T02:15:00",
     "fc_open_at": "2026-12-11T21:22:52"
   },
   "fc_25045640": {
@@ -30936,7 +30937,7 @@
     "alert_log": [
       "2026-12-08T18:22:48"
     ],
-    "fc_pgin": "2026-12-12T02:00:00"
+    "fc_pgin": "2026-12-12T02:15:00"
   },
   "fc_25045466": {
     "stock": "in_stock",
@@ -30965,7 +30966,7 @@
     "alert_log": [
       "2026-12-11T13:25:27"
     ],
-    "fc_pgin": "2026-12-12T02:00:00",
+    "fc_pgin": "2026-12-12T02:15:00",
     "fc_big_at": "2026-12-09T10:23:05"
   },
   "fc_25045161": {
@@ -30984,7 +30985,7 @@
     "fc_listed_at": "2026-12-12T02:15:00",
     "fc_api_seen_at": "2026-12-12T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -31502,9 +31503,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-11T05:30:00",
-    "fc_api_seen_at": "2026-12-12T02:00:00",
+    "fc_api_seen_at": "2026-12-12T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-10T15:52:45",
@@ -31518,7 +31519,7 @@
       "2026-12-10T11:52:21",
       "2026-12-10T15:27:21"
     ],
-    "fc_pgin": "2026-12-12T02:00:00",
+    "fc_pgin": "2026-12-12T02:15:00",
     "fc_open_at": "2026-12-10T15:27:21",
     "fc_big_at": "2026-12-10T15:29:32"
   },
