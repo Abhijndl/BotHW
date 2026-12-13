@@ -1,7 +1,15 @@
-[07:55:06 IST] bot get 403 
-[07:55:06 IST] bot get 403 
-[07:55:06 IST] cffi chrome124 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
-[07:55:06 IST] cffi shop chrome124 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
-[07:55:06 IST] cffi safari17_0 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
-[07:55:06 IST] cffi shop safari17_0 403 hcdn <html><body>Your country is not allowed to access this resource</body></html>
-[07:55:06 IST] done
+[07:54:18 IST] partials=only 200 products: 0 keys: ['success', 'products', 'pagination']
+[07:54:19 IST] (none) 200 products: 1000 keys: ['success', 'products', 'pagination']
+[07:54:19 IST]     Black EDP inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
+[07:54:19 IST]     Scandal Le Parfum Men inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
+[07:54:19 IST]     Vanilla 01 inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Middle Eastern'}
+[07:54:19 IST]     Asmira Rouge inStock True partial? {'category': 'Women', 'isPartial': False, 'type': 'Middle Eastern'}
+[07:54:21 IST] collection=partials 200 products: 1000 keys: ['success', 'products', 'pagination']
+[07:54:21 IST]     Black EDP inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
+[07:54:21 IST]     Scandal Le Parfum Men inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
+[07:54:21 IST]     Vanilla 01 inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Middle Eastern'}
+[07:54:21 IST]     Asmira Rouge inStock True partial? {'category': 'Women', 'isPartial': False, 'type': 'Middle Eastern'}
+[07:54:22 IST] category=partials 200 products: 0 keys: ['success', 'products', 'pagination']
+[07:54:22 IST] shop page 200 16373 False
+[07:54:23 IST] KND https://www.karzanddolls.com 200 478230 1.4s
+[07:54:24 IST] KND m/details/hot-wheels/mainlines 404 170613 1.0s
