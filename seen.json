@@ -127,7 +127,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-13T09:45:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -135,7 +135,7 @@
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T17:21:16",
-    "fc_pgin": "2026-12-13T09:45:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_21940376": {
     "stock": "in_stock",
@@ -4817,7 +4817,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T18:45:00",
-    "fc_api_seen_at": "2026-12-13T09:30:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4828,7 +4828,7 @@
     "fc_lst_on": "2026-12-03T18:05:33",
     "fc_lst_seen": "2026-12-03T18:45:00",
     "fc_gone": "2026-11-23T22:40:50",
-    "fc_pgin": "2026-12-13T09:30:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_24007870": {
     "stock": "out_of_stock",
@@ -11814,7 +11814,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-13T09:45:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11828,7 +11828,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-13T09:45:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -13768,7 +13768,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-07T16:30:00",
-    "fc_api_seen_at": "2026-12-13T09:30:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -13779,7 +13779,7 @@
     "fc_lst_on": "2026-12-07T15:26:47",
     "fc_lst_seen": "2026-12-07T16:30:00",
     "fc_gone": "2026-11-23T22:40:50",
-    "fc_pgin": "2026-12-13T09:30:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_2232875": {
     "stock": "in_stock",
@@ -14845,16 +14845,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797156253
+        "ok": 1797156602
       },
       "fc_www": {
-        "ok": 1797156358
+        "ok": 1797156667
       },
       "fc_cart": {
-        "ok": 1797156359
+        "ok": 1797156668
       },
       "kd": {
-        "ok": 1797156359
+        "ok": 1797156668
       }
     },
     "sent": [
@@ -15341,6 +15341,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-13T10:06:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -22766,7 +22767,7 @@
   "fc_24762186": {
     "stock": "in_stock",
     "name": "Hot Wheels Mid Mill Die Cast Free Wheel Toy Car - Black & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mid-mill-die-cast-free-wheel-toy-car-black-and-orange/24762186/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -27202,6 +27203,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-13T10:06:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27305,7 +27307,7 @@
   "fc_22063527": {
     "stock": "out_of_stock",
     "name": "Majorette Mercedes AMG SL63 Deluxe Die Cast Toy Car - White & Red",
-    "price": "₹539",
+    "price": "₹599",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-mercedes-amg-sl63-deluxe-die-cast-toy-car-white-and-red/22063527/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -29043,7 +29045,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-13T09:45:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "sold out",
     "fc_lst": "out",
@@ -30559,7 +30561,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T09:45:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_25045669": {
     "stock": "in_stock",
@@ -30604,7 +30606,7 @@
     "fc_listed_at": "2026-12-13T10:00:00",
     "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-10T15:15:03",
@@ -30665,9 +30667,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-12T17:30:00",
-    "fc_api_seen_at": "2026-12-13T09:30:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-10T11:12:55",
@@ -30682,7 +30684,7 @@
       "2026-12-09T19:34:16",
       "2026-12-10T11:12:11"
     ],
-    "fc_pgin": "2026-12-13T09:30:00",
+    "fc_pgin": "2026-12-13T10:00:00",
     "fc_open_at": "2026-12-08T17:58:21",
     "fc_big_at": "2026-12-09T05:23:29"
   },
@@ -30699,7 +30701,7 @@
     "last_price_alert": "2026-12-09T08:23:00",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T15:30:00",
-    "fc_api_seen_at": "2026-12-13T09:30:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -30715,13 +30717,13 @@
       "2026-12-08T18:22:48",
       "2026-12-09T08:58:47"
     ],
-    "fc_pgin": "2026-12-13T09:30:00",
+    "fc_pgin": "2026-12-13T10:00:00",
     "fc_open_at": "2026-12-09T08:58:47"
   },
   "fc_25052627": {
     "stock": "in_stock",
     "name": "Hot Wheels Pagani Zonda Cinque Die cast car (HW Euro series) #42/250 - Lime Green",
-    "price": "₹161",
+    "price": "₹179",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-pagani-zonda-cinque-die-cast-car-hw-euro-series-42-250-lime-green/25052627/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -30735,12 +30737,13 @@
     "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-12T17:21:11",
     "fc_new_pending": "2026-11-24T04:00:52",
+    "fc_off": "2026-12-13T10:10:43",
     "fc_cart": "y",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-13T08:06:23",
     "fc_lst_seen": "2026-12-13T10:00:00",
     "alert_log": [
@@ -30748,7 +30751,7 @@
       "2026-12-12T15:38:24",
       "2026-12-12T17:05:54"
     ],
-    "fc_pgin": "2026-12-13T09:45:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_25052046": {
     "stock": "out_of_stock",
@@ -30763,7 +30766,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T13:15:00",
-    "fc_api_seen_at": "2026-12-13T09:30:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -30777,7 +30780,7 @@
     "alert_log": [
       "2026-12-10T05:41:37"
     ],
-    "fc_pgin": "2026-12-13T09:30:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_25052718": {
     "stock": "in_stock",
@@ -30808,7 +30811,7 @@
       "2026-12-08T16:22:32",
       "2026-12-08T19:55:12"
     ],
-    "fc_pgin": "2026-12-13T09:45:00",
+    "fc_pgin": "2026-12-13T10:00:00",
     "fc_open_at": "2026-12-08T19:55:12"
   },
   "fc_25045648": {
@@ -30854,7 +30857,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-12T11:30:00",
-    "fc_api_seen_at": "2026-12-13T09:45:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -30871,7 +30874,7 @@
       "2026-12-09T04:23:03",
       "2026-12-09T13:17:56"
     ],
-    "fc_pgin": "2026-12-13T09:45:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_25045641": {
     "stock": "in_stock",
@@ -31013,7 +31016,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T11:15:00",
-    "fc_api_seen_at": "2026-12-13T09:30:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -31027,7 +31030,7 @@
     "alert_log": [
       "2026-12-06T08:41:35"
     ],
-    "fc_pgin": "2026-12-13T09:30:00"
+    "fc_pgin": "2026-12-13T10:00:00"
   },
   "fc_25045684": {
     "stock": "in_stock",
@@ -31432,7 +31435,7 @@
   "fc_25045654": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Batmobile (Batman Series) Die Cast Model Purple",
-    "price": "₹179",
+    "price": "₹161",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31504,7 +31507,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-11T05:30:00",
-    "fc_api_seen_at": "2026-12-13T09:45:00",
+    "fc_api_seen_at": "2026-12-13T10:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -31520,7 +31523,7 @@
       "2026-12-10T11:52:21",
       "2026-12-10T15:27:21"
     ],
-    "fc_pgin": "2026-12-13T09:45:00",
+    "fc_pgin": "2026-12-13T10:00:00",
     "fc_open_at": "2026-12-10T15:27:21",
     "fc_big_at": "2026-12-10T15:29:32"
   },
