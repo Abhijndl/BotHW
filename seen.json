@@ -3852,7 +3852,7 @@
     "alert_log": [
       "2026-12-13T19:00:58"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "hm_hot-wheels-boulevard-assorted-unisex-2y-multicolor-hzunl8d2kqv": {
     "stock": "in_stock",
@@ -4236,7 +4236,7 @@
     "alert_log": [
       "2026-12-04T23:04:57"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_23345761": {
     "stock": "out_of_stock",
@@ -6388,11 +6388,11 @@
     "fc_listed_at": "2026-12-13T22:00:00",
     "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24246598",
     "fc_phantom": "2026-12-13T18:40:48",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-13T21:40:39",
     "fc_lst_seen": "2026-12-13T22:00:00",
@@ -6634,9 +6634,9 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T18:15:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24246598",
     "fc_cart": "n",
@@ -11815,9 +11815,9 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-13T21:45:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-21T02:09:04",
@@ -14845,16 +14845,17 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797199204
+        "ok": 1797199563
       },
       "fc_www": {
-        "ok": 1797199292
+        "ok": 1797199616
       },
       "fc_cart": {
-        "ok": 1797199294
+        "ok": 1797199617
       },
       "kd": {
-        "ok": 1797199293
+        "ok": 1797199293,
+        "since": 1797199293
       }
     },
     "sent": [
@@ -21685,7 +21686,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "mg_f20f0434-4471-4539-8540-e3ad47600ced": {
     "stock": "in_stock",
@@ -22709,7 +22710,7 @@
     "alert_log": [
       "2026-12-10T17:08:18"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24768903": {
     "stock": "out_of_stock",
@@ -22834,7 +22835,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24762188": {
     "stock": "in_stock",
@@ -22861,7 +22862,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24762186": {
     "stock": "in_stock",
@@ -22888,7 +22889,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24761947": {
     "stock": "in_stock",
@@ -22915,7 +22916,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24761907": {
     "stock": "out_of_stock",
@@ -23043,9 +23044,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T06:15:00",
-    "fc_api_seen_at": "2026-12-13T21:45:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-10T15:15:11",
@@ -23059,7 +23060,7 @@
       "2026-12-10T02:38:39",
       "2026-12-10T15:14:10"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "kd_rMNM6XEL95": {
     "stock": "in_stock",
@@ -30387,9 +30388,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T15:15:00",
-    "fc_api_seen_at": "2026-12-13T21:45:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-08T12:48:32",
@@ -30403,7 +30404,7 @@
       "2026-12-10T04:04:50",
       "2026-12-10T09:24:31"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24700958": {
     "stock": "out_of_stock",
@@ -30434,7 +30435,7 @@
       "2026-12-09T18:15:17",
       "2026-12-10T04:18:10"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24700957": {
     "stock": "out_of_stock",
@@ -30452,7 +30453,7 @@
     "fc_listed_at": "2026-12-13T22:00:00",
     "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "cat",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-09T18:20:53",
@@ -30617,7 +30618,7 @@
       "2026-12-12T20:39:29",
       "2026-12-12T21:33:42"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "kd_QJgnwDdNl6": {
     "stock": "out_of_stock",
@@ -30637,7 +30638,7 @@
   "fc_25052045": {
     "stock": "in_stock",
     "name": "Hot Wheels Bully Goat Die cast car Metallic (HW Torque) #206/250 - Light Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-bully-goat-die-cast-car-metallic-hw-torque-206-250-light-blue/25052045/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -30879,7 +30880,7 @@
   "fc_25052718": {
     "stock": "in_stock",
     "name": "Hot Wheels Carbonator Die cast car(Mid engines series) #20/250 , -Multicolor",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-carbonator-die-cast-car-mid-engines-series-20-250-multicolor/25052718/product-detail",
     "first_seen": "2026-11-24T04:00:00",
@@ -31285,7 +31286,7 @@
   "fc_25045672": {
     "stock": "in_stock",
     "name": "Hot Wheels Hi-Roller Diecast Car -Blue And Orange",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hi-roller-diecast-car-blue-and-orange/25045672/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31345,7 +31346,7 @@
   "fc_25045670": {
     "stock": "in_stock",
     "name": "Hot Wheels Mini JCW Electric Die cast toy car- Dark Green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mini-jcw-electric-die-cast-toy-car-dark-green/25045670/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -32225,7 +32226,7 @@
   "fc_25052778": {
     "stock": "in_stock",
     "name": "Hot Wheels Sandivore die cast off road vehicle (HW Let's Race series) #15/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-sandivore-die-cast-off-road-vehicle-hw-let-s-race-series-15-250-blue/25052778/product-detail",
     "first_seen": "2026-11-27T20:00:00",
