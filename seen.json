@@ -14159,7 +14159,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-03T08:18:55",
@@ -14181,9 +14181,9 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-08T06:30:00",
-    "fc_api_seen_at": "2026-12-13T06:00:00",
+    "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-19T03:06:40",
@@ -14195,7 +14195,7 @@
     "alert_log": [
       "2026-11-22T18:16:56"
     ],
-    "fc_pgin": "2026-12-13T06:00:00"
+    "fc_pgin": "2026-12-13T06:15:00"
   },
   "fc_24473513": {
     "stock": "out_of_stock",
@@ -14210,9 +14210,9 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-01T06:45:00",
-    "fc_api_seen_at": "2026-12-13T06:00:00",
+    "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-15T03:04:43",
@@ -14221,7 +14221,7 @@
     "fc_lst_on": "2026-12-01T06:17:35",
     "fc_lst_seen": "2026-12-01T06:45:00",
     "fc_gone": "2026-11-22T16:50:45",
-    "fc_pgin": "2026-12-13T06:00:00"
+    "fc_pgin": "2026-12-13T06:15:00"
   },
   "fc_24473512": {
     "stock": "in_stock",
@@ -14308,9 +14308,9 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T20:00:00",
-    "fc_api_seen_at": "2026-12-13T06:00:00",
+    "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-10-27T18:48:49",
@@ -14319,7 +14319,7 @@
     "fc_lst_on": "2026-10-27T18:33:33",
     "fc_lst_seen": "2026-10-27T19:30:00",
     "fc_gone": "2026-11-22T15:39:41",
-    "fc_pgin": "2026-12-13T06:00:00"
+    "fc_pgin": "2026-12-13T06:15:00"
   },
   "fc_24473516": {
     "stock": "out_of_stock",
@@ -14334,9 +14334,9 @@
     "last_price_alert": "2026-11-04T20:04:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T18:15:00",
-    "fc_api_seen_at": "2026-12-13T06:00:00",
+    "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24473511",
     "fc_phantom": "2026-12-10T17:34:17",
@@ -14348,7 +14348,7 @@
     "alert_log": [
       "2026-12-10T17:06:14"
     ],
-    "fc_pgin": "2026-12-13T06:00:00"
+    "fc_pgin": "2026-12-13T06:15:00"
   },
   "fc_24473511": {
     "stock": "out_of_stock",
@@ -14365,7 +14365,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-10-29T06:36:07",
@@ -14845,16 +14845,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797142805
+        "ok": 1797143044
       },
       "fc_www": {
-        "ok": 1797142842
+        "ok": 1797143132
       },
       "fc_cart": {
-        "ok": 1797142843
+        "ok": 1797143133
       },
       "kd": {
-        "ok": 1797142843
+        "ok": 1797143133
       }
     },
     "sent": [
@@ -15308,6 +15308,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-13T06:21:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -20403,7 +20404,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -23696,7 +23697,7 @@
   "fc_24776079": {
     "stock": "in_stock",
     "name": "Hot Wheels Twin Tags (166/250) Die Cast Toy Car - Red & White",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-twin-tags-166-250-die-cast-toy-car-red-and-white/24776079/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -23723,7 +23724,7 @@
   "fc_24776078": {
     "stock": "in_stock",
     "name": "Hot Wheels Birthday Burner (82/250) Toy Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-birthday-burner-82-250-toy-car-red/24776078/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -27169,6 +27170,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-13T06:21:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29722,7 +29724,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -29779,14 +29781,14 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-13T06:00:00",
+    "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T15:38:14",
-    "fc_pgin": "2026-12-13T06:00:00"
+    "fc_pgin": "2026-12-13T06:15:00"
   },
   "kd_lng3oPbgqy": {
     "stock": "out_of_stock",
@@ -30823,7 +30825,7 @@
     "fc_listed_at": "2026-12-12T11:30:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T13:18:24",
@@ -30918,7 +30920,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-12T16:53:01",
@@ -30949,7 +30951,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -30979,7 +30981,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T11:15:00",
-    "fc_api_seen_at": "2026-12-13T06:00:00",
+    "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -30993,7 +30995,7 @@
     "alert_log": [
       "2026-12-06T08:41:35"
     ],
-    "fc_pgin": "2026-12-13T06:00:00"
+    "fc_pgin": "2026-12-13T06:15:00"
   },
   "fc_25045684": {
     "stock": "in_stock",
@@ -31472,7 +31474,7 @@
     "fc_listed_at": "2026-12-11T05:30:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-10T15:52:45",
@@ -31538,7 +31540,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -32464,7 +32466,7 @@
     "fc_listed_at": "2026-12-13T06:15:00",
     "fc_api_seen_at": "2026-12-13T06:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-06T08:38:44",
