@@ -4934,6 +4934,8 @@ def _kd_path(u: str) -> str:
 
 
 KD_FAST_URLS = [u for u in KD_URLS if _kd_path(u) in KD_FAST_PATHS]
+# v18.12: a full scrape stops once this many shelves timed out and none answered (12 Dec: 252 s, 3 runs hit the hang guard)
+KD_DEAD_AFTER = int(os.getenv("KD_DEAD_AFTER", "4"))
 # False when any KND page failed this pass: products on that page would look
 # "missing", so the absence = sold-out check must not run (it would mark them
 # sold out and then fire false restock alerts when the page loads again).
@@ -5262,13 +5264,20 @@ def scrape_karzanddolls(fast: bool = False) -> list[dict]:
     urls = KD_FAST_URLS if fast else KD_URLS
     healthy, failed = [True], []
     t0 = time.time()
+    got, dead = [0], [0]           # v18.12: shelves read / timed out this scrape
 
     def fetch(u):
         label = u.rstrip("/").rsplit("/", 1)[-1] if u.rstrip("/") != _KD else "home"
+        err = "skipped"
         for attempt in range(1 if fast else 2):
+            # v18.12: no shelf answered and KD_DEAD_AFTER timed out - the store is down, don't wait on it
+            if not got[0] and dead[0] >= KD_DEAD_AFTER > 0:
+                err = "skipped (store not answering)"
+                break
             try:
                 r = http.get(u, headers=COMMON_HEADERS, timeout=10 if fast else TIMEOUT, **_IMPERSONATE)
                 if r.status_code == 200 and len(r.text) > 4000:
+                    got[0] += 1
                     return r.text
                 if r.status_code == 404:
                     # a removed/renamed category is not a failed fetch
@@ -5278,6 +5287,8 @@ def scrape_karzanddolls(fast: bool = False) -> list[dict]:
                 err = f"HTTP {r.status_code}"
             except Exception as e:
                 err = type(e).__name__
+                if "Timeout" in err or "timed out" in str(e).lower():
+                    dead[0] += 1
             if not fast:
                 time.sleep(1.5)
         if not fast:
@@ -6070,6 +6081,9 @@ def compute_changes(current: dict, seen: dict) -> dict:
                 prev["last_restock_alert"] = now
             elif capped:
                 print(f"  [=] {d['name'][:60]}: back again — {len(log)} alert(s) in 24 h already, kept quiet")
+                cq = seen.setdefault("_meta", {}).setdefault("cap_quiet", [])     # v18.12: for the daily check
+                cq.append({"t": now, "id": pid})
+                del cq[:-200]
             else:
                 restocks.append(d)
                 prev["last_restock_alert"] = now
@@ -7228,9 +7242,14 @@ def daily_check(seen: dict, now: float | None = None) -> str:
     since = now - 86400
     meta = seen.get("_meta") if isinstance(seen.get("_meta"), dict) else {}
     sent = sum(1 for t in meta.get("sent", []) if t >= since)
-    alerts = {k[3:]: sorted({_utc(a) for a in (v.get("alert_log") or []) + [v.get("last_restock_alert") or ""] if a})
+    alerts = {k[3:]: sorted({_utc(a) for a in (v.get("alert_log") or [])
+                             + [v.get("last_restock_alert") or "", v.get("fc_open_at") or ""] if a})
               for k, v in seen.items() if k.startswith("fc_") and isinstance(v, dict)}
     day = time.strftime("%Y-%m-%d", time.gmtime(now + 19800))
+    quiet = {}
+    for q in meta.get("cap_quiet") or []:
+        if isinstance(q, dict) and str(q.get("id", "")).startswith("fc_"):
+            quiet.setdefault(q["id"][3:], []).append(_utc(q.get("t", "")))
     evs = {}
     try:
         for line in open(FC_CARTLOG, encoding="utf-8"):
@@ -7256,7 +7275,10 @@ def daily_check(seen: dict, now: float | None = None) -> str:
                 # a batch of 3+ that sold out within hours (single units and stock that sits for days aren't sales)
                 if (t >= since and n0 >= 3 and 60 <= t - start <= 6 * 3600
                         and not any(start - 120 <= a <= t for a in alerts.get(p, []))):
-                    missed.append((start, t, n0, v["name"]))
+                    cap = _alert_cap(v)
+                    capped = (any(start - 120 <= q <= t for q in quiet.get(p, []))
+                              or cap is not None and sum(1 for a in alerts.get(p, []) if start - 86400 <= a < start) >= cap)
+                    missed.append((start, t, n0, v["name"], p, capped))
                 start = None
         for a in alerts.get(p, []):
             if a < since:
@@ -7265,15 +7287,33 @@ def daily_check(seen: dict, now: float | None = None) -> str:
             if out and out - a < 300:
                 quick.append((a, out, v["name"]))
     lines = [f"📋 <b>Daily check</b> · last 24 h · {sent} alert message(s) sent"]
-    if missed:
-        missed.sort(key=lambda x: (-x[2], x[0] - x[1]))
+    # v18.12: one line per car (12 Dec: the AE86 Cream filled the list 20 times, all after its 3 alerts)
+    def per_car(rows):
+        by = {}
+        for r in rows:
+            by.setdefault(r[4], []).append(r)
+        out = []
+        for rs in sorted(by.values(), key=lambda rs: (-max(r[2] for r in rs), -len(rs))):
+            a, b, n, nm = max(rs)[:4]
+            out.append(f"  • {html.escape(nm[:70], quote=False)} · "
+                       + (f"on sale {_ist(a, day)}–{_ist(b, day)}" if len(rs) == 1
+                          else f"on sale {len(rs)} times, last {_ist(a, day)}–{_ist(b, day)}")
+                       + (f" · {n} units" if n else ""))
+        return out
+    real = per_car([m for m in missed if not m[5]])
+    if real:
         lines.append("❌ <b>Sold while I said nothing</b>")
-        lines += [f"  • {html.escape(nm[:70], quote=False)} · on sale {_ist(a, day)}–{_ist(b, day)}"
-                  + (f" · {n} units" if n else "") for a, b, n, nm in missed[:6]]
-        if len(missed) > 6:
-            lines.append(f"  …and {len(missed) - 6} more")
+        lines += real[:6]
+        if len(real) > 6:
+            lines.append(f"  …and {len(real) - 6} more")
     else:
         lines.append("✅ No 🎯 car sold without an alert")
+    capped = per_car([m for m in missed if m[5]])
+    if capped:
+        lines.append(f"🔁 <b>Back again after its {ALERT_CAP_TARGET} alerts today (daily cap kept me quiet)</b>")
+        lines += capped[:4]
+        if len(capped) > 4:
+            lines.append(f"  …and {len(capped) - 4} more")
     if quick:
         quick = sorted(set(quick), reverse=True)
         lines.append(f"⏱ <b>{len(quick)} alert(s) were gone within 5 minutes</b>")
