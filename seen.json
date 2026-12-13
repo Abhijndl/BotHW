@@ -3785,7 +3785,6 @@
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-17T12:59:02",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-11-30T14:01:16",
     "fc_lst_seen": "2026-11-30T14:30:00",
     "fc_gone": "2026-11-22T15:51:07"
@@ -14256,7 +14255,7 @@
   "fc_24473515": {
     "stock": "in_stock",
     "name": "Hot Wheels Go Realla Fast Die-Cast Toy Car - Black & Yellow",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-go-realla-fast-die-cast-toy-car-black-and-yellow/24473515/product-detail",
     "first_seen": "2026-09-17T04:26:39",
@@ -14697,7 +14696,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14846,16 +14845,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797128408
+        "ok": 1797128643
       },
       "fc_www": {
-        "ok": 1797128450
+        "ok": 1797128742
       },
       "fc_cart": {
-        "ok": 1797128452
+        "ok": 1797128744
       },
       "kd": {
-        "ok": 1797128443
+        "ok": 1797128744
       }
     },
     "sent": [
@@ -15113,7 +15112,7 @@
   "fc_24475217": {
     "stock": "in_stock",
     "name": "Hot Wheels Polestar Die cast Toy car 84/250 -White & Black",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-polestar-die-cast-toy-car-84-250-white-and-black/24475217/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15287,13 +15286,12 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T22:00:00",
-    "fc_api_seen_at": "2026-12-13T02:00:00",
+    "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-13T02:12:18",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -15301,7 +15299,7 @@
     "alert_log": [
       "2026-12-04T23:03:44"
     ],
-    "fc_pgin": "2026-12-13T02:00:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_23811697": {
     "stock": "out_of_stock",
@@ -15763,7 +15761,7 @@
   "fc_24475499": {
     "stock": "in_stock",
     "name": "Hot Wheels Die-Cast Vehicle Surf and Turf Blue 240/250 - Blue",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-vehicle-surf-and-turf-blue-240-250-blue/24475499/product-detail",
     "first_seen": "2026-09-18T04:36:04",
@@ -20389,7 +20387,7 @@
     "fc_listed_at": "2026-12-13T02:15:00",
     "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -27148,12 +27146,11 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T17:00:00",
-    "fc_api_seen_at": "2026-12-13T02:00:00",
+    "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-13T02:12:18",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27162,7 +27159,7 @@
     "alert_log": [
       "2026-12-04T23:03:04"
     ],
-    "fc_pgin": "2026-12-13T02:00:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_22123860": {
     "stock": "out_of_stock",
@@ -29848,12 +29845,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-13T02:00:00",
+    "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-13T02:11:01",
+    "fc_off": "2026-12-13T02:22:55",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29861,7 +29858,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-13T02:00:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -30785,7 +30782,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T01:30:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_25045647": {
     "stock": "out_of_stock",
@@ -30801,9 +30798,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-12T11:30:00",
-    "fc_api_seen_at": "2026-12-13T01:30:00",
+    "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T13:18:24",
@@ -30818,10 +30815,10 @@
       "2026-12-09T04:23:03",
       "2026-12-09T13:17:56"
     ],
-    "fc_pgin": "2026-12-13T01:30:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_25045641": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Toyota AE86 Sprinter Trueno Die Cast Free Wheel Car - Cream",
     "price": "₹161",
     "source": "firstcry",
@@ -30836,20 +30833,21 @@
     "fc_listed_at": "2026-12-13T02:15:00",
     "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-12T09:28:57",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-11T21:30:35",
     "fc_lst_seen": "2026-12-13T02:15:00",
+    "fc_gone": "2026-12-13T02:22:11",
     "alert_log": [
       "2026-12-12T05:54:03",
       "2026-12-12T09:14:20",
       "2026-12-13T01:35:55"
     ],
-    "fc_pgin": "2026-12-13T01:30:00",
+    "fc_pgin": "2026-12-13T02:15:00",
     "fc_open_at": "2026-12-11T21:22:52"
   },
   "fc_25045640": {
@@ -30879,7 +30877,7 @@
     "alert_log": [
       "2026-12-08T18:22:48"
     ],
-    "fc_pgin": "2026-12-13T01:30:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_25045466": {
     "stock": "out_of_stock",
@@ -30897,7 +30895,7 @@
     "fc_listed_at": "2026-12-13T02:15:00",
     "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-12T16:53:01",
@@ -30928,7 +30926,7 @@
     "fc_listed_at": "2026-12-13T02:15:00",
     "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -30958,9 +30956,9 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T11:15:00",
-    "fc_api_seen_at": "2026-12-13T01:30:00",
+    "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T07:31:51",
@@ -30972,7 +30970,7 @@
     "alert_log": [
       "2026-12-06T08:41:35"
     ],
-    "fc_pgin": "2026-12-13T01:30:00"
+    "fc_pgin": "2026-12-13T02:15:00"
   },
   "fc_25045684": {
     "stock": "in_stock",
@@ -31449,9 +31447,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-11T05:30:00",
-    "fc_api_seen_at": "2026-12-13T01:30:00",
+    "fc_api_seen_at": "2026-12-13T02:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-10T15:52:45",
@@ -31465,7 +31463,7 @@
       "2026-12-10T11:52:21",
       "2026-12-10T15:27:21"
     ],
-    "fc_pgin": "2026-12-13T01:30:00",
+    "fc_pgin": "2026-12-13T02:15:00",
     "fc_open_at": "2026-12-10T15:27:21",
     "fc_big_at": "2026-12-10T15:29:32"
   },
