@@ -3841,8 +3841,8 @@
     "fc_listed_at": "2026-12-13T22:00:00",
     "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "no delivery",
+    "fc_lst": "cat",
     "fc_gid": "23076120",
     "fc_cart": "n",
     "fc_svc": "0",
@@ -4201,7 +4201,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-30T11:15:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "sold out",
     "fc_lst": "list",
@@ -4392,7 +4392,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-07T15:15:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -4402,7 +4402,7 @@
     "fc_lst_on": "2026-11-07T14:45:52",
     "fc_lst_seen": "2026-11-07T15:15:00",
     "fc_gone": "2026-11-26T12:30:46",
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_23074890": {
     "stock": "out_of_stock",
@@ -10734,19 +10734,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-13T21:45:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-13T21:56:27",
+    "fc_off": "2026-12-13T22:08:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -13276,7 +13276,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -13561,7 +13561,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-13T20:30:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -13572,7 +13572,7 @@
     "fc_lst_on": "2026-12-13T19:05:25",
     "fc_lst_seen": "2026-12-13T20:00:00",
     "fc_gone": "2026-12-10T10:57:13",
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "kd_RWg8Z1KLKe": {
     "stock": "in_stock",
@@ -14119,7 +14119,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14227,7 +14227,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14696,7 +14696,7 @@
   "fc_18313316": {
     "stock": "in_stock",
     "name": "Hot Wheels Track Fleet 1:64 Scale Die-Cast Toy Semi Rodger - Blue & White",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-track-fleet-1-64-scale-die-cast-toy-semi-rodger-blue-and-white/18313316/product-detail",
     "first_seen": "2026-09-17T08:31:27",
@@ -14845,17 +14845,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797199563
+        "ok": 1797199801
       },
       "fc_www": {
-        "ok": 1797199616
+        "ok": 1797199913
       },
       "fc_cart": {
-        "ok": 1797199617
+        "ok": 1797199914
       },
       "kd": {
-        "ok": 1797199293,
-        "since": 1797199293
+        "ok": 1797199914
       }
     },
     "sent": [
@@ -15288,7 +15287,7 @@
   "fc_24473478": {
     "stock": "in_stock",
     "name": "Hot Wheels Donut Drifter Die-Cast Toy Car - Brown",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-donut-drifter-die-cast-toy-car-brown/24473478/product-detail",
     "first_seen": "2026-09-17T08:46:42",
@@ -15440,7 +15439,6 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-13T21:57:21",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -15532,7 +15530,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T09:15:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -15543,7 +15541,7 @@
     "fc_lst_on": "2026-12-10T07:50:35",
     "fc_lst_seen": "2026-12-10T09:15:00",
     "fc_gone": "2026-11-22T18:30:47",
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24342826": {
     "stock": "out_of_stock",
@@ -15816,13 +15814,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-13T21:45:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-13T21:56:27",
+    "fc_off": "2026-12-13T22:08:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15830,7 +15828,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -16478,7 +16476,7 @@
   "fc_24525301": {
     "stock": "in_stock",
     "name": "Hot Wheels Semi Twin Mill Die Cast Toy Truck - Blue/Grey",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-semi-twin-mill-die-cast-toy-truck-blue-grey/24525301/product-detail",
     "first_seen": "2026-09-19T03:26:05",
@@ -16505,7 +16503,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹477",
+    "price": "₹478",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -16929,7 +16927,7 @@
   "fc_24476003": {
     "stock": "in_stock",
     "name": "Hot Wheels 96 Chevrolet Impala SS Die Cast Toy car 242/250 - Metallic green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-96-chevrolet-impala-ss-die-cast-toy-car-242-250-metallic-green/24476003/product-detail",
     "first_seen": "2026-09-19T19:17:20",
@@ -16958,7 +16956,7 @@
   "fc_24476471": {
     "stock": "in_stock",
     "name": "Hot Wheels Mcmurtry Spirling Die Cast Car #25/250 -Dark Green",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mcmurtry-spirling-die-cast-car-25-250-dark-green/24476471/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -17141,7 +17139,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -17169,7 +17167,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -17291,7 +17289,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -17906,7 +17904,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24514786": {
     "stock": "in_stock",
@@ -17934,7 +17932,7 @@
     "alert_log": [
       "2026-12-04T19:32:42"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24503307": {
     "stock": "out_of_stock",
@@ -18052,7 +18050,6 @@
     "fc_lst": "out",
     "fc_gid": "24514779",
     "fc_phantom": "2026-12-03T20:34:01",
-    "fc_off": "2026-12-13T21:53:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T17:43:44",
@@ -18060,7 +18057,7 @@
     "alert_log": [
       "2026-12-13T18:08:19"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24514782": {
     "stock": "in_stock",
@@ -18087,7 +18084,7 @@
     "alert_log": [
       "2026-12-04T23:03:34"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_591683": {
     "stock": "out_of_stock",
@@ -19082,7 +19079,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T19:30:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -19092,7 +19089,7 @@
     "fc_lst_on": "2026-12-03T18:21:08",
     "fc_lst_seen": "2026-12-03T19:30:00",
     "fc_gone": "2026-11-22T23:50:43",
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24247519": {
     "stock": "out_of_stock",
@@ -20253,7 +20250,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-13T19:00:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "cat",
@@ -20266,7 +20263,7 @@
     "alert_log": [
       "2026-12-09T15:12:31"
     ],
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24342828": {
     "stock": "out_of_stock",
@@ -22698,8 +22695,8 @@
     "fc_listed_at": "2026-12-13T22:00:00",
     "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "no delivery",
+    "fc_lst": "cat",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-08T08:39:27",
     "fc_cart": "n",
@@ -22894,7 +22891,7 @@
   "fc_24761947": {
     "stock": "in_stock",
     "name": "Hot Wheels Long Bloc Die Cast Free Wheel Toy Car - Teal Blue & Black",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-long-bloc-die-cast-free-wheel-toy-car-teal-blue-and-black/24761947/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -22931,7 +22928,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-13T20:00:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -22945,7 +22942,7 @@
     "alert_log": [
       "2026-12-10T16:56:50"
     ],
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24762155": {
     "stock": "out_of_stock",
@@ -22960,7 +22957,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-11T04:00:00",
-    "fc_api_seen_at": "2026-12-13T21:30:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -22974,7 +22971,7 @@
     "alert_log": [
       "2026-12-10T16:21:11"
     ],
-    "fc_pgin": "2026-12-13T21:30:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "kd_xeLXQz8p1W": {
     "stock": "out_of_stock",
@@ -26693,7 +26690,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -26903,7 +26900,7 @@
     "fc_listed_at": "2026-12-13T22:00:00",
     "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22591609",
     "fc_phantom": "2026-12-13T19:03:21",
@@ -27299,7 +27296,6 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-13T21:57:21",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27434,7 +27430,7 @@
   "fc_22618398": {
     "stock": "in_stock",
     "name": "Majorette Audi RS 6 Avant Metal street Cars - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-audi-rs-6-avant-metal-street-cars-black/22618398/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -29677,7 +29673,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -30006,12 +30002,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-13T21:45:00",
+    "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-13T21:52:32",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30019,7 +30014,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -30046,7 +30041,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -30119,7 +30114,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T21:45:00"
+    "fc_pgin": "2026-12-13T22:00:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -30454,7 +30449,7 @@
     "fc_api_seen_at": "2026-12-13T22:00:00",
     "fc_trusted": true,
     "fc_live": "sold out",
-    "fc_lst": "cat",
+    "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-09T18:20:53",
     "fc_cart": "n",
@@ -31703,7 +31698,7 @@
   "fc_25053202": {
     "stock": "in_stock",
     "name": "Hot Wheels Limited Grip Die Cast Pickup Truck (Hw Sketch Mode Series) #23/250 - White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-limited-grip-die-cast-pickup-truck-hw-sketch-mode-series-23-250-white/25053202/product-detail",
     "first_seen": "2026-11-25T14:00:00",
@@ -31821,7 +31816,7 @@
   "fc_25053198": {
     "stock": "in_stock",
     "name": "Hot Wheels Night Shifter Die cast vehicle (Nightspeed series) #12/250 - Purple",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-night-shifter-die-cast-vehicle-nightspeed-series-12-250-purple/25053198/product-detail",
     "first_seen": "2026-11-25T14:00:00",
@@ -31849,7 +31844,7 @@
   "fc_25053195": {
     "stock": "in_stock",
     "name": "Hot Wheels Custom Vanster Safari/off road racing van (HW Trophy Case series) #248/250 - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-custom-vanster-safari-off-road-racing-van-hw-trophy-case-series-248-250-black/25053195/product-detail",
     "first_seen": "2026-11-25T14:00:00",
@@ -31877,7 +31872,7 @@
   "fc_25053075": {
     "stock": "in_stock",
     "name": "Hot Wheels Click Shift die cast car Orange (HW All Drivers Welcome series) #178/250 - Orange",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-click-shift-die-cast-car-orange-hw-all-drivers-welcome-series-178-250-orange/25053075/product-detail",
     "first_seen": "2026-11-25T14:00:00",
@@ -32201,7 +32196,7 @@
   "fc_25053197": {
     "stock": "in_stock",
     "name": "Hot Wheels Lil'Mad die cast car (Rod Squad Series) #17/250 -Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-lil-mad-die-cast-car-rod-squad-series-17-250-black/25053197/product-detail",
     "first_seen": "2026-11-27T20:00:00",
@@ -32254,7 +32249,7 @@
   "fc_25053203": {
     "stock": "in_stock",
     "name": "Hot Wheels Kowloon'D Hypervan Die Cast Vehicle (Hw Heavyweights) #8/250 - White & Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-kowloon-d-hypervan-die-cast-vehicle-hw-heavyweights-8-250-white-and-red/25053203/product-detail",
     "first_seen": "2026-11-27T20:00:00",
