@@ -13275,7 +13275,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14845,16 +14845,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797150011
+        "ok": 1797150242
       },
       "fc_www": {
-        "ok": 1797150051
+        "ok": 1797150339
       },
       "fc_cart": {
-        "ok": 1797150052
+        "ok": 1797150340
       },
       "kd": {
-        "ok": 1797150052
+        "ok": 1797150332
       }
     },
     "sent": [
@@ -14986,6 +14986,10 @@
       {
         "t": "2026-12-13T08:07:50",
         "id": "fc_25052627"
+      },
+      {
+        "t": "2026-12-13T08:21:35",
+        "id": "fc_25045641"
       }
     ]
   },
@@ -15325,6 +15329,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-13T08:21:34",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -27181,12 +27186,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T17:00:00",
-    "fc_api_seen_at": "2026-12-13T08:00:00",
+    "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-13T08:06:29",
+    "fc_off": "2026-12-13T08:21:59",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27195,7 +27200,7 @@
     "alert_log": [
       "2026-12-04T23:03:04"
     ],
-    "fc_pgin": "2026-12-13T08:00:00"
+    "fc_pgin": "2026-12-13T08:15:00"
   },
   "fc_22123860": {
     "stock": "out_of_stock",
@@ -29739,7 +29744,7 @@
     "fc_listed_at": "2026-12-13T08:15:00",
     "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-02T11:29:48",
@@ -29796,14 +29801,14 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-13T08:00:00",
+    "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_gid": "19991405",
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T15:38:14",
-    "fc_pgin": "2026-12-13T08:00:00"
+    "fc_pgin": "2026-12-13T08:15:00"
   },
   "kd_lng3oPbgqy": {
     "stock": "out_of_stock",
@@ -29890,6 +29895,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-13T08:22:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30836,9 +30842,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-12T11:30:00",
-    "fc_api_seen_at": "2026-12-13T08:00:00",
+    "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-09T13:18:24",
@@ -30853,10 +30859,10 @@
       "2026-12-09T04:23:03",
       "2026-12-09T13:17:56"
     ],
-    "fc_pgin": "2026-12-13T08:00:00"
+    "fc_pgin": "2026-12-13T08:15:00"
   },
   "fc_25045641": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Toyota AE86 Sprinter Trueno Die Cast Free Wheel Car - Cream",
     "price": "₹161",
     "source": "firstcry",
@@ -30871,15 +30877,14 @@
     "fc_listed_at": "2026-12-13T08:15:00",
     "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-13T06:13:59",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-11T21:30:35",
     "fc_lst_seen": "2026-12-13T08:15:00",
-    "fc_gone": "2026-12-13T07:36:44",
     "alert_log": [
       "2026-12-12T09:14:20",
       "2026-12-13T01:35:55",
@@ -30963,9 +30968,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-13T07:00:00",
-    "fc_api_seen_at": "2026-12-13T08:00:00",
+    "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-02T17:10:53",
@@ -30981,7 +30986,7 @@
       "2026-12-02T04:23:46",
       "2026-12-02T17:10:19"
     ],
-    "fc_pgin": "2026-12-13T08:00:00"
+    "fc_pgin": "2026-12-13T08:15:00"
   },
   "fc_25044731": {
     "stock": "out_of_stock",
@@ -31015,7 +31020,7 @@
   "fc_25045684": {
     "stock": "in_stock",
     "name": "Hot Wheels Ultra Turbofire Die Cast Car - Red",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ultra-turbofire-die-cast-car-red/25045684/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31264,7 +31269,7 @@
   "fc_25045668": {
     "stock": "in_stock",
     "name": "Hot Wheels Forward Force Diecast Model (X-Raycers Series) - Black",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-forward-force-diecast-model-x-raycers-series-black/25045668/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31293,7 +31298,7 @@
   "fc_25045663": {
     "stock": "in_stock",
     "name": "Hot Wheels Mad Drip Die Cast Model (Sweet Rider Series) Green",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mad-drip-die-cast-model-sweet-rider-series-green/25045663/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31487,9 +31492,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-11T05:30:00",
-    "fc_api_seen_at": "2026-12-13T08:00:00",
+    "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-10T15:52:45",
@@ -31503,7 +31508,7 @@
       "2026-12-10T11:52:21",
       "2026-12-10T15:27:21"
     ],
-    "fc_pgin": "2026-12-13T08:00:00",
+    "fc_pgin": "2026-12-13T08:15:00",
     "fc_open_at": "2026-12-10T15:27:21",
     "fc_big_at": "2026-12-10T15:29:32"
   },
@@ -31555,7 +31560,7 @@
     "fc_listed_at": "2026-12-13T08:15:00",
     "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "n",
@@ -32481,7 +32486,7 @@
     "fc_listed_at": "2026-12-13T08:15:00",
     "fc_api_seen_at": "2026-12-13T08:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_phantom": "2026-12-06T08:38:44",
