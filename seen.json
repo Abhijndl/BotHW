@@ -127,7 +127,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -135,7 +135,7 @@
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T17:21:16",
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_21940376": {
     "stock": "in_stock",
@@ -3780,7 +3780,7 @@
     "fc_listed_at": "2026-12-13T00:30:00",
     "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-17T12:59:02",
@@ -4644,7 +4644,7 @@
     "fc_listed_at": "2026-12-03T18:00:00",
     "fc_api_seen_at": "2026-12-13T00:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23345759",
     "fc_phantom": "2026-12-07T07:43:15",
@@ -4656,7 +4656,7 @@
     "alert_log": [
       "2026-12-07T07:43:02"
     ],
-    "fc_pgin": "2026-12-13T00:00:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_23973356": {
     "stock": "out_of_stock",
@@ -6385,7 +6385,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T06:45:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -6398,7 +6398,7 @@
     "alert_log": [
       "2026-12-09T12:42:04"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24247508": {
     "stock": "out_of_stock",
@@ -6633,7 +6633,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T18:15:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -6646,7 +6646,7 @@
     "alert_log": [
       "2026-12-10T16:06:25"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24246595": {
     "stock": "out_of_stock",
@@ -10721,7 +10721,7 @@
     "stock_ver": "fc_listing_v3"
   },
   "fc_23930405": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Safari Mode Die Cast Free Wheel Toy Car With Smooth Rolling Wheel Pack of 5 - Multicolor",
     "price": "₹809",
     "source": "firstcry",
@@ -10733,19 +10733,18 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "unlisted",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-13T00:29:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -11814,7 +11813,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11828,7 +11827,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -12997,7 +12996,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -13014,7 +13013,7 @@
       "2026-12-10T09:44:13",
       "2026-12-10T16:12:43"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -13275,7 +13274,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -13560,7 +13559,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T11:15:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -13571,7 +13570,7 @@
     "fc_lst_on": "2026-12-10T07:50:35",
     "fc_lst_seen": "2026-12-10T11:15:00",
     "fc_gone": "2026-12-10T10:57:13",
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "kd_RWg8Z1KLKe": {
     "stock": "in_stock",
@@ -14845,13 +14844,13 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797121721
+        "ok": 1797122213
       },
       "fc_www": {
-        "ok": 1797121741
+        "ok": 1797122239
       },
       "fc_cart": {
-        "ok": 1797121743
+        "ok": 1797122243
       },
       "kd": {
         "ok": 1797121699,
@@ -15383,7 +15382,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T09:15:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -15394,7 +15393,7 @@
     "fc_lst_on": "2026-12-10T07:50:35",
     "fc_lst_seen": "2026-12-10T09:15:00",
     "fc_gone": "2026-11-22T18:30:47",
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24342826": {
     "stock": "out_of_stock",
@@ -15655,7 +15654,7 @@
     "fc_gone": "2026-11-22T15:38:14"
   },
   "fc_23930428": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Street Beasts Die Cast Free Wheel Toy Car With Smooth Rolling Wheel Pack of 5 - Multicolor",
     "price": "₹809",
     "source": "firstcry",
@@ -15667,13 +15666,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "unlisted",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-13T00:29:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15681,7 +15679,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -18931,7 +18929,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T19:30:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -18941,7 +18939,7 @@
     "fc_lst_on": "2026-12-03T18:21:08",
     "fc_lst_seen": "2026-12-03T19:30:00",
     "fc_gone": "2026-11-22T23:50:43",
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24247519": {
     "stock": "out_of_stock",
@@ -21536,7 +21534,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "mg_f20f0434-4471-4539-8540-e3ad47600ced": {
     "stock": "in_stock",
@@ -27133,7 +27131,7 @@
     ]
   },
   "fc_19991403": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Free Wheel Die-cast Porsche Premium Car - White",
     "price": "₹239",
     "source": "firstcry",
@@ -27148,7 +27146,7 @@
     "fc_listed_at": "2026-12-02T17:00:00",
     "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
-    "fc_live": "unlisted",
+    "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
     "fc_cart": "y",
@@ -28986,7 +28984,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "sold out",
     "fc_lst": "out",
@@ -29516,7 +29514,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -29845,12 +29843,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-13T00:15:00",
+    "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-13T00:19:45",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -29858,7 +29855,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -29885,7 +29882,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -29958,7 +29955,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T00:15:00"
+    "fc_pgin": "2026-12-13T00:30:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -32650,7 +32647,7 @@
     "fc_listed_at": "2026-12-13T00:30:00",
     "fc_api_seen_at": "2026-12-13T00:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22005521",
     "fc_cart": "n",
