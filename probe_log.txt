@@ -1,15 +1,8 @@
-[07:54:18 IST] partials=only 200 products: 0 keys: ['success', 'products', 'pagination']
-[07:54:19 IST] (none) 200 products: 1000 keys: ['success', 'products', 'pagination']
-[07:54:19 IST]     Black EDP inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
-[07:54:19 IST]     Scandal Le Parfum Men inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
-[07:54:19 IST]     Vanilla 01 inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Middle Eastern'}
-[07:54:19 IST]     Asmira Rouge inStock True partial? {'category': 'Women', 'isPartial': False, 'type': 'Middle Eastern'}
-[07:54:21 IST] collection=partials 200 products: 1000 keys: ['success', 'products', 'pagination']
-[07:54:21 IST]     Black EDP inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
-[07:54:21 IST]     Scandal Le Parfum Men inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Designers'}
-[07:54:21 IST]     Vanilla 01 inStock True partial? {'category': 'Unisex', 'isPartial': False, 'type': 'Middle Eastern'}
-[07:54:21 IST]     Asmira Rouge inStock True partial? {'category': 'Women', 'isPartial': False, 'type': 'Middle Eastern'}
-[07:54:22 IST] category=partials 200 products: 0 keys: ['success', 'products', 'pagination']
-[07:54:22 IST] shop page 200 16373 False
-[07:54:23 IST] KND https://www.karzanddolls.com 200 478230 1.4s
-[07:54:24 IST] KND m/details/hot-wheels/mainlines 404 170613 1.0s
+[07:57:02 IST] page 1 1000 {'currentPage': 1, 'totalPages': 2, 'totalCount': 1529, 'limit': 1000, 'hasMore': True}
+[07:57:04 IST] page 2 529 {'currentPage': 2, 'totalPages': 2, 'totalCount': 1529, 'limit': 1000, 'hasMore': False}
+[07:57:04 IST] total 1529 isPartial 0 in stock 0
+[07:57:05 IST] isPartial=true 1000 of which partial 0
+[07:57:06 IST] partial=true 1000 of which partial 0
+[07:57:08 IST] partials=true 1000 of which partial 0
+[07:57:08 IST] partials=only&isPartial=true 0 of which partial 0
+[07:57:09 IST] type=Partials 0 of which partial 0
