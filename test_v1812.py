@@ -65,6 +65,8 @@ class Half:
         raise TimeoutError("Timeout")
 
 
+if hasattr(B, "KD_DOWN_UNTIL"):
+    B.KD_DOWN_UNTIL[0] = 0.0          # v18.13: test 1 rested the store
 B.http = Half()
 B.time.sleep = lambda s: None
 try:
