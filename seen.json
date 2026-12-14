@@ -127,7 +127,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-09-24T08:45:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -135,7 +135,7 @@
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_gone": "2026-11-22T17:21:16",
-    "fc_pgin": "2026-12-14T02:15:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_21940376": {
     "stock": "in_stock",
@@ -3624,7 +3624,7 @@
   "fc_23351188": {
     "stock": "in_stock",
     "name": "Hot Wheels 131/250 Fiat Beast of Turn Die Cat Free Wheel Toy Car- Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-131-250-fiat-beast-of-turn-die-cat-free-wheel-toy-car-red/23351188/product-detail",
     "first_seen": "2026-07-20T08:21:54",
@@ -6388,7 +6388,7 @@
     "fc_listed_at": "2026-12-14T02:30:00",
     "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24246598",
     "fc_phantom": "2026-12-13T18:40:48",
@@ -6634,7 +6634,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T18:15:00",
-    "fc_api_seen_at": "2026-12-14T02:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -6647,7 +6647,7 @@
     "alert_log": [
       "2026-12-10T16:06:25"
     ],
-    "fc_pgin": "2026-12-14T02:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24246595": {
     "stock": "out_of_stock",
@@ -10734,19 +10734,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-14T02:26:36",
+    "fc_off": "2026-12-14T02:40:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-14T02:15:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -11815,7 +11815,7 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T15:00:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -11829,7 +11829,7 @@
     "alert_log": [
       "2026-11-23T02:49:05"
     ],
-    "fc_pgin": "2026-12-14T02:15:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24248193": {
     "stock": "out_of_stock",
@@ -13561,7 +13561,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-13T20:30:00",
-    "fc_api_seen_at": "2026-12-14T02:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -13572,7 +13572,7 @@
     "fc_lst_on": "2026-12-13T19:05:25",
     "fc_lst_seen": "2026-12-13T20:00:00",
     "fc_gone": "2026-12-10T10:57:13",
-    "fc_pgin": "2026-12-14T02:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "kd_RWg8Z1KLKe": {
     "stock": "in_stock",
@@ -14845,17 +14845,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797215642
+        "ok": 1797216010
       },
       "fc_www": {
-        "ok": 1797215742
+        "ok": 1797216047
       },
       "fc_cart": {
-        "ok": 1797215744
+        "ok": 1797216048
       },
       "kd": {
-        "ok": 1797215450,
-        "since": 1797215450
+        "ok": 1797216049
       }
     },
     "sent": [
@@ -15533,7 +15532,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T09:15:00",
-    "fc_api_seen_at": "2026-12-14T02:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -15544,7 +15543,7 @@
     "fc_lst_on": "2026-12-10T07:50:35",
     "fc_lst_seen": "2026-12-10T09:15:00",
     "fc_gone": "2026-11-22T18:30:47",
-    "fc_pgin": "2026-12-14T02:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24342826": {
     "stock": "out_of_stock",
@@ -15817,13 +15816,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-14T02:26:36",
+    "fc_off": "2026-12-14T02:40:44",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -15831,7 +15830,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-14T02:15:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -18019,7 +18018,7 @@
     "last_price_alert": "2026-12-02T16:11:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-13T19:15:00",
-    "fc_api_seen_at": "2026-12-14T02:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -18032,7 +18031,7 @@
     "alert_log": [
       "2026-12-10T17:07:56"
     ],
-    "fc_pgin": "2026-12-14T02:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24514781": {
     "stock": "in_stock",
@@ -19083,7 +19082,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-03T19:30:00",
-    "fc_api_seen_at": "2026-12-14T02:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -19093,7 +19092,7 @@
     "fc_lst_on": "2026-12-03T18:21:08",
     "fc_lst_seen": "2026-12-03T19:30:00",
     "fc_gone": "2026-11-22T23:50:43",
-    "fc_pgin": "2026-12-14T02:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24247519": {
     "stock": "out_of_stock",
@@ -20254,7 +20253,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-13T19:00:00",
-    "fc_api_seen_at": "2026-12-14T02:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "cat",
@@ -20267,7 +20266,7 @@
     "alert_log": [
       "2026-12-09T15:12:31"
     ],
-    "fc_pgin": "2026-12-14T02:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24342828": {
     "stock": "out_of_stock",
@@ -23802,7 +23801,7 @@
   "fc_24776089": {
     "stock": "in_stock",
     "name": "Hot Wheels Time shifter (109/250) Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-time-shifter-109-250-toy-car-yellow/24776089/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -24795,7 +24794,7 @@
   "fc_24783697": {
     "stock": "in_stock",
     "name": "Hot Wheel RIDGE CREST GT (246/250) Toy Car - GREEN",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheel-ridge-crest-gt-246-250-toy-car-green/24783697/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -26694,7 +26693,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -26905,7 +26904,7 @@
     "fc_listed_at": "2026-12-14T02:30:00",
     "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22591609",
     "fc_phantom": "2026-12-13T19:03:21",
@@ -27301,7 +27300,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-14T02:24:07",
+    "fc_off": "2026-12-14T02:36:50",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -27436,7 +27435,7 @@
   "fc_22618398": {
     "stock": "in_stock",
     "name": "Majorette Audi RS 6 Avant Metal street Cars - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-audi-rs-6-avant-metal-street-cars-black/22618398/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -28885,7 +28884,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T18:15:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -28901,7 +28900,7 @@
       "2026-12-10T03:17:00",
       "2026-12-10T10:56:41"
     ],
-    "fc_pgin": "2026-12-14T02:15:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_24961455": {
     "stock": "out_of_stock",
@@ -28947,13 +28946,13 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-13T19:30:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-13T19:04:00",
-    "fc_off": "2026-12-14T02:25:41",
+    "fc_off": "2026-12-14T02:40:08",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-13T19:22:33",
@@ -28964,7 +28963,7 @@
       "2026-12-13T18:55:21",
       "2026-12-14T02:10:58"
     ],
-    "fc_pgin": "2026-12-14T02:15:00",
+    "fc_pgin": "2026-12-14T02:30:00",
     "fc_open_at": "2026-12-09T10:53:42"
   },
   "kd_RWg8ZDyLKe": {
@@ -29150,7 +29149,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-19T13:45:00",
-    "fc_api_seen_at": "2026-12-14T02:15:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -29162,7 +29161,7 @@
     "alert_log": [
       "2026-12-08T05:18:15"
     ],
-    "fc_pgin": "2026-12-14T02:15:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "mg_fbb9f5ea-e6a4-47a3-b44b-149e7a004380": {
     "stock": "out_of_stock",
@@ -30692,7 +30691,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T20:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_25052396": {
     "stock": "out_of_stock",
@@ -30918,7 +30917,7 @@
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -30994,6 +30993,7 @@
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-13T06:13:59",
+    "fc_off": "2026-12-14T02:36:22",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-11T21:30:35",
@@ -31403,7 +31403,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T20:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_25045663": {
     "stock": "in_stock",
@@ -31432,38 +31432,39 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-13T20:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_25045658": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Mazda Rx-3 (Hw Compact Kings Series) Die Cast Model - Turquoise",
-    "price": "₹155",
+    "price": "₹159",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mazda-rx-3-hw-compact-kings-series-die-cast-model-turquoise/25045658/product-detail",
     "first_seen": "2026-11-24T15:00:00",
     "last_seen": "2026-12-14T02:30:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-13T18:40:06",
+    "last_restock_alert": "2026-12-14T02:38:12",
     "last_price_alert": "2026-12-02T19:56:54",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-13T20:00:00",
-    "fc_api_seen_at": "2026-12-13T20:00:00",
+    "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-13T18:56:59",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-14T02:38:34",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-13T19:20:38",
     "fc_lst_seen": "2026-12-13T20:00:00",
-    "fc_gone": "2026-12-13T19:20:51",
     "alert_log": [
       "2026-12-13T18:09:02",
-      "2026-12-13T18:40:06"
+      "2026-12-13T18:40:06",
+      "2026-12-14T02:38:12"
     ],
-    "fc_pgin": "2026-12-13T20:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_25045657": {
     "stock": "out_of_stock",
@@ -31481,11 +31482,11 @@
     "fc_listed_at": "2026-12-14T02:30:00",
     "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "cat",
+    "fc_live": "page 0",
+    "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-13T18:58:30",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-12-13T19:20:38",
     "fc_lst_seen": "2026-12-13T19:45:00",
     "fc_gone": "2026-12-13T18:58:30",
@@ -31498,7 +31499,7 @@
   "fc_25045655": {
     "stock": "in_stock",
     "name": "Hot Wheels Ford F-150 Lightning Super truck Die Cast Model White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ford-f-150-lightning-super-truck-die-cast-model-white/25045655/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31521,7 +31522,7 @@
     "alert_log": [
       "2026-12-13T18:12:16"
     ],
-    "fc_pgin": "2026-12-13T20:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_25045654": {
     "stock": "out_of_stock",
@@ -31538,7 +31539,7 @@
     "fc_listed_at": "2026-12-14T02:30:00",
     "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-13T11:50:43",
@@ -31555,7 +31556,7 @@
   "fc_25045653": {
     "stock": "in_stock",
     "name": "Hot Wheels 1985 Honda Cr-X(Hw J-Imports Series) Die Cast Model -Teal",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-1985-honda-cr-x-hw-j-imports-series-die-cast-model-teal/25045653/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31580,7 +31581,7 @@
     "alert_log": [
       "2026-12-13T18:09:02"
     ],
-    "fc_pgin": "2026-12-13T20:00:00"
+    "fc_pgin": "2026-12-14T02:30:00"
   },
   "fc_25045642": {
     "stock": "out_of_stock",
@@ -31630,8 +31631,8 @@
     "fc_listed_at": "2026-12-14T02:30:00",
     "fc_api_seen_at": "2026-12-14T02:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "cat",
+    "fc_live": "sold out",
+    "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-13T18:54:36",
     "fc_new_pending": "2026-11-24T17:10:43",
