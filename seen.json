@@ -14031,7 +14031,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_20886794": {
     "stock": "out_of_stock",
@@ -14125,7 +14125,7 @@
   "fc_24473724": {
     "stock": "in_stock",
     "name": "Hot Wheels '85 Honda City Turbo II Die-Cast Toy Car - White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-85-honda-city-turbo-ii-die-cast-toy-car-white/24473724/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14233,7 +14233,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14330,7 +14330,7 @@
   "fc_24473516": {
     "stock": "in_stock",
     "name": "Hot Wheels Mini Jcw Electric Die-Cast Toy Car - Light Green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mini-jcw-electric-die-cast-toy-car-light-green/24473516/product-detail",
     "first_seen": "2026-09-17T05:26:39",
@@ -14850,20 +14850,19 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797240005
+        "ok": 1797240242
       },
       "fc_www": {
-        "ok": 1797240048
+        "ok": 1797240346
       },
       "fc_cart": {
-        "ok": 1797240049
+        "ok": 1797240347
       },
       "kd": {
-        "ok": 1797240049
+        "ok": 1797240347
       }
     },
     "sent": [
-      1797066863,
       1797077338,
       1797078614,
       1797087653,
@@ -14988,7 +14987,9 @@
       1797237557,
       1797237771,
       1797237909,
-      1797238386
+      1797238386,
+      1797240152,
+      1797240194
     ],
     "digest_on": "2026-12-13",
     "big_shadow": [
@@ -15405,6 +15406,10 @@
       {
         "t": "2026-12-14T09:18:47",
         "id": "fc_24783699"
+      },
+      {
+        "t": "2026-12-14T09:22:30",
+        "id": "fc_25045466"
       }
     ]
   },
@@ -15434,7 +15439,7 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_21993932": {
     "stock": "in_stock",
@@ -15474,7 +15479,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_21993931": {
     "stock": "in_stock",
@@ -16289,7 +16294,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24473460": {
     "stock": "out_of_stock",
@@ -16650,7 +16655,7 @@
     "fc_gone": "2026-11-22T16:10:45"
   },
   "fc_24473477": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Disney Mickey Mouse Die-Cast Toy Car - Red",
     "price": "₹164",
     "source": "firstcry",
@@ -16658,25 +16663,24 @@
     "first_seen": "2026-09-18T17:46:15",
     "last_seen": "2026-12-14T09:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-08T18:22:40",
+    "last_restock_alert": "2026-12-14T09:23:12",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-12-14T09:00:00",
-    "fc_api_seen_at": "2026-12-14T09:00:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "list",
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-08T18:27:01",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T08:37:06",
-    "fc_lst_seen": "2026-12-14T09:00:00",
-    "fc_gone": "2026-12-09T06:43:45",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "alert_log": [
-      "2026-12-08T18:22:40"
+      "2026-12-14T09:23:12"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24473499": {
     "stock": "out_of_stock",
@@ -17285,7 +17289,7 @@
     "alert_log": [
       "2026-12-13T18:11:04"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24475737": {
     "stock": "out_of_stock",
@@ -17366,7 +17370,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24476167": {
     "stock": "out_of_stock",
@@ -17468,12 +17472,12 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -17496,12 +17500,12 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24473474": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Maserati Die Cast Free Wheel Toy Car - Black",
-    "price": "₹179",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-maserati-die-cast-free-wheel-toy-car-black/24473474/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -17513,11 +17517,12 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24472644",
     "fc_phantom": "2026-11-22T07:27:43",
-    "fc_cart": "y",
+    "fc_cart": "n",
+    "fc_svc": "1",
     "fc_lst_on": "2026-11-22T07:18:48",
     "fc_lst_seen": "2026-11-22T08:00:00",
     "fc_gone": "2026-11-22T16:50:45",
@@ -17617,7 +17622,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24473475": {
     "stock": "out_of_stock",
@@ -19792,7 +19797,7 @@
   "fc_24476798": {
     "stock": "out_of_stock",
     "name": "Hot Wheels '23 RAM 1500 Die Cast Toy #234/250 -Purple",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-23-ram-1500-die-cast-toy-234-250-purple/24476798/product-detail",
     "first_seen": "2026-09-21T06:42:53",
@@ -19801,25 +19806,24 @@
     "last_restock_alert": "2026-12-14T06:45:16",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-12-14T08:45:00",
-    "fc_api_seen_at": "2026-12-14T08:45:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "out",
+    "fc_live": "no delivery",
+    "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_phantom": "2026-12-14T06:56:17",
-    "fc_off": "2026-12-14T08:59:22",
     "fc_cart": "n",
-    "fc_svc": "1",
-    "fc_lst_on": "2026-12-14T08:37:06",
-    "fc_lst_seen": "2026-12-14T08:45:00",
+    "fc_svc": "0",
+    "fc_lst_on": "2026-12-14T09:22:59",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "fc_gone": "2026-12-14T08:59:26",
     "alert_log": [
       "2026-12-13T18:09:02",
       "2026-12-13T19:05:12",
       "2026-12-14T06:45:16"
     ],
-    "fc_pgin": "2026-12-14T08:45:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24473498": {
     "stock": "out_of_stock",
@@ -20531,17 +20535,17 @@
     "last_restock_alert": "2026-12-10T15:11:48",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-12-14T08:45:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22548051",
     "fc_phantom": "2026-12-10T15:27:45",
     "fc_cart": "n",
     "fc_svc": "1",
-    "fc_lst_on": "2026-12-14T08:21:56",
-    "fc_lst_seen": "2026-12-14T08:45:00",
+    "fc_lst_on": "2026-12-14T09:22:59",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "fc_gone": "2026-12-10T15:27:45",
     "alert_log": [
       "2026-12-10T15:11:48"
@@ -23229,7 +23233,7 @@
   "fc_24761907": {
     "stock": "in_stock",
     "name": "Hot Wheels Hako Type D Die Cast Free Wheel Toy Car - Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hako-type-d-die-cast-free-wheel-toy-car-black/24761907/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -23238,18 +23242,17 @@
     "last_restock_alert": "2026-12-14T04:16:05",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-12-14T06:15:00",
-    "fc_api_seen_at": "2026-12-14T09:00:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-02T13:24:46",
-    "fc_off": "2026-12-14T09:07:24",
     "fc_cart": "y",
     "fc_svc": "1",
-    "fc_lst_on": "2026-12-14T04:45:27",
-    "fc_lst_seen": "2026-12-14T06:15:00",
+    "fc_lst_on": "2026-12-14T09:22:59",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "alert_log": [
       "2026-12-14T04:16:05"
     ],
@@ -24028,8 +24031,8 @@
     "last_restock_alert": "2026-12-13T18:11:04",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
-    "fc_listed_at": "2026-12-14T09:00:00",
-    "fc_api_seen_at": "2026-12-14T09:00:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
     "fc_lst": "out",
@@ -25177,7 +25180,7 @@
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-09T18:16:03",
     "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-09T17:41:13",
     "fc_lst_seen": "2026-12-09T18:45:00",
     "fc_gone": "2026-12-09T18:16:03",
@@ -25219,7 +25222,7 @@
     "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24783699": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels 70 Plymouth Aar Cuda 245/250 Toy Car -Yellow",
     "price": "₹164",
     "source": "firstcry",
@@ -25234,14 +25237,15 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-14T08:45:54",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T09:20:37",
     "fc_lst_seen": "2026-12-14T09:15:00",
+    "fc_gone": "2026-12-14T09:21:48",
     "alert_log": [
       "2026-12-14T05:07:57",
       "2026-12-14T05:45:16",
@@ -29236,12 +29240,12 @@
     "fc_listed_at": "2026-12-14T08:00:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-14T05:27:19",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-14T07:51:01",
     "fc_lst_seen": "2026-12-14T08:00:00",
     "fc_gone": "2026-12-14T09:17:41",
@@ -29268,14 +29272,14 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "cat",
+    "fc_live": "no delivery",
+    "fc_lst": "list",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-13T19:04:00",
     "fc_cart": "n",
-    "fc_svc": "1",
-    "fc_lst_on": "2026-12-14T05:47:13",
-    "fc_lst_seen": "2026-12-14T07:00:00",
+    "fc_svc": "0",
+    "fc_lst_on": "2026-12-14T09:22:59",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "last_ring": "2026-12-13T18:09:15",
     "fc_gone": "2026-12-14T09:19:03",
     "alert_log": [
@@ -30329,12 +30333,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-14T09:00:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-14T09:10:45",
+    "fc_off": "2026-12-14T09:23:11",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -30342,7 +30346,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -30698,7 +30702,7 @@
     "fc_gone": "2026-11-22T15:51:07"
   },
   "fc_24700961": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Premium Formula 1 Toy Car 2-Pack, Set of 2 1:64 Scale Die-Cast McLaren Formula 1 Racecars Featuring #81 Oscar Piastri & #4 Lando Norris - Height 2.5",
     "price": "₹1799",
     "source": "firstcry",
@@ -30706,26 +30710,24 @@
     "first_seen": "2026-11-23T06:30:00",
     "last_seen": "2026-12-14T09:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-10T09:24:31",
+    "last_restock_alert": "2026-12-14T09:22:30",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T15:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-08T12:48:32",
-    "fc_cart": "n",
+    "fc_off": "2026-12-14T09:23:11",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T14:16:31",
     "fc_lst_seen": "2026-12-10T15:15:00",
-    "fc_gone": "2026-12-10T14:41:47",
     "alert_log": [
-      "2026-12-09T14:40:49",
-      "2026-12-10T04:04:50",
-      "2026-12-10T09:24:31"
+      "2026-12-14T09:22:30"
     ],
     "fc_pgin": "2026-12-14T09:15:00"
   },
@@ -30776,12 +30778,12 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-09T18:20:53",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-14T04:21:01",
     "fc_lst_seen": "2026-12-14T09:15:00",
     "fc_gone": "2026-12-14T09:18:08",
@@ -31013,7 +31015,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_25052396": {
     "stock": "out_of_stock",
@@ -31313,7 +31315,7 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-14T07:21:21",
@@ -31361,9 +31363,9 @@
     "fc_pgin": "2026-12-14T07:15:00"
   },
   "fc_25045466": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Mercedes-Benz CLA HW (HW EURO ) Die cast car Orange",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mercedes-benz-cla-hw-hw-euro-die-cast-car-orange/25045466/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31376,22 +31378,22 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "cat",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-14T08:57:37",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-14T09:23:11",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-14T08:37:06",
     "fc_lst_seen": "2026-12-14T08:45:00",
-    "fc_gone": "2026-12-14T08:52:45",
     "alert_log": [
       "2026-12-13T09:04:16",
       "2026-12-13T17:36:34",
       "2026-12-14T08:27:10",
       "2026-12-14T08:27:44"
     ],
-    "fc_pgin": "2026-12-14T09:00:00",
+    "fc_pgin": "2026-12-14T09:15:00",
     "fc_open_at": "2026-12-14T08:27:44",
     "fc_big_at": "2026-12-09T10:23:05"
   },
@@ -31447,7 +31449,7 @@
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-14T08:28:19",
-    "fc_off": "2026-12-14T09:10:45",
+    "fc_off": "2026-12-14T09:22:17",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T06:34:06",
@@ -31738,7 +31740,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_25045663": {
     "stock": "in_stock",
@@ -31782,24 +31784,24 @@
     "last_price_alert": "2026-12-02T19:56:54",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-14T09:00:00",
-    "fc_api_seen_at": "2026-12-14T09:00:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "out",
+    "fc_live": "no delivery",
+    "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T02:47:33",
     "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-14T08:37:06",
-    "fc_lst_seen": "2026-12-14T09:00:00",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "fc_gone": "2026-12-14T09:00:46",
     "alert_log": [
       "2026-12-13T18:09:02",
       "2026-12-13T18:40:06",
       "2026-12-14T02:38:12"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_25045657": {
     "stock": "out_of_stock",
@@ -31896,7 +31898,7 @@
   "fc_25045653": {
     "stock": "out_of_stock",
     "name": "Hot Wheels 1985 Honda Cr-X(Hw J-Imports Series) Die Cast Model -Teal",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-1985-honda-cr-x-hw-j-imports-series-die-cast-model-teal/25045653/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31906,26 +31908,25 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-14T09:00:00",
-    "fc_api_seen_at": "2026-12-14T09:00:00",
+    "fc_listed_at": "2026-12-14T09:15:00",
+    "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "out",
+    "fc_live": "no delivery",
+    "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T08:33:38",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_off": "2026-12-14T09:08:16",
     "fc_cart": "n",
-    "fc_svc": "1",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-14T08:37:06",
-    "fc_lst_seen": "2026-12-14T09:00:00",
+    "fc_lst_seen": "2026-12-14T09:15:00",
     "fc_gone": "2026-12-14T09:11:49",
     "alert_log": [
       "2026-12-13T18:09:02",
       "2026-12-14T07:04:47",
       "2026-12-14T08:06:29"
     ],
-    "fc_pgin": "2026-12-14T09:00:00"
+    "fc_pgin": "2026-12-14T09:15:00"
   },
   "fc_25045642": {
     "stock": "out_of_stock",
@@ -31975,7 +31976,7 @@
     "fc_listed_at": "2026-12-14T09:15:00",
     "fc_api_seen_at": "2026-12-14T09:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T05:08:44",
