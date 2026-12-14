@@ -10993,7 +10993,7 @@
     "fc_listed_at": "2026-12-14T23:30:00",
     "fc_api_seen_at": "2026-12-14T23:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22597417",
     "fc_phantom": "2026-10-24T17:20:27",
@@ -14858,16 +14858,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797291124
+        "ok": 1797291369
       },
       "fc_www": {
-        "ok": 1797291161
+        "ok": 1797291456
       },
       "fc_cart": {
-        "ok": 1797291163
+        "ok": 1797291457
       },
       "kd": {
-        "ok": 1797291162
+        "ok": 1797291457
       }
     },
     "sent": [
@@ -16081,7 +16081,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-14T23:21:43",
+    "fc_off": "2026-12-14T23:33:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -27954,7 +27954,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-14T23:21:43",
+    "fc_off": "2026-12-14T23:33:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28160,7 +28160,7 @@
     "fc_listed_at": "2026-12-14T23:30:00",
     "fc_api_seen_at": "2026-12-14T23:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-13T08:03:09",
@@ -31499,7 +31499,7 @@
     "fc_listed_at": "2026-12-14T23:30:00",
     "fc_api_seen_at": "2026-12-14T23:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-13T18:09:02",
@@ -31689,7 +31689,7 @@
     "fc_listed_at": "2026-12-14T23:30:00",
     "fc_api_seen_at": "2026-12-14T23:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-08T18:49:50",
