@@ -4936,6 +4936,9 @@ def _kd_path(u: str) -> str:
 KD_FAST_URLS = [u for u in KD_URLS if _kd_path(u) in KD_FAST_PATHS]
 # v18.12: a full scrape stops once this many shelves timed out and none answered (12 Dec: 252 s, 3 runs hit the hang guard)
 KD_DEAD_AFTER = int(os.getenv("KD_DEAD_AFTER", "4"))
+# v18.13: a KND that answered nothing is left alone this long (13 Dec: down ~10% of runs, each read held FirstCry 10-32 s)
+KD_DOWN_BACKOFF_S = float(os.getenv("KD_DOWN_BACKOFF_S", "60"))
+KD_DOWN_UNTIL = [0.0]
 # False when any KND page failed this pass: products on that page would look
 # "missing", so the absence = sold-out check must not run (it would mark them
 # sold out and then fire false restock alerts when the page loads again).
@@ -5262,6 +5265,12 @@ def scrape_karzanddolls(fast: bool = False) -> list[dict]:
     read as sold out (see _absence_check)."""
     out, seen_ids = [], set()
     urls = KD_FAST_URLS if fast else KD_URLS
+    if time.time() < KD_DOWN_UNTIL[0]:
+        if not fast:
+            KD_HEALTHY[0] = False
+        _health_fail("kd", "no answer")
+        print(f"  [KD{'-fast' if fast else ''}] skipped — store not answering, next try in {KD_DOWN_UNTIL[0] - time.time():.0f}s")
+        return []
     healthy, failed = [True], []
     t0 = time.time()
     got, dead = [0], [0]           # v18.12: shelves read / timed out this scrape
@@ -5308,6 +5317,8 @@ def scrape_karzanddolls(fast: bool = False) -> list[dict]:
                 healthy[0] = False
     if not fast:
         KD_HEALTHY[0] = healthy[0]
+    if not got[0] and dead[0] >= min(len(urls), KD_DEAD_AFTER if KD_DEAD_AFTER > 0 else len(urls)) and KD_DOWN_BACKOFF_S > 0:
+        KD_DOWN_UNTIL[0] = time.time() + KD_DOWN_BACKOFF_S
     # v17.3: pages are read in a fixed order — the chase shelf first — so a car
     # listed on two shelves always comes out the same way (with its chase tag)
     order = sorted(urls, key=lambda u: 0 if u[len(_KD):].rstrip("/") in _KD_CHASE_SHELVES else 1)
