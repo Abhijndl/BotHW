@@ -10740,19 +10740,18 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-14T14:15:00",
+    "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-14T14:25:20",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -13005,9 +13004,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-14T14:15:00",
+    "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-14T10:00:48",
@@ -13021,7 +13020,7 @@
       "2026-12-14T04:54:23",
       "2026-12-14T09:46:34"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_21827562": {
     "stock": "out_of_stock",
@@ -14853,16 +14852,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797258617
+        "ok": 1797258968
       },
       "fc_www": {
-        "ok": 1797258680
+        "ok": 1797258976
       },
       "fc_cart": {
-        "ok": 1797258681
+        "ok": 1797258978
       },
       "kd": {
-        "ok": 1797258680
+        "ok": 1797258977
       }
     },
     "sent": [
@@ -15585,7 +15584,7 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_21993932": {
     "stock": "in_stock",
@@ -16272,13 +16271,12 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-14T14:15:00",
+    "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-14T14:25:20",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16286,7 +16284,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -17649,7 +17647,7 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_24473474": {
     "stock": "out_of_stock",
@@ -22147,7 +22145,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "mg_f20f0434-4471-4539-8540-e3ad47600ced": {
     "stock": "in_stock",
@@ -27963,7 +27961,7 @@
     "fc_pgin": "2026-12-14T10:30:00"
   },
   "fc_22063529": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Majorette Mercedes AMG GT63 Deluxe Die Cast Toy Car - Grey",
     "price": "₹539",
     "source": "firstcry",
@@ -27978,14 +27976,15 @@
     "fc_listed_at": "2026-12-14T14:30:00",
     "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-13T08:03:09",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-13T08:03:54",
     "fc_lst_seen": "2026-12-14T14:30:00",
+    "fc_gone": "2026-12-14T14:35:33",
     "alert_log": [
       "2026-12-13T07:31:16",
       "2026-12-13T07:52:49"
@@ -31170,7 +31169,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_25052396": {
     "stock": "out_of_stock",
@@ -31503,13 +31502,13 @@
     "fc_listed_at": "2026-12-14T14:30:00",
     "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "last unit",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-08T18:49:50",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-14T10:56:09",
     "fc_lst_seen": "2026-12-14T14:30:00",
     "fc_gone": "2026-12-14T11:58:42",
@@ -31893,7 +31892,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_25045663": {
     "stock": "in_stock",
@@ -31922,7 +31921,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_25045658": {
     "stock": "out_of_stock",
@@ -31938,9 +31937,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-14T10:15:00",
-    "fc_api_seen_at": "2026-12-14T14:15:00",
+    "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T02:47:33",
@@ -31954,10 +31953,10 @@
       "2026-12-13T18:40:06",
       "2026-12-14T02:38:12"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_25045657": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Corvette C7 Z06 (Hw Night Speed Series) Die Cast Model - White",
     "price": "₹165",
     "source": "firstcry",
@@ -31972,15 +31971,16 @@
     "fc_listed_at": "2026-12-14T14:15:00",
     "fc_api_seen_at": "2026-12-14T14:15:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T05:29:11",
     "fc_off": "2026-12-14T14:26:06",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T05:16:51",
     "fc_lst_seen": "2026-12-14T06:30:00",
+    "fc_gone": "2026-12-14T14:31:56",
     "alert_log": [
       "2026-12-13T18:09:02",
       "2026-12-13T18:40:48",
@@ -32016,7 +32016,7 @@
     "alert_log": [
       "2026-12-13T18:12:16"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_25045654": {
     "stock": "out_of_stock",
@@ -32064,9 +32064,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-14T09:45:00",
-    "fc_api_seen_at": "2026-12-14T14:15:00",
+    "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T08:33:38",
@@ -32081,7 +32081,7 @@
       "2026-12-14T07:04:47",
       "2026-12-14T08:06:29"
     ],
-    "fc_pgin": "2026-12-14T14:15:00",
+    "fc_pgin": "2026-12-14T14:30:00",
     "fc_big_at": "2026-12-14T13:48:30"
   },
   "fc_25045642": {
@@ -32130,9 +32130,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-14T12:30:00",
-    "fc_api_seen_at": "2026-12-14T14:15:00",
+    "fc_api_seen_at": "2026-12-14T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-14T05:08:44",
@@ -32148,7 +32148,7 @@
       "2026-12-13T18:54:27",
       "2026-12-14T04:45:14"
     ],
-    "fc_pgin": "2026-12-14T14:15:00"
+    "fc_pgin": "2026-12-14T14:30:00"
   },
   "fc_19991405": {
     "stock": "out_of_stock",
