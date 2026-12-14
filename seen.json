@@ -10740,19 +10740,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-14T14:45:00",
+    "fc_api_seen_at": "2026-12-14T15:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-14T14:50:44",
+    "fc_off": "2026-12-14T15:05:08",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-14T14:45:00"
+    "fc_pgin": "2026-12-14T15:00:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -13285,7 +13285,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹155",
+    "price": "₹156",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14235,7 +14235,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14853,16 +14853,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797260413
+        "ok": 1797260764
       },
       "fc_www": {
-        "ok": 1797260479
+        "ok": 1797260772
       },
       "fc_cart": {
-        "ok": 1797260480
+        "ok": 1797260773
       },
       "kd": {
-        "ok": 1797260480
+        "ok": 1797260773
       }
     },
     "sent": [
@@ -16276,13 +16276,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-14T14:45:00",
+    "fc_api_seen_at": "2026-12-14T15:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-14T14:50:44",
+    "fc_off": "2026-12-14T15:05:08",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16290,7 +16290,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-14T14:45:00"
+    "fc_pgin": "2026-12-14T15:00:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -16467,7 +16467,6 @@
     "fc_gid": "24472644",
     "fc_phantom": "2026-12-06T17:41:14",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-13T19:21:02",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "fc_gone": "2026-12-06T17:41:14",
@@ -17631,7 +17630,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -22151,7 +22150,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-14T14:45:00"
+    "fc_pgin": "2026-12-14T15:00:00"
   },
   "mg_f20f0434-4471-4539-8540-e3ad47600ced": {
     "stock": "in_stock",
@@ -23294,7 +23293,6 @@
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -23321,7 +23319,6 @@
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -23348,7 +23345,6 @@
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -23375,7 +23371,6 @@
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -23403,7 +23398,6 @@
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-02T13:24:46",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-14T09:22:59",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "fc_gone": "2026-12-14T10:07:21",
@@ -27982,7 +27976,7 @@
     "fc_listed_at": "2026-12-14T15:00:00",
     "fc_api_seen_at": "2026-12-14T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-13T08:03:09",
@@ -29312,7 +29306,6 @@
     "fc_phantom": "2026-12-14T05:42:03",
     "fc_off": "2026-12-14T14:55:00",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-12-14T07:35:48",
     "fc_lst_seen": "2026-12-14T09:45:00",
     "alert_log": [
@@ -30907,12 +30900,13 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-13T22:15:00",
-    "fc_api_seen_at": "2026-12-14T14:45:00",
+    "fc_api_seen_at": "2026-12-14T15:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24700957",
     "fc_phantom": "2026-12-10T04:40:47",
+    "fc_off": "2026-12-14T15:02:04",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T04:45:42",
@@ -30920,7 +30914,7 @@
     "alert_log": [
       "2026-12-14T11:08:17"
     ],
-    "fc_pgin": "2026-12-14T14:45:00"
+    "fc_pgin": "2026-12-14T15:00:00"
   },
   "fc_24700957": {
     "stock": "out_of_stock",
@@ -31104,7 +31098,7 @@
       "2026-12-12T20:39:29",
       "2026-12-12T21:33:42"
     ],
-    "fc_pgin": "2026-12-14T14:45:00"
+    "fc_pgin": "2026-12-14T15:00:00"
   },
   "kd_QJgnwDdNl6": {
     "stock": "out_of_stock",
@@ -31402,7 +31396,7 @@
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -31507,7 +31501,7 @@
     "fc_listed_at": "2026-12-14T15:00:00",
     "fc_api_seen_at": "2026-12-14T15:00:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-08T18:49:50",
@@ -31639,7 +31633,6 @@
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-26T04:30:17",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-26T04:30:08",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -31698,7 +31691,6 @@
     "fc_phantom": "2026-12-14T06:17:15",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
-    "fc_svc": "0",
     "fc_lst_on": "2026-12-14T10:25:49",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "last_ring": "2026-12-14T06:15:34",
@@ -31799,7 +31791,6 @@
     "fc_gid": "25045670",
     "fc_phantom": "2026-11-25T12:28:20",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-11-25T12:14:58",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -31862,7 +31853,6 @@
     "fc_phantom": "2026-11-27T10:31:00",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "y",
-    "fc_svc": "1",
     "fc_lst_on": "2026-12-09T09:52:43",
     "fc_lst_seen": "2026-12-14T15:00:00",
     "alert_log": [
@@ -31997,7 +31987,7 @@
   "fc_25045655": {
     "stock": "in_stock",
     "name": "Hot Wheels Ford F-150 Lightning Super truck Die Cast Model White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-ford-f-150-lightning-super-truck-die-cast-model-white/25045655/product-detail",
     "first_seen": "2026-11-24T15:00:00",
