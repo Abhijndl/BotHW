@@ -14856,16 +14856,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797274205
+        "ok": 1797274571
       },
       "fc_www": {
-        "ok": 1797274290
+        "ok": 1797274579
       },
       "fc_cart": {
-        "ok": 1797274291
+        "ok": 1797274580
       },
       "kd": {
-        "ok": 1797274283
+        "ok": 1797274580
       }
     },
     "sent": [
@@ -16974,7 +16974,7 @@
     "fc_lst": "out",
     "fc_gid": "24473477",
     "fc_phantom": "2026-12-08T18:27:01",
-    "fc_off": "2026-12-14T18:44:40",
+    "fc_off": "2026-12-14T18:56:08",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T08:37:06",
@@ -17569,7 +17569,7 @@
   "fc_24476471": {
     "stock": "in_stock",
     "name": "Hot Wheels Mcmurtry Spirling Die Cast Car #25/250 -Dark Green",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mcmurtry-spirling-die-cast-car-25-250-dark-green/24476471/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -17595,9 +17595,9 @@
     "fc_pgin": "2026-12-14T18:00:00"
   },
   "fc_24475737": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels 24/Seven Die cast car 38/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-24-seven-die-cast-car-38-250-blue/24475737/product-detail",
     "first_seen": "2026-09-19T19:36:05",
@@ -17609,14 +17609,15 @@
     "fc_listed_at": "2026-12-14T18:45:00",
     "fc_api_seen_at": "2026-12-14T18:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24473732",
     "fc_phantom": "2026-11-24T05:31:23",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T18:07:27",
     "fc_lst_seen": "2026-12-14T18:45:00",
+    "fc_gone": "2026-12-14T18:52:29",
     "alert_log": [
       "2026-12-14T06:14:22"
     ],
@@ -17901,7 +17902,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -22857,6 +22858,7 @@
     "fc_lst": "out",
     "fc_gid": "24235310",
     "fc_phantom": "2026-12-04T23:02:00",
+    "fc_off": "2026-12-14T18:52:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -22864,7 +22866,7 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-12T04:00:00"
+    "fc_pgin": "2026-12-14T18:45:00"
   },
   "fc_22623490": {
     "stock": "out_of_stock",
@@ -28038,9 +28040,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-14T08:00:00",
-    "fc_api_seen_at": "2026-12-14T18:30:00",
+    "fc_api_seen_at": "2026-12-14T18:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-13T08:01:42",
@@ -28159,9 +28161,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T07:30:00",
-    "fc_api_seen_at": "2026-12-14T18:30:00",
+    "fc_api_seen_at": "2026-12-14T18:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "22005522",
     "fc_phantom": "2026-12-03T08:42:14",
@@ -30646,6 +30648,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-14T18:52:17",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
