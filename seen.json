@@ -14272,7 +14272,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T12:00:00"
+    "fc_pgin": "2026-12-15T12:15:00"
   },
   "fc_24473723": {
     "stock": "out_of_stock",
@@ -14383,7 +14383,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T12:00:00"
+    "fc_pgin": "2026-12-15T12:15:00"
   },
   "fc_24473515": {
     "stock": "in_stock",
@@ -14411,7 +14411,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T12:00:00"
+    "fc_pgin": "2026-12-15T12:15:00"
   },
   "fc_24453129": {
     "stock": "out_of_stock",
@@ -14964,7 +14964,7 @@
       "wa": "",
       "call": "Checking Authorization for …... Using bot: @CallMeBot_API8 Autorization OK User:… Text to speech:Hello! This is your Hot Wheels tracker. Calls are working. When a car on your list comes in stock, your phone will ring like this, and the alert is in Telegram. Converting mp3 file. Starting Telegram Audio Call. Checking if line is busy... Script started! Script ended before Timeout. Result: Call Rejected by user End.-"
     },
-    "ring_call": "2026-12-15T10:12:39",
+    "ring_call": "2026-12-15T12:22:42",
     "fc_fresh": {
       "s": "none",
       "since": "2026-11-22T13:30:00"
@@ -14986,16 +14986,17 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797337206
+        "ok": 1797337565
       },
       "fc_www": {
-        "ok": 1797337268
+        "ok": 1797337566
       },
       "fc_cart": {
-        "ok": 1797337269
+        "ok": 1797337567
       },
       "kd": {
-        "ok": 1797337255
+        "ok": 1797337255,
+        "since": 1797337255
       }
     },
     "sent": [
@@ -15227,7 +15228,10 @@
       1797335944,
       1797336096,
       1797336302,
-      1797337096
+      1797337096,
+      1797337362,
+      1797337372,
+      1797337481
     ],
     "digest_on": "2026-12-14",
     "big_shadow": [
@@ -16473,13 +16477,13 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T22:00:00",
-    "fc_api_seen_at": "2026-12-15T12:00:00",
+    "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-15T12:09:07",
+    "fc_off": "2026-12-15T12:24:12",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -16487,7 +16491,7 @@
     "alert_log": [
       "2026-12-04T23:03:44"
     ],
-    "fc_pgin": "2026-12-15T12:00:00"
+    "fc_pgin": "2026-12-15T12:15:00"
   },
   "fc_23811697": {
     "stock": "out_of_stock",
@@ -17575,7 +17579,7 @@
   "fc_24525300": {
     "stock": "in_stock",
     "name": "Hot Wheels Hot Meals Die Cast Toy Truck - Red",
-    "price": "₹478",
+    "price": "₹477",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hot-meals-die-cast-toy-truck-red/24525300/product-detail",
     "first_seen": "2026-09-19T03:32:25",
@@ -18381,7 +18385,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -21744,7 +21748,7 @@
     "fc_listed_at": "2026-12-15T12:15:00",
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -26959,7 +26963,7 @@
     "fc_listed_at": "2026-12-15T12:15:00",
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24854849",
     "fc_phantom": "2026-10-26T16:32:40",
@@ -26983,9 +26987,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T07:00:00",
-    "fc_api_seen_at": "2026-12-10T07:00:00",
+    "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24854849",
     "fc_phantom": "2026-11-29T07:13:26",
@@ -26997,11 +27001,11 @@
     "alert_log": [
       "2026-12-10T04:56:32"
     ],
-    "fc_pgin": "2026-12-10T07:00:00",
+    "fc_pgin": "2026-12-15T12:15:00",
     "fc_cgone": "2026-12-10T06:21:58"
   },
   "fc_24854851": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Car Culture Team Transport #95 '89 Porsche 944 Turbo and 2008 Porsche Cayenne in Orange",
     "price": "₹1259",
     "source": "firstcry",
@@ -27009,28 +27013,27 @@
     "first_seen": "2026-10-26T16:15:00",
     "last_seen": "2026-12-15T12:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-09T16:46:29",
+    "last_restock_alert": "2026-12-15T12:22:41",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T18:15:00",
-    "fc_api_seen_at": "2026-12-10T07:00:00",
+    "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24854849",
     "fc_phantom": "2026-12-09T17:01:03",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-15T12:23:17",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-06T17:21:01",
     "fc_lst_seen": "2026-12-06T18:15:00",
-    "last_ring": "2026-12-09T16:46:30",
-    "fc_gone": "2026-12-09T17:01:03",
+    "last_ring": "2026-12-15T12:22:42",
     "alert_log": [
-      "2026-12-09T16:46:29"
+      "2026-12-15T12:22:41"
     ],
-    "fc_pgin": "2026-12-10T07:00:00",
-    "fc_cgone": "2026-12-09T17:01:03"
+    "fc_pgin": "2026-12-15T12:15:00"
   },
   "mg_e776abc8-3533-4c2f-a573-6dbc47b8f435": {
     "stock": "out_of_stock",
@@ -28669,6 +28672,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-15T12:21:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29698,7 +29702,7 @@
     "fc_cgone": "2026-11-22T15:51:07"
   },
   "fc_23934639": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Mercedes Benz E class All Terrain City Premium Die cast Vehicles - Beige",
     "price": "₹404",
     "source": "firstcry",
@@ -29713,15 +29717,14 @@
     "fc_listed_at": "2026-12-15T12:15:00",
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
-    "fc_lst": "out",
+    "fc_live": "ok",
+    "fc_lst": "list",
     "fc_gid": "23934639",
     "fc_phantom": "2026-12-15T12:21:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-15T12:10:41",
     "fc_lst_seen": "2026-12-15T12:15:00",
-    "fc_gone": "2026-12-15T12:21:08",
     "alert_log": [
       "2026-12-15T11:32:14",
       "2026-12-15T12:05:01"
@@ -32848,7 +32851,7 @@
     "fc_listed_at": "2026-12-15T12:15:00",
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-15T12:02:28",
@@ -33244,7 +33247,7 @@
   "fc_25053202": {
     "stock": "in_stock",
     "name": "Hot Wheels Limited Grip Die Cast Pickup Truck (Hw Sketch Mode Series) #23/250 - White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-limited-grip-die-cast-pickup-truck-hw-sketch-mode-series-23-250-white/25053202/product-detail",
     "first_seen": "2026-11-25T14:00:00",
@@ -33364,7 +33367,7 @@
   "fc_25053198": {
     "stock": "in_stock",
     "name": "Hot Wheels Night Shifter Die cast vehicle (Nightspeed series) #12/250 - Purple",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-night-shifter-die-cast-vehicle-nightspeed-series-12-250-purple/25053198/product-detail",
     "first_seen": "2026-11-25T14:00:00",
@@ -33746,7 +33749,7 @@
   "fc_25053197": {
     "stock": "in_stock",
     "name": "Hot Wheels Lil'Mad die cast car (Rod Squad Series) #17/250 -Black",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-lil-mad-die-cast-car-rod-squad-series-17-250-black/25053197/product-detail",
     "first_seen": "2026-11-27T20:00:00",
@@ -33799,7 +33802,7 @@
   "fc_25053203": {
     "stock": "in_stock",
     "name": "Hot Wheels Kowloon'D Hypervan Die Cast Vehicle (Hw Heavyweights) #8/250 - White & Red",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-kowloon-d-hypervan-die-cast-vehicle-hw-heavyweights-8-250-white-and-red/25053203/product-detail",
     "first_seen": "2026-11-27T20:00:00",
@@ -34322,7 +34325,7 @@
     "fc_cgone": "2026-12-15T08:05:24"
   },
   "fc_22005521": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Mercedes-AMG Premium Die Cast Cars - Grey",
     "price": "₹404",
     "source": "firstcry",
@@ -34330,27 +34333,26 @@
     "first_seen": "2026-12-10T03:30:00",
     "last_seen": "2026-12-15T12:15:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-10T03:41:22",
+    "last_restock_alert": "2026-12-15T12:22:51",
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T07:30:00",
-    "fc_api_seen_at": "2026-12-15T12:00:00",
+    "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "22005521",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-15T12:23:17",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-10T03:42:07",
     "fc_lst_seen": "2026-12-10T07:30:00",
-    "fc_gone": "2026-12-10T07:01:05",
     "alert_log": [
-      "2026-12-10T03:41:22"
+      "2026-12-15T12:22:51"
     ],
-    "fc_pgin": "2026-12-15T12:00:00",
-    "fc_open_at": "2026-12-10T03:41:22",
-    "fc_cgone": "2026-12-10T07:01:05"
+    "fc_pgin": "2026-12-15T12:15:00",
+    "fc_open_at": "2026-12-10T03:41:22"
   },
   "fc_22064004": {
     "stock": "out_of_stock",
@@ -34368,13 +34370,14 @@
     "fc_listed_at": "2026-12-15T12:15:00",
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "22005521",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-12-10T03:42:07",
     "fc_lst_seen": "2026-12-13T03:30:00",
     "fc_gone": "2026-12-12T22:46:44",
+    "fc_landed": "2026-12-15T12:24:49",
     "fc_pgin": "2026-12-13T03:30:00",
     "fc_cgone": "2026-12-12T22:46:44"
   },
@@ -34409,9 +34412,9 @@
     "fc_big_at": "2026-12-15T11:29:06"
   },
   "fc_22064003": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Mercedes-AMG GLC63 S Premium Die Cast Free Wheel Moving Car - Green",
-    "price": "₹449",
+    "price": "₹404",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-mercedes-amg-glc63-s-premium-die-cast-free-wheel-moving-car-green/22064003/product-detail",
     "first_seen": "2026-12-10T03:30:00",
@@ -34424,15 +34427,15 @@
     "fc_listed_at": "2026-12-15T12:15:00",
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
-    "fc_lst": "out",
+    "fc_live": "ok",
+    "fc_lst": "list",
     "fc_gid": "22005521",
     "fc_phantom": "2026-12-15T12:21:09",
     "fc_cart": "y",
     "fc_svc": "1",
-    "fc_lst_on": "2026-12-10T03:42:07",
-    "fc_lst_seen": "2026-12-12T10:00:00",
-    "fc_gone": "2026-12-15T12:21:08",
+    "fc_lst_on": "2026-12-15T12:21:50",
+    "fc_lst_seen": "2026-12-15T12:15:00",
+    "fc_gone": "2026-12-15T12:23:17",
     "alert_log": [
       "2026-12-15T11:59:03",
       "2026-12-15T12:18:15"
@@ -34486,10 +34489,9 @@
     "fc_api_seen_at": "2026-12-15T12:15:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_lst": "list",
     "fc_gid": "22005521",
     "fc_phantom": "2026-12-10T08:53:17",
-    "fc_off": "2026-12-15T12:21:08",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-15T12:10:41",
