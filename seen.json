@@ -10819,7 +10819,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T07:44:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -13389,7 +13388,7 @@
   "fc_24236114": {
     "stock": "in_stock",
     "name": "Hot Wheels HW Test Ride Toy Car Die-Cast Vehicle Yellow & Orange",
-    "price": "₹156",
+    "price": "₹155",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-hw-test-ride-toy-car-die-cast-vehicle-yellow-and-orange/24236114/product-detail",
     "first_seen": "2026-09-14T04:32:34",
@@ -14349,7 +14348,7 @@
   "fc_24473512": {
     "stock": "in_stock",
     "name": "Hot Wheels Datsun 620 Die-Cast Toy Car -Purple",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-620-die-cast-toy-car-purple/24473512/product-detail",
     "first_seen": "2026-09-17T04:21:12",
@@ -14976,16 +14975,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797321003
+        "ok": 1797321370
       },
       "fc_www": {
-        "ok": 1797321101
+        "ok": 1797321394
       },
       "fc_cart": {
-        "ok": 1797321101
+        "ok": 1797321396
       },
       "kd": {
-        "ok": 1797321093
+        "ok": 1797321395
       }
     },
     "sent": [
@@ -16018,6 +16017,10 @@
       {
         "t": "2026-12-15T07:32:54",
         "id": "fc_24514786"
+      },
+      {
+        "t": "2026-12-15T07:54:17",
+        "id": "fc_24178925"
       }
     ]
   },
@@ -16754,7 +16757,6 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T07:44:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -18142,7 +18144,7 @@
   "fc_24473509": {
     "stock": "in_stock",
     "name": "Hot Wheels Party Wagon Die-Cast Toy Car - Yellow",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-party-wagon-die-cast-toy-car-yellow/24473509/product-detail",
     "first_seen": "2026-09-19T22:41:12",
@@ -23804,11 +23806,11 @@
     "fc_listed_at": "2026-12-15T07:45:00",
     "fc_api_seen_at": "2026-12-15T07:45:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-08T08:39:27",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-15T06:48:25",
     "fc_lst_seen": "2026-12-15T07:45:00",
@@ -24925,7 +24927,7 @@
   "fc_24776089": {
     "stock": "in_stock",
     "name": "Hot Wheels Time shifter (109/250) Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-time-shifter-109-250-toy-car-yellow/24776089/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -25923,7 +25925,7 @@
   "fc_24783697": {
     "stock": "in_stock",
     "name": "Hot Wheel RIDGE CREST GT (246/250) Toy Car - GREEN",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheel-ridge-crest-gt-246-250-toy-car-green/24783697/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -29429,23 +29431,24 @@
     "fc_listed_at": "2026-12-15T07:45:00",
     "fc_api_seen_at": "2026-12-15T07:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
-    "fc_lst": "cat",
+    "fc_live": "not in cart",
+    "fc_lst": "out",
     "fc_gid": "24178925",
     "fc_phantom": "2026-12-15T07:34:25",
+    "fc_off": "2026-12-15T07:54:42",
     "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-15T05:31:09",
     "fc_lst_seen": "2026-12-15T07:15:00",
     "last_ring": "2026-12-15T04:52:37",
-    "fc_gone": "2026-12-15T07:34:25",
+    "fc_gone": "2026-12-15T07:55:03",
     "alert_log": [
       "2026-12-15T04:52:34",
       "2026-12-15T06:41:23",
       "2026-12-15T07:20:15"
     ],
     "fc_pgin": "2026-12-15T07:45:00",
-    "fc_cgone": "2026-12-15T07:34:25"
+    "fc_cgone": "2026-12-15T07:55:03"
   },
   "fc_24178921": {
     "stock": "in_stock",
@@ -30017,7 +30020,7 @@
     "fc_listed_at": "2026-12-15T07:45:00",
     "fc_api_seen_at": "2026-12-15T07:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "22618401",
     "fc_phantom": "2026-12-15T07:15:28",
@@ -30127,7 +30130,7 @@
     "fc_cgone": "2026-12-15T05:07:31"
   },
   "fc_24961457": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Premium 1:64 Scale Formula 1 2025 Atlassian Williams Racing #23 Die cast model car- Blue",
     "price": "₹719",
     "source": "firstcry",
@@ -30142,19 +30145,22 @@
     "fc_listed_at": "2026-12-14T10:15:00",
     "fc_api_seen_at": "2026-12-15T07:45:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-15T05:07:31",
-    "fc_cart": "y",
+    "fc_off": "2026-12-15T07:52:25",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T10:09:40",
     "fc_lst_seen": "2026-12-14T10:15:00",
+    "fc_gone": "2026-12-15T07:53:41",
     "alert_log": [
       "2026-12-15T04:50:09",
       "2026-12-15T07:21:06"
     ],
-    "fc_pgin": "2026-12-15T07:45:00"
+    "fc_pgin": "2026-12-15T07:45:00",
+    "fc_cgone": "2026-12-15T07:53:41"
   },
   "fc_24961456": {
     "stock": "out_of_stock",
@@ -32466,7 +32472,7 @@
     "fc_listed_at": "2026-12-15T07:45:00",
     "fc_api_seen_at": "2026-12-15T07:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-15T04:58:47",
@@ -34420,13 +34426,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T07:30:00",
-    "fc_api_seen_at": "2026-12-15T07:30:00",
+    "fc_api_seen_at": "2026-12-15T07:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "23934557",
     "fc_phantom": "2026-12-10T06:47:47",
-    "fc_off": "2026-12-15T07:44:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T05:05:54",
@@ -34434,7 +34439,7 @@
     "alert_log": [
       "2026-12-15T06:22:19"
     ],
-    "fc_pgin": "2026-12-15T07:30:00"
+    "fc_pgin": "2026-12-15T07:45:00"
   },
   "fc_23934554": {
     "stock": "out_of_stock",
