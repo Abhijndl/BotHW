@@ -28,8 +28,6 @@ jobs:
       - name: Run probe
         env:
           PROBE_ONLY: ${{ vars.PROBE_ONLY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python probe.py 2>&1 | tee probe_log.txt
       - name: Save report to the probe branch
         if: always()
