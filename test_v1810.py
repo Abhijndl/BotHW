@@ -29,7 +29,7 @@ VER = B.FC_API_STOCK_VER
 def case(name, n, alerts, last_min, big_at=""):
     pid = "fc_1"
     prev = {"stock": "out_of_stock", "name": name, "source": "firstcry", "alerted_new": True, "auto_watch": True,
-            "stock_ver": VER, "fc_trusted": True, "fc_cart": "n", "fc_gone": ago(5),
+            "stock_ver": VER, "fc_trusted": True, "fc_cart": "n", "fc_gone": ago(5), "fc_cgone": ago(5),
             "last_restock_alert": ago(last_min), "alert_log": [ago(m) for m in alerts]}
     if big_at:
         prev["fc_big_at"] = big_at
