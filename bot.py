@@ -386,13 +386,42 @@ def _tg_send(idx: int, msg: str, markup: dict | None = None) -> bool:
     return False
 
 
+TG_MAX_CHARS = 4000     # v18.14: Telegram refuses messages over 4096 (15 Dec: a 60-car KND list was lost)
+
+
+def _tg_parts(msg: str) -> list:
+    """Split a long message at line breaks into parts Telegram accepts."""
+    if len(msg) <= TG_MAX_CHARS:
+        return [msg]
+    parts, cur = [], ""
+    for line in msg.split("\n"):
+        while len(line) > TG_MAX_CHARS:
+            if cur:
+                parts.append(cur)
+                cur = ""
+            parts.append(line[:TG_MAX_CHARS])
+            line = line[TG_MAX_CHARS:]
+        if cur and len(cur) + 1 + len(line) > TG_MAX_CHARS:
+            parts.append(cur)
+            cur = line
+        else:
+            cur = f"{cur}\n{line}" if cur else line
+    if cur:
+        parts.append(cur)
+    return parts
+
+
 def tg(msg: str, markup: dict | None = None) -> None:
     if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_IDS):
         print("[TG] (no creds) " + msg[:200]); return
     ok = 0
+    parts = _tg_parts(msg)
     for i in range(len(TELEGRAM_CHAT_IDS)):
         try:
-            ok += _tg_send(i, msg, markup)
+            sent = 0
+            for j, part in enumerate(parts):
+                sent += bool(_tg_send(i, part, markup if j == len(parts) - 1 else None))
+            ok += sent == len(parts)
         except Exception as e:
             print(f"[TG] chat {i + 1}: {e}")
     print(f"[TG] sent to {ok}/{len(TELEGRAM_CHAT_IDS)} chat(s)")
