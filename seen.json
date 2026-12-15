@@ -10819,7 +10819,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T08:41:42",
+    "fc_off": "2026-12-15T08:53:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14262,7 +14262,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T08:30:00"
+    "fc_pgin": "2026-12-15T08:45:00"
   },
   "fc_24473723": {
     "stock": "out_of_stock",
@@ -14373,7 +14373,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T08:30:00"
+    "fc_pgin": "2026-12-15T08:45:00"
   },
   "fc_24473515": {
     "stock": "in_stock",
@@ -14401,7 +14401,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T08:30:00"
+    "fc_pgin": "2026-12-15T08:45:00"
   },
   "fc_24453129": {
     "stock": "out_of_stock",
@@ -14976,16 +14976,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797324605
+        "ok": 1797324844
       },
       "fc_www": {
-        "ok": 1797324647
+        "ok": 1797324941
       },
       "fc_cart": {
-        "ok": 1797324649
+        "ok": 1797324942
       },
       "kd": {
-        "ok": 1797324649
+        "ok": 1797324942
       }
     },
     "sent": [
@@ -16379,13 +16379,12 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T22:00:00",
-    "fc_api_seen_at": "2026-12-15T08:30:00",
+    "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-15T08:39:47",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -16393,7 +16392,7 @@
     "alert_log": [
       "2026-12-04T23:03:44"
     ],
-    "fc_pgin": "2026-12-15T08:30:00"
+    "fc_pgin": "2026-12-15T08:45:00"
   },
   "fc_23811697": {
     "stock": "out_of_stock",
@@ -16775,7 +16774,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T08:41:42",
+    "fc_off": "2026-12-15T08:53:02",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -17959,7 +17958,7 @@
     "fc_listed_at": "2026-12-15T08:45:00",
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24476138",
     "fc_phantom": "2026-11-19T09:28:53",
@@ -18291,7 +18290,7 @@
   "fc_24476804": {
     "stock": "in_stock",
     "name": "Hot Wheels Cupra e-Racer Die cast Toy car #37/250 - Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-cupra-e-racer-die-cast-toy-car-37-250-blue/24476804/product-detail",
     "first_seen": "2026-09-19T22:56:08",
@@ -23829,13 +23828,13 @@
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
-    "fc_lst": "cat",
+    "fc_lst": "list",
     "fc_gid": "24761907",
     "fc_phantom": "2026-12-08T08:39:27",
     "fc_cart": "n",
     "fc_svc": "0",
-    "fc_lst_on": "2026-12-15T06:48:25",
-    "fc_lst_seen": "2026-12-15T08:15:00",
+    "fc_lst_on": "2026-12-15T08:52:55",
+    "fc_lst_seen": "2026-12-15T08:45:00",
     "fc_gone": "2026-12-10T17:39:01",
     "alert_log": [
       "2026-12-10T17:08:18"
@@ -24684,7 +24683,7 @@
     "fc_listed_at": "2026-12-15T08:45:00",
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-13T18:24:21",
@@ -24928,7 +24927,7 @@
     "fc_listed_at": "2026-12-15T08:45:00",
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24775936",
     "fc_phantom": "2026-12-15T08:07:02",
@@ -27826,12 +27825,12 @@
     "fc_listed_at": "2026-12-15T08:45:00",
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
-    "fc_live": "last unit",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24892748",
     "fc_phantom": "2026-12-15T06:05:57",
     "fc_new_pending": "2026-10-31T12:19:17",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-15T08:30:37",
     "fc_lst_seen": "2026-12-15T08:45:00",
@@ -28565,12 +28564,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T17:00:00",
-    "fc_api_seen_at": "2026-12-15T08:30:00",
+    "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-15T08:39:10",
+    "fc_off": "2026-12-15T08:54:42",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28579,7 +28578,7 @@
     "alert_log": [
       "2026-12-04T23:03:04"
     ],
-    "fc_pgin": "2026-12-15T08:30:00"
+    "fc_pgin": "2026-12-15T08:45:00"
   },
   "fc_22123860": {
     "stock": "out_of_stock",
@@ -28734,7 +28733,7 @@
   "fc_22125600": {
     "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Safari Die-Cast Car White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-bmw-m3-touring-safari-die-cast-car-white/22125600/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -29450,7 +29449,7 @@
     "fc_listed_at": "2026-12-15T08:45:00",
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "24178925",
     "fc_phantom": "2026-12-15T07:34:25",
@@ -31250,7 +31249,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T08:30:00"
+    "fc_pgin": "2026-12-15T08:45:00"
   },
   "fc_19991406": {
     "stock": "out_of_stock",
@@ -33064,7 +33063,7 @@
     "fc_listed_at": "2026-12-15T08:45:00",
     "fc_api_seen_at": "2026-12-15T08:45:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-15T02:52:11",
