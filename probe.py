@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Probe #115: Sovereign Scents - how many products are isPartial, and which query returns them."""
-import time
+"""Probe: Karz & Dolls - find new homes of 404 shelves (pre-order-minigt, majorette/premium-cars, majorette/basic-cars)."""
+import re, time
 from curl_cffi import requests as cr
 
 
@@ -8,20 +8,24 @@ def log(*a):
     print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
 
 
-S = "https://www.sovereignscents.in"
-allp, page = [], 1
-while page <= 10:
-    d = cr.get(f"{S}/api/products?limit=1000&page={page}", impersonate="chrome124", timeout=30).json()
-    allp += d.get("products") or []
-    log("page", page, len(d.get("products") or []), d.get("pagination"))
-    if not (d.get("pagination") or {}).get("hasMore"):
-        break
-    page += 1
-part = [p for p in allp if p.get("isPartial")]
-log("total", len(allp), "isPartial", len(part), "in stock", sum(1 for p in part if p.get("inStock")))
-for p in part[:6]:
-    log("   ", str(p.get("name"))[:50], p.get("inStock"), p.get("manuallyDisabled"), [s.get("size") for s in p.get("sizes") or []][:4])
-for q in ["isPartial=true", "partial=true", "partials=true", "partials=only&isPartial=true", "type=Partials"]:
-    d = cr.get(f"{S}/api/products?{q}&limit=1000&page=1", impersonate="chrome124", timeout=30).json()
-    ps = d.get("products") or []
-    log(q, len(ps), "of which partial", sum(1 for p in ps if p.get("isPartial")))
+K = "https://www.karzanddolls.com"
+for p in ["/pre-orders/pre-order-minigt", "/majorette/premium-cars", "/majorette/basic-cars", "/majorette/majorette",
+          "/pre-orders/pre-order-special-stock", "/mini-gt/mini-gt"]:
+    try:
+        r = cr.get(K + p, impersonate="chrome124", timeout=25, allow_redirects=True)
+        log(p, r.status_code, len(r.text), r.url)
+    except Exception as e:
+        log(p, "ERR", type(e).__name__)
+r = cr.get(K + "/", impersonate="chrome124", timeout=25)
+links = sorted(set(re.findall(r'href="(?:https://www\.karzanddolls\.com)?(/[a-z0-9-]+/[a-z0-9-]+)/?"', r.text)))
+log("home", r.status_code, len(links), "two-level links")
+for l in links:
+    if any(w in l for w in ("pre", "majorette", "mini", "order", "special")):
+        log("  ", l)
+log("all:", " ".join(links)[:3000])
+for p in sorted({l for l in links if "pre" in l or "majorette" in l}):
+    try:
+        r2 = cr.get(K + p, impersonate="chrome124", timeout=25)
+        log("try", p, r2.status_code, len(r2.text), r2.text.count("product-detail") or r2.text.count("/product/"))
+    except Exception as e:
+        log("try", p, "ERR", type(e).__name__)
