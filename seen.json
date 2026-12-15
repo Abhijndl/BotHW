@@ -10827,7 +10827,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T16:11:05",
+    "fc_off": "2026-12-15T16:22:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -14986,16 +14986,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797351608
+        "ok": 1797351842
       },
       "fc_www": {
-        "ok": 1797351648
+        "ok": 1797351938
       },
       "fc_cart": {
-        "ok": 1797351649
+        "ok": 1797351939
       },
       "kd": {
-        "ok": 1797351649
+        "ok": 1797351939
       }
     },
     "sent": [
@@ -16516,6 +16516,7 @@
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
+    "fc_off": "2026-12-15T16:21:28",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -16905,7 +16906,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T16:11:05",
+    "fc_off": "2026-12-15T16:22:51",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -18267,7 +18268,7 @@
   "fc_24476435": {
     "stock": "in_stock",
     "name": "Hot Wheels Circle Tracker die-cast toy car #237/250 - LIght Blue",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-circle-tracker-die-cast-toy-car-237-250-light-blue/24476435/product-detail",
     "first_seen": "2026-09-19T22:36:04",
@@ -19074,6 +19075,7 @@
     "fc_lst": "out",
     "fc_gid": "24514779",
     "fc_phantom": "2026-12-14T19:38:56",
+    "fc_off": "2026-12-15T16:23:52",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-15T08:30:37",
@@ -28711,6 +28713,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
+    "fc_off": "2026-12-15T16:21:28",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -32667,7 +32670,7 @@
     "fc_listed_at": "2026-12-15T16:15:00",
     "fc_api_seen_at": "2026-12-15T16:15:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-14T08:28:19",
