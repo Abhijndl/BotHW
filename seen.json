@@ -5263,7 +5263,7 @@
     "fc_listed_at": "2026-12-15T05:30:00",
     "fc_api_seen_at": "2026-12-15T05:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "23345759",
     "fc_phantom": "2026-11-04T10:42:25",
@@ -14976,13 +14976,13 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797312617
+        "ok": 1797312962
       },
       "fc_www": {
-        "ok": 1797312708
+        "ok": 1797313014
       },
       "fc_cart": {
-        "ok": 1797312705
+        "ok": 1797313012
       },
       "kd": {
         "ok": 1797312372,
@@ -23944,7 +23944,7 @@
   "fc_24761947": {
     "stock": "in_stock",
     "name": "Hot Wheels Long Bloc Die Cast Free Wheel Toy Car - Teal Blue & Black",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-long-bloc-die-cast-free-wheel-toy-car-teal-blue-and-black/24761947/product-detail",
     "first_seen": "2026-10-13T13:45:00",
@@ -27867,7 +27867,7 @@
     "alert_log": [
       "2026-12-04T23:04:57"
     ],
-    "fc_pgin": "2026-12-15T05:15:00"
+    "fc_pgin": "2026-12-15T05:30:00"
   },
   "kd_8JNqyyrN4Q": {
     "stock": "out_of_stock",
@@ -28664,13 +28664,13 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-13T22:00:00",
-    "fc_api_seen_at": "2026-12-15T05:15:00",
+    "fc_api_seen_at": "2026-12-15T05:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "22176036",
     "fc_phantom": "2026-12-10T07:07:52",
-    "fc_off": "2026-12-15T05:22:37",
+    "fc_off": "2026-12-15T05:36:36",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-13T18:51:52",
@@ -28678,7 +28678,7 @@
     "alert_log": [
       "2026-12-15T05:22:09"
     ],
-    "fc_pgin": "2026-12-15T05:15:00"
+    "fc_pgin": "2026-12-15T05:30:00"
   },
   "fc_22063529": {
     "stock": "out_of_stock",
@@ -29150,6 +29150,7 @@
     "fc_lst": "out",
     "fc_gid": "23934600",
     "fc_phantom": "2026-12-04T23:02:00",
+    "fc_off": "2026-12-15T05:33:22",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -29157,7 +29158,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-13T03:30:00"
+    "fc_pgin": "2026-12-15T05:30:00"
   },
   "fc_23963170": {
     "stock": "in_stock",
@@ -29397,13 +29398,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T18:15:00",
-    "fc_api_seen_at": "2026-12-15T05:15:00",
+    "fc_api_seen_at": "2026-12-15T05:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24178921",
     "fc_phantom": "2026-12-10T17:57:53",
-    "fc_off": "2026-12-15T05:23:27",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T05:21:44",
@@ -29411,12 +29411,12 @@
     "alert_log": [
       "2026-12-15T04:52:34"
     ],
-    "fc_pgin": "2026-12-15T05:15:00"
+    "fc_pgin": "2026-12-15T05:30:00"
   },
   "fc_24178920": {
     "stock": "in_stock",
     "name": "Majorette Toyota AE86 GT Apex JDM Legends Premium Die Cast Model Car with Detailed Design - White",
-    "price": "₹449",
+    "price": "₹404",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-toyota-ae86-gt-apex-jdm-legends-premium-die-cast-model-car-with-detailed-design-white/24178920/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -29952,21 +29952,22 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-10T07:30:00",
-    "fc_api_seen_at": "2026-12-15T05:15:00",
+    "fc_api_seen_at": "2026-12-15T05:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "22618401",
     "fc_phantom": "2026-12-15T05:23:53",
+    "fc_off": "2026-12-15T05:33:22",
     "fc_cart": "y",
-    "fc_svc": "0",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-10T04:14:16",
     "fc_lst_seen": "2026-12-10T06:15:00",
     "last_ring": "2026-12-15T05:22:12",
     "alert_log": [
       "2026-12-15T05:22:09"
     ],
-    "fc_pgin": "2026-12-15T05:15:00",
+    "fc_pgin": "2026-12-15T05:30:00",
     "fc_big_at": "2026-12-15T05:26:50"
   },
   "fc_24178933": {
@@ -31030,7 +31031,7 @@
     "fc_lst": "out",
     "fc_gid": "22618403",
     "fc_phantom": "2026-12-13T19:18:04",
-    "fc_off": "2026-12-15T05:22:37",
+    "fc_off": "2026-12-15T05:35:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-13T18:51:52",
@@ -31163,7 +31164,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T05:15:00"
+    "fc_pgin": "2026-12-15T05:30:00"
   },
   "fc_19991406": {
     "stock": "out_of_stock",
@@ -31283,6 +31284,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-15T05:34:14",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -32402,12 +32404,12 @@
     "fc_listed_at": "2026-12-15T05:30:00",
     "fc_api_seen_at": "2026-12-15T05:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "page 0",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-15T04:58:47",
     "fc_new_pending": "2026-11-24T15:10:47",
-    "fc_cart": "n",
+    "fc_cart": "y",
     "fc_lst_on": "2026-12-14T18:06:50",
     "fc_lst_seen": "2026-12-14T18:15:00",
     "last_ring": "2026-12-14T13:42:22",
