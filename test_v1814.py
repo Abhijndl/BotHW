@@ -72,5 +72,23 @@ src = open(spec.origin, encoding="utf-8").read()
 check("fc_cgone is kept in seen.json", "fc_cgone" in src.split("def merge_and_save_seen")[1][:3000])
 check("fc_cgone is set where the cart says no", 'r["fc_cgone"]' in src)
 
+# Telegram's 4096 limit (15 Dec: a 60-car KND list failed "message is too long" and was lost)
+calls = []
+B._tg_send = lambda i, m, mk=None: calls.append((i, m, mk)) or True
+lines = ["🔥 <b>BACK IN STOCK — grab it now</b>"] + [
+    f"  [🏁KD] <b>PREORDER CAR NUMBER {k} WITH A LONG NAME BLISTER PACKAGING [PRE-ORDER]</b> 🎯 📦 400 left  ₹1399\n"
+    f"https://www.karzanddolls.com/details/preorder-car-number-{k}-with-a-long-name?pid=abcdefghij" for k in range(60)]
+big = "\n".join(lines)
+mk = {"inline_keyboard": [[{"text": "x", "callback_data": "m:1"}]]}
+B.tg(big, mk)
+mine = [c for c in calls if c[0] == 0]
+check("long message split under Telegram's limit", len(big) > 4096 and mine and all(len(m) <= 4096 for _, m, _ in mine),
+      [len(m) for _, m, _ in mine])
+check("nothing lost in the split", "\n".join(m for _, m, _ in mine) == big)
+check("buttons only on the last part", mine[-1][2] == mk and all(c[2] is None for c in mine[:-1]))
+calls.clear()
+B.tg("short one", mk)
+check("short message sent as is", calls and calls[0][1] == "short one" and calls[0][2] == mk, calls)
+
 print(f"\n{PASS} passed, {FAIL} failed")
 sys.exit(1 if FAIL else 0)
