@@ -584,7 +584,7 @@ def merge_and_save_seen(seen: dict, current: dict) -> None:
                   "fc_listed_at", "fc_api_seen_at", "fc_trusted", "fc_live", "fc_lst", "fc_gid", "fc_phantom",
                   "fc_new_pending", "fc_pb", "fc_arr", "fc_off", "fc_cart",
                   "fc_svc", "fc_lst_on", "fc_lst_seen", "last_ring", "fc_hold", "fc_gone", "alert_log",
-                  "fc_landed", "fc_pgin", "fc_lopen", "fc_open_at", "fc_big_at"):
+                  "fc_landed", "fc_pgin", "fc_lopen", "fc_open_at", "fc_big_at", "fc_cgone"):
             v = d.get(k, prev.get(k, ""))
             if k in ("hm_verified_at", "fc_listed_at", "fc_api_seen_at", "fc_lst_seen", "fc_pgin") and isinstance(v, str):
                 v = _bucket(v)
@@ -3699,6 +3699,7 @@ def _fc_cart_apply(out: list, prev_fc: dict, word: dict) -> list:
         if not cart_ok:
             # v18: the cart can't send it to you — really gone, so its return is news
             r["fc_gone"] = v.get("fc_gone") or r.get("fc_gone") or time.strftime("%Y-%m-%dT%H:%M:%S")
+            r["fc_cgone"] = v.get("fc_cgone") or r.get("fc_cgone") or r["fc_gone"]     # v18.14: the cart itself said no
         if pageless:
             r["fc_page_unchecked"] = True
             _FC_CY.pop(p, None)
@@ -4893,7 +4894,7 @@ _KD_DEFAULT_URLS = [
     f"{_KD}/mini-gt/mini-gt",
     f"{_KD}/mini-gt/mini-gt-blister-pack",
     f"{_KD}/mini-gt/kaido-house",
-    f"{_KD}/pre-orders/pre-order-minigt",
+    f"{_KD}/pre-orders/pre-order-mini-gt",       # v18.14: KND renamed it (old -minigt 404 since 1 Dec)
     f"{_KD}/pre-orders/pre-order-special-stock",
     # v13: chase cars and KND's "special stocks" shelf (mixed brands — only Hot
     # Wheels / MiniGT / Kaido cards pass the brand checks below), plus the home
@@ -4908,8 +4909,8 @@ _KD_CHASE_LINE_URLS = [
     f"{_KD}/matchbox/matchbox-basic-cars",
     f"{_KD}/matchbox/matchbox-moving-parts",
     f"{_KD}/matchbox/matchbox-superfast",
-    f"{_KD}/majorette/premium-cars",
-    f"{_KD}/majorette/basic-cars",
+    f"{_KD}/majorette/majorette-premium-cars",   # v18.14: renamed by KND (old paths 404)
+    f"{_KD}/majorette/majorette-basic-cars",
     f"{_KD}/majorette/majorette",
 ]
 KD_URLS = ([u.strip() for u in os.getenv("KD_URLS", "").split("|") if u.strip()]
@@ -5020,7 +5021,7 @@ def _kd_pack(path: str, name: str, *fields) -> str:
     if "BLISTER" in text or p.endswith("/mini-gt-blister-pack"):
         return "" if "BLISTER" in up else " [Blister]"
     if "KAIDO" in text or not (re.search(r"\bMINI\s*-?\s*GT\b", text)
-                               or p in ("/mini-gt/mini-gt", "/pre-orders/pre-order-minigt")):
+                               or p in ("/mini-gt/mini-gt", "/pre-orders/pre-order-minigt", "/pre-orders/pre-order-mini-gt")):
         return ""
     return "" if re.search(r"\bBOX\b", up) else " [Box]"
 
@@ -5941,7 +5942,9 @@ FC_BIG_GAP_MIN = float(os.getenv("FC_BIG_GAP_MIN", "60"))         # once per car
 
 
 def _fc_big(d, prev):
+    # v18.14: only after the cart said no since its last alert (14 Dec: RX-7 500 units, its page flickered 1.5 min after an alert)
     return (d.get("source") == "firstcry" and _is_flagged(d) and (d.get("fc_cart_n") or 0) >= FC_BIG_UNITS
+            and bool(prev.get("fc_cgone") or d.get("fc_cgone"))
             and _hours_since(prev.get("fc_big_at", "")) * 60 >= FC_BIG_GAP_MIN)
 
 
@@ -6101,6 +6104,7 @@ def compute_changes(current: dict, seen: dict) -> dict:
                 prev["alert_log"] = (log + [now])[-6:]
         if back:
             d["fc_gone"] = prev["fc_gone"] = ""          # (it's in again: the next sell-out starts afresh)
+            d["fc_cgone"] = prev["fc_cgone"] = ""
 
         # PRICE DROP — guarded. The old rule fired on ANY decrease, so a
         # mis-parsed price flapping between runs (e.g. ₹100 from the club-cash
