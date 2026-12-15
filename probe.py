@@ -1,31 +1,32 @@
 #!/usr/bin/env python3
-"""Probe: Karz & Dolls - find new homes of 404 shelves (pre-order-minigt, majorette/premium-cars, majorette/basic-cars)."""
-import re, time
-from curl_cffi import requests as cr
+"""One-off: tell everyone the Hot Wheels bot alerts that it has stopped (15 Dec). Prints no ids or token."""
+import json, os, re, urllib.error, urllib.request
 
-
-def log(*a):
-    print(f"[{time.strftime('%H:%M:%S', time.gmtime(time.time() + 19800))} IST]", *a, flush=True)
-
-
-K = "https://www.karzanddolls.com"
-for p in ["/pre-orders/pre-order-minigt", "/majorette/premium-cars", "/majorette/basic-cars", "/majorette/majorette",
-          "/pre-orders/pre-order-special-stock", "/mini-gt/mini-gt"]:
-    try:
-        r = cr.get(K + p, impersonate="chrome124", timeout=25, allow_redirects=True)
-        log(p, r.status_code, len(r.text), r.url)
-    except Exception as e:
-        log(p, "ERR", type(e).__name__)
-r = cr.get(K + "/", impersonate="chrome124", timeout=25)
-links = sorted(set(re.findall(r'href="(?:https://www\.karzanddolls\.com)?(/[a-z0-9-]+/[a-z0-9-]+)/?"', r.text)))
-log("home", r.status_code, len(links), "two-level links")
-for l in links:
-    if any(w in l for w in ("pre", "majorette", "mini", "order", "special")):
-        log("  ", l)
-log("all:", " ".join(links)[:3000])
-for p in sorted({l for l in links if "pre" in l or "majorette" in l}):
-    try:
-        r2 = cr.get(K + p, impersonate="chrome124", timeout=25)
-        log("try", p, r2.status_code, len(r2.text), r2.text.count("product-detail") or r2.text.count("/product/"))
-    except Exception as e:
-        log("try", p, "ERR", type(e).__name__)
+tok = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+ids = [c for c in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_CHAT_ID", "")) if c]
+msg = "bot dead 🪾 you have exhausted your all run for this account"
+ok = 0
+for i, c in enumerate(ids):
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage",
+                                         data=json.dumps({"chat_id": c, "text": msg}).encode(),
+                                         headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                ok += json.loads(r.read()).get("ok") is True
+            break
+        except urllib.error.HTTPError as e:
+            try:
+                body = json.loads(e.read() or b"{}")
+            except Exception:
+                body = {}
+            new = (body.get("parameters") or {}).get("migrate_to_chat_id")
+            if new and attempt == 0:
+                c = str(new)
+                continue
+            print(f"chat {i + 1}: failed {e.code} {str(body.get('description', ''))[:60]}")
+            break
+        except Exception as e:
+            print(f"chat {i + 1}: failed {type(e).__name__}")
+            break
+print(f"token set: {bool(tok)}; sent to {ok}/{len(ids)} chat(s)")
