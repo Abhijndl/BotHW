@@ -14986,16 +14986,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797337808
+        "ok": 1797338164
       },
       "fc_www": {
-        "ok": 1797337880
+        "ok": 1797338172
       },
       "fc_cart": {
-        "ok": 1797337880
+        "ok": 1797338173
       },
       "kd": {
-        "ok": 1797337854
+        "ok": 1797338173
       }
     },
     "sent": [
@@ -16136,6 +16136,10 @@
       {
         "t": "2026-12-15T12:12:32",
         "id": "fc_25045653"
+      },
+      {
+        "t": "2026-12-15T12:34:33",
+        "id": "fc_23934555"
       }
     ]
   },
@@ -27018,13 +27022,12 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-06T18:15:00",
-    "fc_api_seen_at": "2026-12-15T12:15:00",
+    "fc_api_seen_at": "2026-12-15T12:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24854849",
     "fc_phantom": "2026-12-09T17:01:03",
-    "fc_off": "2026-12-15T12:23:17",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-06T17:21:01",
@@ -28807,7 +28810,7 @@
   "fc_22618398": {
     "stock": "in_stock",
     "name": "Majorette Audi RS 6 Avant Metal street Cars - Black",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-audi-rs-6-avant-metal-street-cars-black/22618398/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -28836,7 +28839,7 @@
   "fc_22125600": {
     "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Safari Die-Cast Car White",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-bmw-m3-touring-safari-die-cast-car-white/22125600/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -31204,7 +31207,7 @@
   "fc_22618403": {
     "stock": "in_stock",
     "name": "Majorette Nissan Vision Gran Turismo 2020 Metal Street Car Toy - Red",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-nissan-vision-gran-turismo-2020-metal-street-car-toy-red/22618403/product-detail",
     "first_seen": "2026-11-17T14:00:00",
@@ -31473,6 +31476,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
+    "fc_off": "2026-12-15T12:31:57",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -32417,7 +32421,7 @@
   "fc_25045648": {
     "stock": "in_stock",
     "name": "Hot Wheels Tooned Bone Shaker Die Cast Free Wheel Toy Car- Multi colour",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-tooned-bone-shaker-die-cast-free-wheel-toy-car-multi-colour/25045648/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -32446,7 +32450,7 @@
   "fc_25045647": {
     "stock": "in_stock",
     "name": "Hot Wheels Mazda RX-7 Die cast Toy car(NightSpeed Series) Bright Yellow",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-mazda-rx-7-die-cast-toy-car-nightspeed-series-bright-yellow/25045647/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -34342,7 +34346,7 @@
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "22005521",
-    "fc_off": "2026-12-15T12:23:17",
+    "fc_off": "2026-12-15T12:34:19",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T03:42:07",
@@ -34505,7 +34509,7 @@
     "fc_open_at": "2026-12-10T03:41:22"
   },
   "fc_23934555": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Majorette Bugatti Chiron Pur Sport Die Cast Free Wheel Car - Light Green",
     "price": "₹584",
     "source": "firstcry",
@@ -34520,22 +34524,21 @@
     "fc_listed_at": "2026-12-15T12:30:00",
     "fc_api_seen_at": "2026-12-15T12:30:00",
     "fc_trusted": true,
-    "fc_live": "no delivery",
-    "fc_lst": "cat",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "23934555",
     "fc_phantom": "2026-12-15T12:17:46",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-15T12:34:56",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-15T07:25:09",
     "fc_lst_seen": "2026-12-15T12:15:00",
-    "fc_gone": "2026-12-15T12:17:46",
     "alert_log": [
       "2026-12-15T06:44:20",
       "2026-12-15T11:25:45",
       "2026-12-15T12:01:35"
     ],
-    "fc_pgin": "2026-12-15T12:30:00",
-    "fc_cgone": "2026-12-15T12:17:46"
+    "fc_pgin": "2026-12-15T12:30:00"
   },
   "fc_23934557": {
     "stock": "out_of_stock",
@@ -34897,7 +34900,7 @@
   "fc_22618404": {
     "stock": "in_stock",
     "name": "Majorette BMW M3 Touring Metal Street Die Cast Toy Car - Royal Blue",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-bmw-m3-touring-metal-street-die-cast-toy-car-royal-blue/22618404/product-detail",
     "first_seen": "2026-12-15T06:00:00",
