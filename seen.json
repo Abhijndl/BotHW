@@ -10821,19 +10821,19 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-10-05T18:30:00",
-    "fc_api_seen_at": "2026-12-15T14:15:00",
+    "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T14:19:54",
+    "fc_off": "2026-12-15T14:32:36",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_22912945": {
     "stock": "in_stock",
@@ -13115,9 +13115,9 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-15T14:15:00",
+    "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-12-14T10:00:48",
@@ -13131,7 +13131,7 @@
       "2026-12-14T04:54:23",
       "2026-12-14T09:46:34"
     ],
-    "fc_pgin": "2026-12-15T14:15:00",
+    "fc_pgin": "2026-12-15T14:30:00",
     "fc_cgone": "2026-12-14T10:00:48"
   },
   "fc_21827562": {
@@ -14153,7 +14153,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_20886794": {
     "stock": "out_of_stock",
@@ -14986,16 +14986,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797345001
+        "ok": 1797345363
       },
       "fc_www": {
-        "ok": 1797345084
+        "ok": 1797345379
       },
       "fc_cart": {
-        "ok": 1797345085
+        "ok": 1797345381
       },
       "kd": {
-        "ok": 1797345085
+        "ok": 1797345373
       }
     },
     "sent": [
@@ -15237,7 +15237,8 @@
       1797340813,
       1797340926,
       1797340944,
-      1797344453
+      1797344453,
+      1797345272
     ],
     "digest_on": "2026-12-14",
     "big_shadow": [
@@ -16227,7 +16228,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_21993931": {
     "stock": "in_stock",
@@ -16889,13 +16890,13 @@
     "last_price_alert": "2026-11-04T18:02:21",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-21T05:00:00",
-    "fc_api_seen_at": "2026-12-15T14:15:00",
+    "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
-    "fc_off": "2026-12-15T14:19:54",
+    "fc_off": "2026-12-15T14:32:36",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16903,7 +16904,7 @@
     "alert_log": [
       "2026-12-04T23:19:14"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_24473028": {
     "stock": "out_of_stock",
@@ -17062,7 +17063,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_24473460": {
     "stock": "out_of_stock",
@@ -18280,7 +18281,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_24473509": {
     "stock": "in_stock",
@@ -22932,7 +22933,7 @@
     "alert_log": [
       "2026-12-04T23:04:22"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "mg_f20f0434-4471-4539-8540-e3ad47600ced": {
     "stock": "in_stock",
@@ -25070,7 +25071,7 @@
   "fc_24776089": {
     "stock": "in_stock",
     "name": "Hot Wheels Time shifter (109/250) Toy Car - Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-time-shifter-109-250-toy-car-yellow/24776089/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -25151,7 +25152,7 @@
   "fc_24776077": {
     "stock": "in_stock",
     "name": "Hot Wheels Custom / Personnalise 2020 Honda e (115/250) Toy Car White & Black",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-custom-personnalise-2020-honda-e-115-250-toy-car-white-and-black/24776077/product-detail",
     "first_seen": "2026-10-17T17:15:00",
@@ -26071,7 +26072,7 @@
   "fc_24783697": {
     "stock": "in_stock",
     "name": "Hot Wheel RIDGE CREST GT (246/250) Toy Car - GREEN",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheel-ridge-crest-gt-246-250-toy-car-green/24783697/product-detail",
     "first_seen": "2026-10-21T15:15:00",
@@ -31153,7 +31154,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -31496,12 +31497,12 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-15T14:15:00",
+    "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-15T14:19:54",
+    "fc_off": "2026-12-15T14:34:29",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -31509,7 +31510,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -31536,7 +31537,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -31610,7 +31611,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T14:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
@@ -32176,9 +32177,10 @@
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25052440",
     "fc_phantom": "2026-11-30T05:56:01",
+    "fc_off": "2026-12-15T14:32:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T17:31:08",
@@ -32204,8 +32206,9 @@
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "list",
+    "fc_lst": "out",
     "fc_gid": "25045654",
+    "fc_off": "2026-12-15T14:32:09",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-25T13:00:59",
@@ -32408,7 +32411,7 @@
     "alert_log": [
       "2026-12-13T18:12:33"
     ],
-    "fc_pgin": "2026-12-15T14:15:00",
+    "fc_pgin": "2026-12-15T14:30:00",
     "fc_cgone": "2026-12-13T18:15:31"
   },
   "fc_25052718": {
@@ -32427,11 +32430,10 @@
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
     "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_lst": "list",
     "fc_gid": "25052440",
     "fc_phantom": "2026-12-08T20:03:04",
     "fc_new_pending": "2026-11-24T04:10:54",
-    "fc_off": "2026-12-15T14:30:56",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-08T20:07:50",
@@ -32624,12 +32626,13 @@
     "fc_listed_at": "2026-12-15T14:15:00",
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
-    "fc_live": "sold out",
+    "fc_live": "no delivery",
     "fc_lst": "out",
     "fc_gid": "25044731",
     "fc_phantom": "2026-12-15T04:58:47",
     "fc_new_pending": "2026-11-24T15:10:47",
     "fc_cart": "n",
+    "fc_svc": "0",
     "fc_lst_on": "2026-12-15T12:29:41",
     "fc_lst_seen": "2026-12-15T12:45:00",
     "last_ring": "2026-12-14T13:42:22",
@@ -32639,7 +32642,7 @@
       "2026-12-15T04:28:21",
       "2026-12-15T04:58:21"
     ],
-    "fc_pgin": "2026-12-15T12:45:00",
+    "fc_pgin": "2026-12-15T14:30:00",
     "fc_cgone": "2026-12-15T04:58:45"
   },
   "fc_25044731": {
@@ -32700,7 +32703,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T13:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_25045681": {
     "stock": "out_of_stock",
@@ -32749,7 +32752,7 @@
     "fc_listed_at": "2026-12-15T14:30:00",
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "no delivery",
     "fc_lst": "list",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-15T10:12:57",
@@ -32764,7 +32767,7 @@
       "2026-12-15T00:14:19",
       "2026-12-15T10:12:35"
     ],
-    "fc_pgin": "2026-12-15T13:15:00",
+    "fc_pgin": "2026-12-15T14:30:00",
     "fc_open_at": "2026-12-14T06:15:33",
     "fc_cgone": "2026-12-15T10:12:57"
   },
@@ -32818,7 +32821,7 @@
     "fc_listed_at": "2026-12-15T14:30:00",
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-15T02:26:06",
@@ -32864,41 +32867,41 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T13:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_25045671": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels '94 Audi Avant Rs2 Die Cast Car- Yellow",
-    "price": "₹164",
+    "price": "₹165",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-94-audi-avant-rs2-die-cast-car-yellow/25045671/product-detail",
     "first_seen": "2026-11-24T15:00:00",
     "last_seen": "2026-12-15T14:30:00",
     "alerted_new": true,
-    "last_restock_alert": "2026-12-15T11:37:19",
+    "last_restock_alert": "2026-12-15T14:34:31",
     "last_price_alert": "2026-12-10T07:24:42",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-15T12:30:00",
-    "fc_api_seen_at": "2026-12-15T13:15:00",
+    "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
-    "fc_lst": "list",
+    "fc_live": "ok",
+    "fc_lst": "out",
     "fc_gid": "25045670",
     "fc_phantom": "2026-12-15T12:02:28",
-    "fc_cart": "n",
-    "fc_svc": "0",
+    "fc_off": "2026-12-15T14:35:09",
+    "fc_cart": "y",
+    "fc_svc": "1",
     "fc_lst_on": "2026-12-15T12:14:09",
     "fc_lst_seen": "2026-12-15T12:30:00",
-    "fc_gone": "2026-12-15T12:02:28",
     "alert_log": [
       "2026-12-14T22:12:57",
-      "2026-12-15T11:37:19"
+      "2026-12-15T11:37:19",
+      "2026-12-15T14:34:31"
     ],
-    "fc_pgin": "2026-12-15T13:15:00",
+    "fc_pgin": "2026-12-15T14:30:00",
     "fc_open_at": "2026-12-10T07:42:24",
-    "fc_big_at": "2026-12-10T07:45:33",
-    "fc_cgone": "2026-12-15T12:02:28"
+    "fc_big_at": "2026-12-10T07:45:33"
   },
   "fc_25045670": {
     "stock": "in_stock",
@@ -32927,7 +32930,7 @@
     "alert_log": [
       "2026-12-09T09:49:01"
     ],
-    "fc_pgin": "2026-12-15T13:15:00"
+    "fc_pgin": "2026-12-15T14:30:00"
   },
   "fc_25045668": {
     "stock": "in_stock",
@@ -33021,9 +33024,9 @@
     "fc_cgone": "2026-12-15T13:26:42"
   },
   "fc_25045657": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Corvette C7 Z06 (Hw Night Speed Series) Die Cast Model - White",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-corvette-c7-z06-hw-night-speed-series-die-cast-model-white/25045657/product-detail",
     "first_seen": "2026-11-24T15:00:00",
@@ -33036,21 +33039,23 @@
     "fc_listed_at": "2026-12-15T14:30:00",
     "fc_api_seen_at": "2026-12-15T14:30:00",
     "fc_trusted": true,
-    "fc_live": "ok",
-    "fc_lst": "out",
+    "fc_live": "not in cart",
+    "fc_lst": "list",
     "fc_gid": "25045654",
     "fc_phantom": "2026-12-15T07:57:48",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-15T14:30:37",
     "fc_lst_seen": "2026-12-15T14:30:00",
+    "fc_gone": "2026-12-15T14:32:21",
     "alert_log": [
       "2026-12-15T02:52:29",
       "2026-12-15T05:16:47",
       "2026-12-15T07:44:20"
     ],
     "fc_pgin": "2026-12-15T14:30:00",
-    "fc_open_at": "2026-12-14T05:08:44"
+    "fc_open_at": "2026-12-14T05:08:44",
+    "fc_cgone": "2026-12-15T14:32:21"
   },
   "fc_25045655": {
     "stock": "in_stock",
