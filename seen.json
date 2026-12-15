@@ -10817,6 +10817,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-15T05:08:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "alert_log": [
@@ -13102,7 +13103,7 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T16:00:00",
-    "fc_api_seen_at": "2026-12-15T04:45:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "out",
@@ -13118,7 +13119,7 @@
       "2026-12-14T04:54:23",
       "2026-12-14T09:46:34"
     ],
-    "fc_pgin": "2026-12-15T04:45:00",
+    "fc_pgin": "2026-12-15T05:00:00",
     "fc_cgone": "2026-12-14T10:00:48"
   },
   "fc_21827562": {
@@ -14259,7 +14260,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_24473723": {
     "stock": "out_of_stock",
@@ -14370,7 +14371,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_24473515": {
     "stock": "in_stock",
@@ -14398,7 +14399,7 @@
     "alert_log": [
       "2026-12-04T23:00:17"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_24453129": {
     "stock": "out_of_stock",
@@ -14973,16 +14974,16 @@
     "tg_upd": 377047323,
     "health": {
       "mg": {
-        "ok": 1797311046
+        "ok": 1797311404
       },
       "fc_www": {
-        "ok": 1797311149
+        "ok": 1797311468
       },
       "fc_cart": {
-        "ok": 1797311148
+        "ok": 1797311468
       },
       "kd": {
-        "ok": 1797311149
+        "ok": 1797311451
       }
     },
     "sent": [
@@ -16132,7 +16133,7 @@
     "last_price_alert": "2026-11-04T19:19:06",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-14T07:45:00",
-    "fc_api_seen_at": "2026-12-15T04:30:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -16146,7 +16147,7 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-15T04:30:00",
+    "fc_pgin": "2026-12-15T05:00:00",
     "fc_cgone": "2026-12-14T07:05:37"
   },
   "fc_24475139": {
@@ -16273,13 +16274,12 @@
     "last_price_alert": "2026-11-22T14:10:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-12T22:00:00",
-    "fc_api_seen_at": "2026-12-15T04:30:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-22T14:42:48",
-    "fc_off": "2026-12-15T04:42:21",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-12T22:03:22",
@@ -16287,7 +16287,7 @@
     "alert_log": [
       "2026-12-04T23:03:44"
     ],
-    "fc_pgin": "2026-12-15T04:30:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_23811697": {
     "stock": "out_of_stock",
@@ -16669,6 +16669,7 @@
     "fc_lst": "out",
     "fc_gid": "21348",
     "fc_phantom": "2026-11-22T14:10:50",
+    "fc_off": "2026-12-15T05:08:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-10-27T08:33:57",
@@ -16797,7 +16798,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-10T10:15:00",
-    "fc_api_seen_at": "2026-12-15T04:30:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -16807,7 +16808,7 @@
     "fc_lst_on": "2026-12-10T09:54:43",
     "fc_lst_seen": "2026-12-10T10:15:00",
     "fc_gone": "2026-11-22T16:50:45",
-    "fc_pgin": "2026-12-15T04:30:00",
+    "fc_pgin": "2026-12-15T05:00:00",
     "fc_cgone": "2026-11-22T16:50:45"
   },
   "fc_24476257": {
@@ -17301,7 +17302,7 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-27T22:00:00",
-    "fc_api_seen_at": "2026-12-15T04:30:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -17311,7 +17312,7 @@
     "fc_lst_on": "2026-11-27T17:36:23",
     "fc_lst_seen": "2026-11-27T22:00:00",
     "fc_gone": "2026-11-22T15:38:14",
-    "fc_pgin": "2026-12-15T04:30:00",
+    "fc_pgin": "2026-12-15T05:00:00",
     "fc_cgone": "2026-11-22T15:38:14"
   },
   "fc_2235646": {
@@ -17433,7 +17434,7 @@
     "last_price_alert": "2026-11-04T19:03:50",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-12-14T21:15:00",
-    "fc_api_seen_at": "2026-12-15T04:30:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "no delivery",
     "fc_lst": "list",
@@ -17447,7 +17448,7 @@
     "alert_log": [
       "2026-12-04T23:01:14"
     ],
-    "fc_pgin": "2026-12-15T04:30:00",
+    "fc_pgin": "2026-12-15T05:00:00",
     "fc_cgone": "2026-12-13T18:08:19"
   },
   "fc_24323023": {
@@ -21543,7 +21544,7 @@
     "fc_listed_at": "2026-12-15T05:00:00",
     "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "sold out",
     "fc_lst": "out",
     "fc_gid": "24473511",
     "fc_phantom": "2026-11-17T16:07:06",
@@ -24500,7 +24501,7 @@
   "fc_24775936": {
     "stock": "out_of_stock",
     "name": "Hot Wheels Die-Cast Toy Car McLaren W1 (74/250) - Green",
-    "price": "₹165",
+    "price": "₹179",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-toy-car-mclaren-w1-74-250-green/24775936/product-detail",
     "first_seen": "2026-10-16T16:30:00",
@@ -24510,8 +24511,8 @@
     "last_price_alert": "",
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
-    "fc_listed_at": "2026-12-14T10:30:00",
-    "fc_api_seen_at": "2026-12-15T03:00:00",
+    "fc_listed_at": "2026-12-15T05:00:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "not in cart",
     "fc_lst": "out",
@@ -25970,11 +25971,11 @@
     "fc_listed_at": "2026-12-15T05:00:00",
     "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
-    "fc_live": "page 0",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24783761",
     "fc_phantom": "2026-12-14T08:45:54",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "0",
     "fc_lst_on": "2026-12-14T09:54:03",
     "fc_lst_seen": "2026-12-14T10:45:00",
@@ -27644,7 +27645,7 @@
     "fc_cgone": "2026-11-22T17:21:16"
   },
   "fc_24892749": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels '40 Ford 'The Bride of Frankenstein Die Cast Free Wheel Toy Jeep - White",
     "price": "₹260",
     "source": "firstcry",
@@ -27658,21 +27659,23 @@
     "fc_listed_at": "2026-12-15T05:00:00",
     "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "list",
     "fc_gid": "24892748",
     "fc_phantom": "2026-12-15T04:21:40",
     "fc_new_pending": "2026-10-31T12:16:58",
-    "fc_cart": "y",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-15T04:19:07",
     "fc_lst_seen": "2026-12-15T05:00:00",
+    "fc_gone": "2026-12-15T05:10:48",
     "alert_log": [
       "2026-12-15T02:06:12",
       "2026-12-15T04:14:14"
     ],
     "fc_pgin": "2026-12-15T05:00:00",
-    "fc_open_at": "2026-12-15T04:14:14"
+    "fc_open_at": "2026-12-15T04:14:14",
+    "fc_cgone": "2026-12-15T05:10:48"
   },
   "fc_24892757": {
     "stock": "in_stock",
@@ -27818,7 +27821,7 @@
   "fc_23075646": {
     "stock": "in_stock",
     "name": "Hot Wheels Fiat Beast of Rurin (131/250) Die Cast Toy Car - Red",
-    "price": "₹165",
+    "price": "₹164",
     "source": "firstcry",
     "url": "https://www.firstcry.com/hot-wheels/hot-wheels-fiat-beast-of-rurin-131-250-die-cast-toy-car-red/23075646/product-detail",
     "first_seen": "2026-11-04T04:00:00",
@@ -28456,12 +28459,11 @@
     "stock_ver": "fc_api_v3_p248001_m2",
     "auto_watch": true,
     "fc_listed_at": "2026-12-02T17:00:00",
-    "fc_api_seen_at": "2026-12-15T04:45:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "19991405",
-    "fc_off": "2026-12-15T04:51:34",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-11T20:57:16",
@@ -28470,7 +28472,7 @@
     "alert_log": [
       "2026-12-04T23:03:04"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_22123860": {
     "stock": "out_of_stock",
@@ -29348,6 +29350,7 @@
     "fc_lst": "out",
     "fc_gid": "24178925",
     "fc_phantom": "2026-12-13T19:02:37",
+    "fc_off": "2026-12-15T05:07:53",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-13T19:07:04",
@@ -29378,6 +29381,7 @@
     "fc_lst": "out",
     "fc_gid": "24178921",
     "fc_phantom": "2026-12-10T17:57:53",
+    "fc_off": "2026-12-15T05:08:46",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-10T05:21:44",
@@ -29390,7 +29394,7 @@
   "fc_24178920": {
     "stock": "in_stock",
     "name": "Majorette Toyota AE86 GT Apex JDM Legends Premium Die Cast Model Car with Detailed Design - White",
-    "price": "₹404",
+    "price": "₹449",
     "source": "firstcry",
     "url": "https://www.firstcry.com/majorette/majorette-toyota-ae86-gt-apex-jdm-legends-premium-die-cast-model-car-with-detailed-design-white/24178920/product-detail",
     "first_seen": "2026-11-10T17:15:00",
@@ -30006,7 +30010,7 @@
     "fc_pgin": "2026-12-10T04:30:00"
   },
   "fc_24961458": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Premium Die cast Model of the 2025 BWT Allpine Formula One race car",
     "price": "₹719",
     "source": "firstcry",
@@ -30021,23 +30025,24 @@
     "fc_listed_at": "2026-12-14T09:45:00",
     "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24961456",
-    "fc_phantom": "2026-12-14T05:42:03",
-    "fc_off": "2026-12-15T05:03:55",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-15T05:07:31",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T07:35:48",
     "fc_lst_seen": "2026-12-14T09:45:00",
+    "fc_gone": "2026-12-15T05:07:31",
     "alert_log": [
       "2026-12-14T05:34:18",
       "2026-12-15T04:48:51"
     ],
-    "fc_pgin": "2026-12-15T05:00:00"
+    "fc_pgin": "2026-12-15T05:00:00",
+    "fc_cgone": "2026-12-15T05:07:31"
   },
   "fc_24961457": {
-    "stock": "in_stock",
+    "stock": "out_of_stock",
     "name": "Hot Wheels Premium 1:64 Scale Formula 1 2025 Atlassian Williams Racing #23 Die cast model car- Blue",
     "price": "₹719",
     "source": "firstcry",
@@ -30052,19 +30057,20 @@
     "fc_listed_at": "2026-12-14T10:15:00",
     "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
-    "fc_live": "ok",
+    "fc_live": "not in cart",
     "fc_lst": "out",
     "fc_gid": "24961456",
-    "fc_phantom": "2026-12-15T04:50:47",
-    "fc_off": "2026-12-15T05:04:38",
-    "fc_cart": "y",
+    "fc_phantom": "2026-12-15T05:07:31",
+    "fc_cart": "n",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T10:09:40",
     "fc_lst_seen": "2026-12-14T10:15:00",
+    "fc_gone": "2026-12-15T05:07:31",
     "alert_log": [
       "2026-12-15T04:50:09"
     ],
-    "fc_pgin": "2026-12-15T05:00:00"
+    "fc_pgin": "2026-12-15T05:00:00",
+    "fc_cgone": "2026-12-15T05:07:31"
   },
   "fc_24961456": {
     "stock": "out_of_stock",
@@ -30130,7 +30136,7 @@
     "fc_cgone": "2026-12-15T02:57:49"
   },
   "fc_24961454": {
-    "stock": "out_of_stock",
+    "stock": "in_stock",
     "name": "Hot Wheels Premium 2025 Scuderia Ferrari Hp #16 1:64 Scale formula 1 Die cast model Car",
     "price": "₹719",
     "source": "firstcry",
@@ -30145,23 +30151,22 @@
     "fc_listed_at": "2026-12-14T10:45:00",
     "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
-    "fc_live": "not in cart",
+    "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24961456",
     "fc_phantom": "2026-12-15T04:59:27",
-    "fc_cart": "n",
+    "fc_off": "2026-12-15T05:10:46",
+    "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-12-14T09:22:59",
     "fc_lst_seen": "2026-12-14T10:45:00",
     "last_ring": "2026-12-15T03:40:53",
-    "fc_gone": "2026-12-15T04:59:27",
     "alert_log": [
       "2026-12-15T03:40:52",
       "2026-12-15T04:55:10"
     ],
     "fc_pgin": "2026-12-15T05:00:00",
-    "fc_open_at": "2026-12-09T10:53:42",
-    "fc_cgone": "2026-12-15T04:59:27"
+    "fc_open_at": "2026-12-09T10:53:42"
   },
   "kd_RWg8ZDyLKe": {
     "stock": "in_stock",
@@ -30909,7 +30914,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_24999404": {
     "stock": "out_of_stock",
@@ -31139,7 +31144,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_19991406": {
     "stock": "out_of_stock",
@@ -31254,12 +31259,11 @@
     "last_price_alert": "2026-11-20T13:34:44",
     "stock_ver": "fc_api_v3_p248001_m2",
     "fc_listed_at": "2026-11-23T06:15:00",
-    "fc_api_seen_at": "2026-12-15T04:30:00",
+    "fc_api_seen_at": "2026-12-15T05:00:00",
     "fc_trusted": true,
     "fc_live": "ok",
     "fc_lst": "out",
     "fc_gid": "24995810",
-    "fc_off": "2026-12-15T04:44:01",
     "fc_cart": "y",
     "fc_svc": "1",
     "fc_lst_on": "2026-11-18T14:00:21",
@@ -31267,7 +31271,7 @@
     "alert_log": [
       "2026-12-04T23:05:42"
     ],
-    "fc_pgin": "2026-12-15T04:30:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_24995809": {
     "stock": "in_stock",
@@ -31294,7 +31298,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "fc_24792195": {
     "stock": "in_stock",
@@ -31367,7 +31371,7 @@
     "alert_log": [
       "2026-12-04T23:02:40"
     ],
-    "fc_pgin": "2026-12-15T04:45:00"
+    "fc_pgin": "2026-12-15T05:00:00"
   },
   "kd_VbpAQ8VprM": {
     "stock": "in_stock",
