@@ -363,6 +363,9 @@ def fetch_next(w):
     return out, ""
 
 
+# off by default: >0 skips a back-in-stock alert this soon after the item's last alert
+QUIET_BACK = float(os.getenv("PERFUME_QUIET_BACK_S", "0"))
+QUIET_SHADOW = float(os.getenv("PERFUME_QUIET_SHADOW_S", "3600"))   # only logs what it would skip
 LIVE_TRUST = float(os.getenv("PERFUME_LIVE_TRUST_S", "21600"))
 LIVE_REST = float(os.getenv("PERFUME_LIVE_REST_S", "60"))
 _live_fail = {}       # watch id → when the live read last failed (for the log)
@@ -603,7 +606,13 @@ def check(st, w, now, got=None):
             if not it["a"]:
                 kind = "back" if it.get("in") else "new"
                 it["a"] = it["in"] = True
-                if now - it.get("al", 0) >= GUARD:
+                ago = now - it.get("al", 0)
+                if ago >= GUARD:
+                    if kind == "back" and ago < QUIET_BACK:
+                        log(f"{w['id']}: back again {int(ago // 60)} min after its last alert, not sent: {p['title']}")
+                        continue
+                    if kind == "back" and ago < QUIET_SHADOW:
+                        log(f"{w['id']}: shadow: quiet-back would skip ({int(ago // 60)} min after last alert): {p['title']}")
                     it["al"] = now
                     ev.append((kind, key, p, vs))
         elif it["a"]:
@@ -611,6 +620,7 @@ def check(st, w, now, got=None):
             if it["so"] >= SOLD_CONFIRM:
                 it["a"] = False
                 it.pop("so", None)
+                log(f"{w['id']}: sold out: {it['t']}")
     if w.get("gone") and not first and was_in and len(rs) >= 0.6 * len(was_in):
         for key in was_in - set(rs):          # dropped from a list that drops what sells out
             it = items[key]
@@ -618,6 +628,7 @@ def check(st, w, now, got=None):
             if it["so"] >= SOLD_CONFIRM:
                 it["a"] = False
                 it.pop("so", None)
+                log(f"{w['id']}: sold out: {it['t']}")
     for key in [k for k, it in items.items() if today - it.get("s", today) > KEEP_DAYS]:
         del items[key]
     if first:
