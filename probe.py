@@ -1,38 +1,42 @@
 #!/usr/bin/env python3
-"""Whiff partials wave of 17 Dec 02:01-02:06 UTC: Shopify updated_at vs bot detection; sovereign partials API."""
-import json, time, urllib.request
+"""Sovereign Scents: does partials=only still filter partials, or are partials elsewhere?"""
+import json, time, urllib.request, collections
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-WAVE = ["MARWA", "9PM NIGHT OUT", "SUPREMACY COLLECTOR", "NOCTURNO ELIXIR", "CEDRUS BLANC", "AQUATICA",
-        "TERRA", "REFLECTION", "CONQUER", "HAWAS ICE", "VANTAGE"]
+B = "https://www.sovereignscents.in"
 
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return r.status, {k: r.headers.get(k) for k in ("age", "x-cache", "cf-cache-status", "date")}, r.read()
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return json.loads(r.read())
 
 
-try:
-    c, h, b = get(f"https://0dzeak-1m.myshopify.com/collections/partial-sale/products.json?limit=250&_={int(time.time()*1000)}")
-    ps = json.loads(b)["products"]
-    print("whiff partial-sale", c, h, len(ps))
-    for p in ps:
-        if any(w.lower() in p["title"].lower() for w in WAVE):
-            print(" ", p["title"][:45], "| pub", p.get("published_at"), "| upd", p.get("updated_at"),
-                  "|", [(v.get("available"), v.get("updated_at")) for v in p["variants"]])
-except Exception as e:
-    print("whiff error", repr(e))
-
-for q in ("partials=only", "collection=partials", ""):
+allp = []
+for page in (1, 2):
+    allp += get(f"{B}/api/products?limit=1000&page={page}").get("products") or []
+print("all", len(allp))
+print("keys", sorted(allp[0].keys()))
+part = [p for p in allp if "partial" in json.dumps(p).lower()]
+print("mention partial", len(part))
+for p in part[:8]:
+    print("  ", p.get("name"), "| inStock", p.get("inStock"), "|", {k: v for k, v in p.items() if "partial" in json.dumps(v).lower() or "partial" in k.lower()})
+for k in ("category", "type", "collection", "collections", "tags", "productType", "isPartial", "partial"):
+    vals = collections.Counter(json.dumps(p.get(k))[:60] for p in allp if k in p)
+    if vals:
+        print("field", k, vals.most_common(12))
+for q in ("partials=true", "partials=1", "isPartial=true", "category=partials", "type=partial", "partial=true", "collection=partial"):
     try:
-        c, h, b = get(f"https://www.sovereignscents.in/api/products?{q}&limit=1000&page=1")
-        d = json.loads(b)
-        ps = d.get("products") if isinstance(d, dict) else None
-        print("sovereign", repr(q), c, "keys", list(d)[:8] if isinstance(d, dict) else type(d),
-              "n", len(ps) if isinstance(ps, list) else None, "pagination", d.get("pagination") if isinstance(d, dict) else None)
-        if isinstance(ps, list):
-            for p in ps[:5]:
-                print("   ", p.get("name"), p.get("inStock"), p.get("category") or p.get("collection") or p.get("collections"))
+        d = get(f"{B}/api/products?{q}&limit=1000&page=1")
+        print(q, (d.get("pagination") or {}).get("totalCount"))
     except Exception as e:
-        print("sovereign", repr(q), "error", repr(e))
+        print(q, "error", repr(e))
+try:
+    req = urllib.request.Request(f"{B}/shop?collection=partials", headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        h = r.read().decode("utf-8", "replace")
+    import re
+    print("shop page", len(h), sorted(set(re.findall(r"/api/[A-Za-z0-9_/?=&.-]{0,80}", h)))[:20])
+    print("partial mentions", len(re.findall(r"(?i)partial", h)), re.findall(r"(?i).{60}partial.{60}", h)[:5])
+except Exception as e:
+    print("shop page error", repr(e))
