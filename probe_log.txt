@@ -1,26 +1,23 @@
-whiff partial-sale 200 {'age': None, 'x-cache': None, 'cf-cache-status': 'DYNAMIC', 'date': 'Thu, 17 Dec 2026 02:21:53 GMT'} 174
-  Rayhaan NOCTURNO ELIXIR Partial | pub 2026-07-21T10:51:22+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Rasasi HAWAS ICE Partial | pub 2026-07-21T10:51:45+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Mykonos REFLECTION Partial | pub 2026-10-14T21:07:58+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Rayhaan AQUATICA Partial | pub 2026-07-21T10:51:35+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Rayhaan VANTAGE Partial | pub 2026-10-14T21:07:59+05:30 | upd 2026-12-17T07:37:32+05:30 | [(False, '2026-12-17T07:37:32+05:30')]
-  Rayhaan TERRA Partial | pub 2026-07-21T10:51:25+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Afnan 9PM NIGHT OUT Partial | pub 2026-07-21T10:51:26+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Afnan SUPREMACY COLLECTOR’S EDITION Partial | pub 2026-07-21T10:51:47+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Mykonos CONQUER Partial | pub 2026-09-18T18:51:27+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Rasasi HAWAS ICE FREEZE Partial | pub 2026-10-10T16:50:33+05:30 | upd 2026-12-17T07:37:32+05:30 | [(False, '2026-12-17T07:37:32+05:30')]
-  Rayhaan CEDRUS BLANC Partial | pub 2026-08-31T17:05:05+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-  Arabiyat Prestige MARWA Partial | pub 2026-07-21T10:51:43+05:30 | upd 2026-12-17T07:37:32+05:30 | [(True, '2026-12-17T07:37:32+05:30')]
-sovereign 'partials=only' 200 keys ['success', 'products', 'pagination'] n 0 pagination {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 1000, 'hasMore': False}
-sovereign 'collection=partials' 200 keys ['success', 'products', 'pagination'] n 1000 pagination {'currentPage': 1, 'totalPages': 2, 'totalCount': 1545, 'limit': 1000, 'hasMore': True}
-    Kiss True Women
-    Miss Laverne Bloom True Women
-    Miss Laverne Rose True Women
-    Elyora Scarlett True Unisex
-    Elyora Aura True Unisex
-sovereign '' 200 keys ['success', 'products', 'pagination'] n 1000 pagination {'currentPage': 1, 'totalPages': 2, 'totalCount': 1545, 'limit': 1000, 'hasMore': True}
-    Kiss True Women
-    Miss Laverne Bloom True Women
-    Miss Laverne Rose True Women
-    Elyora Scarlett True Unisex
-    Elyora Aura True Unisex
+all 1545
+keys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
+mention partial 185
+   Kiss | inStock True | {'isPartial': False}
+   Miss Laverne Bloom | inStock True | {'isPartial': False}
+   Miss Laverne Rose | inStock True | {'isPartial': False}
+   Elyora Scarlett | inStock True | {'isPartial': False}
+   Elyora Aura | inStock True | {'isPartial': False}
+   Fortnight | inStock True | {'isPartial': False}
+   Bois De Bois | inStock True | {'isPartial': False}
+   Homage | inStock True | {'isPartial': False}
+field category [('"Unisex"', 1278), ('"Women"', 267)]
+field type [('"Middle Eastern"', 908), ('"Designers"', 637)]
+field isPartial [('false', 185)]
+partials=true 1545
+partials=1 1545
+isPartial=true 1545
+category=partials 0
+type=partial 0
+partial=true 1545
+collection=partial 1545
+shop page 16373 []
+partial mentions 0 []
