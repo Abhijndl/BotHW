@@ -1014,6 +1014,12 @@ def flush(st, force=False):
         send(st, f"✅ {names} can be read again.")
 
 
+# off by default: >0 hands over once this many stores refuse together (a blocked runner address)
+IP_BLOCK = int(os.getenv("PERFUME_IP_BLOCK_SITES", "0"))
+IP_BLOCK_SHADOW = 3
+_ip_shadow = [False]
+
+
 def refused_by(refused, sites):
     """Who is refusing this runner, when that's worth a fresh run; else None."""
     for x in WATCHES:
@@ -1021,6 +1027,14 @@ def refused_by(refused, sites):
             return f"{x['store']}'s {x['label']} are"
     if sites and all(refused.get(s, 0) >= 2 for s, _ in sites):
         return "every store is"
+    n = sum(1 for s, _ in sites if refused.get(s, 0) >= 2)
+    fast_hit = any(x["id"] in FAST and max(refused.get(x["site"], 0), _live_refused.get(x["id"], 0)) >= 1
+                   for x in WATCHES)
+    if fast_hit and IP_BLOCK and n >= IP_BLOCK:
+        return f"{n} stores are"
+    if fast_hit and not IP_BLOCK and n >= IP_BLOCK_SHADOW and not _ip_shadow[0]:
+        _ip_shadow[0] = True
+        log(f"shadow: {n} stores refusing this runner at once; the early hand-over would go now")
     return None
 
 
