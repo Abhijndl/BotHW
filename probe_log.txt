@@ -1,23 +1,21 @@
-all 1545
-keys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
-mention partial 185
-   Kiss | inStock True | {'isPartial': False}
-   Miss Laverne Bloom | inStock True | {'isPartial': False}
-   Miss Laverne Rose | inStock True | {'isPartial': False}
-   Elyora Scarlett | inStock True | {'isPartial': False}
-   Elyora Aura | inStock True | {'isPartial': False}
-   Fortnight | inStock True | {'isPartial': False}
-   Bois De Bois | inStock True | {'isPartial': False}
-   Homage | inStock True | {'isPartial': False}
-field category [('"Unisex"', 1278), ('"Women"', 267)]
-field type [('"Middle Eastern"', 908), ('"Designers"', 637)]
-field isPartial [('false', 185)]
-partials=true 1545
-partials=1 1545
-isPartial=true 1545
-category=partials 0
-type=partial 0
-partial=true 1545
-collection=partial 1545
-shop page 16373 []
-partial mentions 0 []
+arabiyat-prestige-marwa-partial-1 | created 2025-12-14T16:16:34+05:30 | published 2026-07-21T10:51:43+05:30 | updated 2026-12-18T07:51:59+05:30 | var upd ['2026-12-18T07:51:59+05:30']
+afnan-9pm-night-out-partial | created 2026-03-27T17:16:01+05:30 | published 2026-07-21T10:51:26+05:30 | updated 2026-12-18T07:52:00+05:30 | var upd ['2026-12-18T07:52:00+05:30']
+afnan-supremacy-collector-s-edition-partial | created 2025-11-10T09:06:57+05:30 | published 2026-07-21T10:51:47+05:30 | updated 2026-12-18T07:52:02+05:30 | var upd ['2026-12-18T07:52:02+05:30']
+rayhaan-nocturno-elixir-partial | created 2026-06-09T01:18:53+05:30 | published 2026-07-21T10:51:22+05:30 | updated 2026-12-18T07:52:03+05:30 | var upd ['2026-12-18T07:52:03+05:30']
+rayhaan-cedrus-blanc-partial | created 2026-08-31T17:04:13+05:30 | published 2026-08-31T17:05:05+05:30 | updated 2026-12-18T07:52:04+05:30 | var upd ['2026-12-18T07:52:04+05:30']
+rayhaan-aquatica-partial | created 2026-01-09T17:27:07+05:30 | published 2026-07-21T10:51:35+05:30 | updated 2026-12-18T07:52:05+05:30 | var upd ['2026-12-18T07:52:05+05:30']
+rayhaan-terra-partial | created 2026-03-27T17:58:45+05:30 | published 2026-07-21T10:51:25+05:30 | updated 2026-12-18T07:52:06+05:30 | var upd ['2026-12-18T07:52:06+05:30']
+mykonos-reflection-partial | created 2026-10-14T20:49:37+05:30 | published 2026-10-14T21:07:58+05:30 | updated 2026-12-18T07:52:07+05:30 | var upd ['2026-12-18T07:52:07+05:30']
+mykonos-conquer-partial | created 2026-09-17T18:19:04+05:30 | published 2026-09-18T18:51:27+05:30 | updated 2026-12-18T07:52:08+05:30 | var upd ['2026-12-18T07:52:08+05:30']
+rasasi-hawas-ice-partial | created 2025-11-10T09:10:25+05:30 | published 2026-07-21T10:51:45+05:30 | updated 2026-12-18T07:52:09+05:30 | var upd ['2026-12-18T07:52:09+05:30']
+live read 0.09 s 174 {'Date': 'Fri, 18 Dec 2026 02:22:10 GMT', 'cf-cache-status': 'DYNAMIC'}
+live read 0.09 s 174 {'Date': 'Fri, 18 Dec 2026 02:22:13 GMT', 'cf-cache-status': 'DYNAMIC'}
+live read 0.11 s 174 {'Date': 'Fri, 18 Dec 2026 02:22:15 GMT', 'cf-cache-status': 'DYNAMIC'}
+live read 0.11 s 174 {'Date': 'Fri, 18 Dec 2026 02:22:17 GMT', 'cf-cache-status': 'DYNAMIC'}
+scentira-offers Afnan Turathi Blue Eau De Parfum | available now: True | price 305.0
+scentira-offers rows 15 ids found ['7260744646734']
+fheaven-minis Hermès Terre D’Hermès Parfum 12.5ml Travel Spray | available now: True | price 1800.0
+fheaven-minis Set of 2 Trial Packs Of Armaf Hunter Intense Eau De Parfum 7ml For Men Online India | available now: True | price 598.0
+fheaven-minis rows 66 ids found ['8393570287934', '12141084967230']
+splash-minis Ganymede EDP By Marc Antoine Barrois 10ml Miniature Non Spray | available now: True | price 2750.0
+splash-minis rows 100 ids found ['193680']
