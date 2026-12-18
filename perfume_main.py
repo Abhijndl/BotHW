@@ -31,9 +31,7 @@ WHIFF_SHOP = os.getenv("WHIFF_SHOP", "https://0dzeak-1m.myshopify.com").rstrip("
 SCENTORIA = "https://www.scentoria.co.in"
 SCENTIRA = "https://www.scentira.in"
 SILLAGE = "https://www.sillageperfumes.in"
-SNIFF = "https://sniff.co.in"
 SOVEREIGN = "https://www.sovereignscents.in"
-ACORDELL = "https://acordell.com"
 FHEAVEN = "https://www.fragranceheaven.in"
 SPLASH = "https://splashfragrance.in"
 TSS = "https://thescentstories.com"
@@ -62,8 +60,6 @@ WATCHES = [
     W("scentira-partials", "Scentira", SCENTIRA, "partials", "partials", "NEW PARTIAL", 20, variants=r"\bpartial\b"),
     W("sovereign-partials", "Sovereign Scents", SOVEREIGN, "", "partials", "NEW PARTIAL", 15, kind="sovereign",
       query="partials=only", page=f"{SOVEREIGN}/shop?collection=partials"),
-    W("acordell-partials", "Acordell", ACORDELL, "", "partials & decants", "NEW PARTIAL / DECANT", 60, kind="woo",
-      search=["partial", "decant", "sample"], match=r"\b(partials?|decants?|samples?)\b", page=f"{ACORDELL}/shop/"),
     W("whiff-flash", "Whiff Culture", WHIFF, "sale", "flash sale", "NEW IN FLASH SALE", 30, notes=True, kind="next",
       live=f"{WHIFF_SHOP}/collections/flash-sale"),
     W("whiff-testers", "Whiff Culture", WHIFF, "testers", "testers", "NEW TESTER", 30, notes=True, kind="next",
@@ -74,7 +70,6 @@ WATCHES = [
     W("scentira-offers", "Scentira", SCENTIRA, "new-offers", "offers", "NEW OFFER", 30),
     W("sillage-steals", "Sillage", SILLAGE, "clearance-sale", "clearance", "NEW IN CLEARANCE", 30),
     W("sillage-sale", "Sillage", SILLAGE, "sale", "sale", "NEW IN SALE", 30),
-    W("sniff-50ml", "Sniff", SNIFF, "50ml-sale", "50ml sale", "NEW IN 50ML SALE", 30, gone=True),
     W("sillage-decants", "Sillage", SILLAGE, "decants", "decants", "NEW DECANT", 60),
     W("scentoria-minis", "Scentoria", SCENTORIA, "minis", "miniatures", "NEW MINIATURE", 60, variants=r"\bminiature\b"),
     W("fheaven-minis", "The Fragrance Heaven", FHEAVEN, "miniatures", "miniatures", "NEW MINIATURE", 60),
@@ -368,6 +363,9 @@ def fetch_next(w):
     return out, ""
 
 
+# off by default: >0 skips a back-in-stock alert this soon after the item's last alert
+QUIET_BACK = float(os.getenv("PERFUME_QUIET_BACK_S", "0"))
+QUIET_SHADOW = float(os.getenv("PERFUME_QUIET_SHADOW_S", "3600"))   # only logs what it would skip
 LIVE_TRUST = float(os.getenv("PERFUME_LIVE_TRUST_S", "21600"))
 LIVE_REST = float(os.getenv("PERFUME_LIVE_REST_S", "60"))
 _live_fail = {}       # watch id → when the live read last failed (for the log)
@@ -522,7 +520,7 @@ def link(w, p, vs):
 
 
 CHECKOUT = os.getenv("PERFUME_CHECKOUT", "true").lower() == "true"
-# codes per shop, e.g. "scentoria.co.in=CODE,sniff.co.in=CODE2"
+# codes per shop, e.g. "scentoria.co.in=CODE,www.scentira.in=CODE2"
 CODES = {k.strip().lower().removeprefix("www."): re.sub(r"[^A-Za-z0-9_-]", "", v)
          for k, _, v in (x.partition("=") for x in re.split(r"[\s,;]+", os.getenv("PERFUME_CODES", "")) if "=" in x)}
 
@@ -608,7 +606,13 @@ def check(st, w, now, got=None):
             if not it["a"]:
                 kind = "back" if it.get("in") else "new"
                 it["a"] = it["in"] = True
-                if now - it.get("al", 0) >= GUARD:
+                ago = now - it.get("al", 0)
+                if ago >= GUARD:
+                    if kind == "back" and ago < QUIET_BACK:
+                        log(f"{w['id']}: back again {int(ago // 60)} min after its last alert, not sent: {p['title']}")
+                        continue
+                    if kind == "back" and ago < QUIET_SHADOW:
+                        log(f"{w['id']}: shadow: quiet-back would skip ({int(ago // 60)} min after last alert): {p['title']}")
                     it["al"] = now
                     ev.append((kind, key, p, vs))
         elif it["a"]:
@@ -616,6 +620,7 @@ def check(st, w, now, got=None):
             if it["so"] >= SOLD_CONFIRM:
                 it["a"] = False
                 it.pop("so", None)
+                log(f"{w['id']}: sold out: {it['t']}")
     if w.get("gone") and not first and was_in and len(rs) >= 0.6 * len(was_in):
         for key in was_in - set(rs):          # dropped from a list that drops what sells out
             it = items[key]
@@ -623,6 +628,7 @@ def check(st, w, now, got=None):
             if it["so"] >= SOLD_CONFIRM:
                 it["a"] = False
                 it.pop("so", None)
+                log(f"{w['id']}: sold out: {it['t']}")
     for key in [k for k, it in items.items() if today - it.get("s", today) > KEEP_DAYS]:
         del items[key]
     if first:
@@ -1008,6 +1014,12 @@ def flush(st, force=False):
         send(st, f"✅ {names} can be read again.")
 
 
+# off by default: >0 hands over once this many stores refuse together (a blocked runner address)
+IP_BLOCK = int(os.getenv("PERFUME_IP_BLOCK_SITES", "0"))
+IP_BLOCK_SHADOW = 3
+_ip_shadow = [False]
+
+
 def refused_by(refused, sites):
     """Who is refusing this runner, when that's worth a fresh run; else None."""
     for x in WATCHES:
@@ -1015,6 +1027,14 @@ def refused_by(refused, sites):
             return f"{x['store']}'s {x['label']} are"
     if sites and all(refused.get(s, 0) >= 2 for s, _ in sites):
         return "every store is"
+    n = sum(1 for s, _ in sites if refused.get(s, 0) >= 2)
+    fast_hit = any(x["id"] in FAST and max(refused.get(x["site"], 0), _live_refused.get(x["id"], 0)) >= 1
+                   for x in WATCHES)
+    if fast_hit and IP_BLOCK and n >= IP_BLOCK:
+        return f"{n} stores are"
+    if fast_hit and not IP_BLOCK and n >= IP_BLOCK_SHADOW and not _ip_shadow[0]:
+        _ip_shadow[0] = True
+        log(f"shadow: {n} stores refusing this runner at once; the early hand-over would go now")
     return None
 
 

@@ -1,42 +1,52 @@
 #!/usr/bin/env python3
-"""Sovereign Scents: does partials=only still filter partials, or are partials elsewhere?"""
-import json, time, urllib.request, collections
+"""Whiff partials: Shopify publish/update times vs bot alert times (17 Dec); stock of 4 alerted items."""
+import json, time, urllib.request
+import perfume_main as P
 
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-B = "https://www.sovereignscents.in"
+UA = P.UA
+SHOP = "https://0dzeak-1m.myshopify.com"
 
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=25) as r:
-        return json.loads(r.read())
+        return json.loads(r.read()), dict(r.headers)
 
 
-allp = []
-for page in (1, 2):
-    allp += get(f"{B}/api/products?limit=1000&page={page}").get("products") or []
-print("all", len(allp))
-print("keys", sorted(allp[0].keys()))
-part = [p for p in allp if "partial" in json.dumps(p).lower()]
-print("mention partial", len(part))
-for p in part[:8]:
-    print("  ", p.get("name"), "| inStock", p.get("inStock"), "|", {k: v for k, v in p.items() if "partial" in json.dumps(v).lower() or "partial" in k.lower()})
-for k in ("category", "type", "collection", "collections", "tags", "productType", "isPartial", "partial"):
-    vals = collections.Counter(json.dumps(p.get(k))[:60] for p in allp if k in p)
-    if vals:
-        print("field", k, vals.most_common(12))
-for q in ("partials=true", "partials=1", "isPartial=true", "category=partials", "type=partial", "partial=true", "collection=partial"):
+handles = ["arabiyat-prestige-marwa-partial-1", "afnan-9pm-night-out-partial", "afnan-supremacy-collector-s-edition-partial",
+           "rayhaan-nocturno-elixir-partial", "rayhaan-cedrus-blanc-partial", "rayhaan-aquatica-partial",
+           "rayhaan-terra-partial", "mykonos-reflection-partial", "mykonos-conquer-partial", "rasasi-hawas-ice-partial"]
+for h in handles:
     try:
-        d = get(f"{B}/api/products?{q}&limit=1000&page=1")
-        print(q, (d.get("pagination") or {}).get("totalCount"))
+        d, _ = get(f"{SHOP}/products/{h}.json")
+        p = d["product"]
+        print(h, "| created", p.get("created_at"), "| published", p.get("published_at"), "| updated", p.get("updated_at"),
+              "| var upd", [v.get("updated_at") for v in p.get("variants", [])][:3])
     except Exception as e:
-        print(q, "error", repr(e))
-try:
-    req = urllib.request.Request(f"{B}/shop?collection=partials", headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        h = r.read().decode("utf-8", "replace")
-    import re
-    print("shop page", len(h), sorted(set(re.findall(r"/api/[A-Za-z0-9_/?=&.-]{0,80}", h)))[:20])
-    print("partial mentions", len(re.findall(r"(?i)partial", h)), re.findall(r"(?i).{60}partial.{60}", h)[:5])
-except Exception as e:
-    print("shop page error", repr(e))
+        print(h, "error", repr(e))
+    time.sleep(1)
+
+for i in range(4):
+    try:
+        u = f"{SHOP}/collections/partial-sale/products.json?limit=250&page=1&_={int(time.time() * 1000)}"
+        t = time.time()
+        d, hd = get(u)
+        print("live read", round(time.time() - t, 2), "s", len(d.get("products", [])),
+              {k: v for k, v in hd.items() if k.lower() in ("age", "cache-control", "x-cache", "cf-cache-status", "date")})
+    except Exception as e:
+        print("live error", repr(e))
+    time.sleep(2)
+
+want = {"fheaven-minis": ["8393570287934", "12141084967230"], "scentira-offers": ["7260744646734"], "splash-minis": ["193680"]}
+for w in P.WATCHES:
+    if w["id"] not in want:
+        continue
+    rows, why = P.fetch(w)
+    if rows is None:
+        print(w["id"], "read failed", why)
+        continue
+    for p in rows:
+        if str(p.get("id")) in want[w["id"]] or str(p.get("handle")) in want[w["id"]]:
+            vs = p.get("variants") or []
+            print(w["id"], p.get("title"), "| available now:", P.available(vs), "| price", P.low_price(vs))
+    print(w["id"], "rows", len(rows), "ids found", [k for k in want[w["id"]] if any(str(p.get("id")) == k for p in rows)])
