@@ -1,52 +1,18 @@
 #!/usr/bin/env python3
-"""Whiff partials: Shopify publish/update times vs bot alert times (17 Dec); stock of 4 alerted items."""
-import json, time, urllib.request
-import perfume_main as P
-
-UA = P.UA
-SHOP = "https://0dzeak-1m.myshopify.com"
-
-
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return json.loads(r.read()), dict(r.headers)
-
-
-handles = ["arabiyat-prestige-marwa-partial-1", "afnan-9pm-night-out-partial", "afnan-supremacy-collector-s-edition-partial",
-           "rayhaan-nocturno-elixir-partial", "rayhaan-cedrus-blanc-partial", "rayhaan-aquatica-partial",
-           "rayhaan-terra-partial", "mykonos-reflection-partial", "mykonos-conquer-partial", "rasasi-hawas-ice-partial"]
-for h in handles:
-    try:
-        d, _ = get(f"{SHOP}/products/{h}.json")
-        p = d["product"]
-        print(h, "| created", p.get("created_at"), "| published", p.get("published_at"), "| updated", p.get("updated_at"),
-              "| var upd", [v.get("updated_at") for v in p.get("variants", [])][:3])
-    except Exception as e:
-        print(h, "error", repr(e))
-    time.sleep(1)
-
-for i in range(4):
-    try:
-        u = f"{SHOP}/collections/partial-sale/products.json?limit=250&page=1&_={int(time.time() * 1000)}"
-        t = time.time()
-        d, hd = get(u)
-        print("live read", round(time.time() - t, 2), "s", len(d.get("products", [])),
-              {k: v for k, v in hd.items() if k.lower() in ("age", "cache-control", "x-cache", "cf-cache-status", "date")})
-    except Exception as e:
-        print("live error", repr(e))
-    time.sleep(2)
-
-want = {"fheaven-minis": ["8393570287934", "12141084967230"], "scentira-offers": ["7260744646734"], "splash-minis": ["193680"]}
-for w in P.WATCHES:
-    if w["id"] not in want:
-        continue
-    rows, why = P.fetch(w)
-    if rows is None:
-        print(w["id"], "read failed", why)
-        continue
-    for p in rows:
-        if str(p.get("id")) in want[w["id"]] or str(p.get("handle")) in want[w["id"]]:
-            vs = p.get("variants") or []
-            print(w["id"], p.get("title"), "| available now:", P.available(vs), "| price", P.low_price(vs))
-    print(w["id"], "rows", len(rows), "ids found", [k for k in want[w["id"]] if any(str(p.get("id")) == k for p in rows)])
+"""Whiff partials: are the 10 items updated at 07:52 IST today in stock?"""
+import json, urllib.request
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+S = "https://0dzeak-1m.myshopify.com"
+hs = {"arabiyat-prestige-marwa-partial-1", "afnan-9pm-night-out-partial", "afnan-supremacy-collector-s-edition-partial",
+      "rayhaan-nocturno-elixir-partial", "rayhaan-cedrus-blanc-partial", "rayhaan-aquatica-partial", "rayhaan-terra-partial",
+      "mykonos-reflection-partial", "mykonos-conquer-partial", "rasasi-hawas-ice-partial"}
+for h in sorted(hs):
+    req = urllib.request.Request(f"{S}/products/{h}.js", headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        p = json.loads(r.read())
+    print(h, "available", p.get("available"), [(v.get("available"), v.get("price")) for v in p.get("variants", [])], "tags", p.get("tags"))
+req = urllib.request.Request(f"{S}/collections/partial-sale/products.json?limit=250", headers={"User-Agent": UA})
+with urllib.request.urlopen(req, timeout=20) as r:
+    ps = json.loads(r.read())["products"]
+print("collection", len(ps), "in stock", sum(any(v["available"] for v in p["variants"]) for p in ps),
+      "updated today 07:5x", sum(p["updated_at"].startswith("2026-12-18T07:5") for p in ps))
