@@ -100,6 +100,7 @@ SALES_FIRST = float(os.getenv("PERFUME_SALES_FIRST_S", "45"))
 PUSH_EVERY = float(os.getenv("PERFUME_PUSH_EVERY_S", "300"))
 PULL_RETRY = float(os.getenv("PERFUME_PULL_RETRY_S", "60"))
 PULL_TRIES = int(os.getenv("PERFUME_PULL_TRIES", "4"))
+PUSH_RETRY = float(os.getenv("PERFUME_PUSH_RETRY_S", "5"))
 # The lists in FAST are read in a lane of their own, so a slow read elsewhere (a
 # store with several pages) never holds them up. After a new or returning item
 # there they're read every BURST_EVERY seconds for BURST_FOR — Whiff Culture
@@ -705,11 +706,11 @@ def pull(tries=PULL_TRIES):
 
 def push(st, why):
     if not BRANCH or not _can_push[0]:
-        return
+        return True
     with LOCK:
         data = dump(st)
     if data == _pushed[0]:
-        return
+        return True
     rc, blob, err = git(["hash-object", "-w", "--stdin"], data)
     if rc == 0:
         rc, tree, err = git(["mktree"], b"100644 blob " + blob.strip() + b"\tperfume.json\n")
@@ -722,8 +723,19 @@ def push(st, why):
     if rc == 0:
         _pushed[0] = data
         log(f"saved ({why})")
-    else:
-        log(f"couldn't save to {BRANCH}: {err[:160]}")
+        return True
+    log(f"couldn't save to {BRANCH}: {err[:160]}")
+    return False
+
+
+def final_push(st, tries=3):
+    # last save of the run; retry, the next run starts from it
+    for i in range(tries):
+        if i:
+            time.sleep(PUSH_RETRY)
+        if push(st, "end of run"):
+            return True
+    return False
 
 
 # ── keeping the runs going ───────────────────────────────────────────────────
@@ -1317,7 +1329,7 @@ def main():
             flush(st, force=True)
             st["run"] = run
             save(st)
-        push(st, "end of run")
+        final_push(st)
         log(f"stopped after {run['checks']} checks")
         open(DONE, "w").close()
 
