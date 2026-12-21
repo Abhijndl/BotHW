@@ -1,29 +1,12 @@
-== partials=only&limit=1000&page=1 200 120
- keys ['success', 'products', 'pagination'] n 0 pag {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 1000, 'hasMore': False}
-== limit=5&page=1 200 4618
- keys ['success', 'products', 'pagination'] n 5 pag {'currentPage': 1, 'totalPages': 309, 'totalCount': 1543, 'limit': 5, 'hasMore': True}
- first keys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
- sample {'name': 'Acqua Di Gio Parfum 2024', 'brand': 'Giorgio Armani', 'inStock': True, 'isPartial': False, 'partial': None, 'category': 'Unisex', 'collection': None, 'collections': None, 'tags': None, 'type': 'Designers'}
- partial-ish 5
-== collection=partials&limit=50 200 42346
- keys ['success', 'products', 'pagination'] n 50 pag {'currentPage': 1, 'totalPages': 31, 'totalCount': 1543, 'limit': 50, 'hasMore': True}
- first keys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
- sample {'name': 'Acqua Di Gio Parfum 2024', 'brand': 'Giorgio Armani', 'inStock': True, 'isPartial': False, 'partial': None, 'category': 'Unisex', 'collection': None, 'collections': None, 'tags': None, 'type': 'Designers'}
- partial-ish 50
-== category=partials&limit=50 200 118
- keys ['success', 'products', 'pagination'] n 0 pag {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 50, 'hasMore': False}
-== partials=true&limit=50 200 42346
- keys ['success', 'products', 'pagination'] n 50 pag {'currentPage': 1, 'totalPages': 31, 'totalCount': 1543, 'limit': 50, 'hasMore': True}
- first keys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
- sample {'name': 'Acqua Di Gio Parfum 2024', 'brand': 'Giorgio Armani', 'inStock': True, 'isPartial': False, 'partial': None, 'category': 'Unisex', 'collection': None, 'collections': None, 'tags': None, 'type': 'Designers'}
- partial-ish 50
-== isPartial=true&limit=50 200 42346
- keys ['success', 'products', 'pagination'] n 50 pag {'currentPage': 1, 'totalPages': 31, 'totalCount': 1543, 'limit': 50, 'hasMore': True}
- first keys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
- sample {'name': 'Acqua Di Gio Parfum 2024', 'brand': 'Giorgio Armani', 'inStock': True, 'isPartial': False, 'partial': None, 'category': 'Unisex', 'collection': None, 'collections': None, 'tags': None, 'type': 'Designers'}
- partial-ish 50
-== shop page 200 16373
- api refs []
- js ['/_next/static/chunks/06e6u4zc9b9l1.js', '/_next/static/chunks/08xiej4tic2ad.js', '/_next/static/chunks/0cz1d0mv5g_q7.js', '/_next/static/chunks/0ha4m18glnjqn.js', '/_next/static/chunks/0xxz7m95nct9n.js', '/_next/static/chunks/11ycrl0i_nw28.js', '/_next/static/chunks/1_s2huxn8c563.js', '/_next/static/chunks/1a6heicj8ndfm.js', '/_next/static/chunks/1h64c8tz-gt0f.js', '/_next/static/chunks/1jbad3ykcvggv.js', '/_next/static/chunks/1lxfzeur7tv-x.js', '/_next/static/chunks/1xg59mz-18k6_.js', '/_next/static/chunks/2iho8jepmwwua.js', '/_next/static/chunks/3oc0nwjw-7ttf.js', '/_next/static/chunks/3uxi4opihpasb.js', '/_next/static/chunks/turbopack-0qkcy-d0trm25.js']
- partial mentions 0
-lalique 2026-12-15T17:53:10+05:30 2026-12-21T07:50:52+05:30 [(None, '2026-12-21T07:50:52+05:30')]
+total 1543
+isPartial 0 in stock 0
+names with 'partial' 0
+types ['Designers', 'Middle Eastern']
+/_next/static/chunks/06e6u4zc9b9l1.js =e&&(0,i.writeDynamicRenderResponseIntoCache)(Date.now(),u.FetchStrategy.PPRRuntime,e.flightDatas,e.buildId,e.isResponsePartial,e.headVaryParams,e.staleAt,e.navigationSeed,null)}).catch(()=>{})}return{tree:C.route,cache:C.node,pushRef:{pendingPush
+/_next/static/chunks/08xiej4tic2ad.js e.slice(0,-4);return{pathToSegment:l.slice(0,-1),segmentPath:l,segment:l[l.length-1]??"",tree:t,seedData:r,head:n,isHeadPartial:a,isRootRender:4===e.length}}function c(e,t){let r=(0,u.getRenderedPathname)(e),n=(0,u.getRenderedSearch)(e),a=(0,i.cre
+/_next/static/chunks/0ha4m18glnjqn.js tion x(e){return{$$typeof:p,_payload:e,_init:k}}function U(e,n){var t=e._chunks,r=t.get(n);return r||(e._closed?e._allowPartialStream?((e=r=O()).status="halted",e.value=null,e.reason=null):r=new S("rejected",null,e._closedReason):r=O(),t.set(n,r))
+/_next/static/chunks/1_s2huxn8c563.js p?category=Women"},{name:"Unisex",href:"/shop?category=Unisex"},{name:"New Arrivals",href:"/shop?featured=true"},{name:"Partials",href:"/shop?collection=partials"}];return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsxs)(a.motion.nav,{initial:{y:-100},a
+/_next/static/chunks/1_s2huxn8c563.js API (async e=>{if(!e.trim()){S([]),P([]),k(!1);return}k(!0);try{let t=await fetch(`/api/products/search?q=${encodeURIComponent(e)}&limit=5`),r=await t.json();r.success&&(S(r.brands?.slice(0,3)??[]),
+/_next/static/chunks/1a6heicj8ndfm.js t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"}),e.isPartial&&(0,t.jsx)("div",{className:"absolute top-2 left-2 sm:top-3 sm:left-3 bg-black/85 border border-gold-400/50 px-2 py-1 b
+/_next/static/chunks/1a6heicj8ndfm.js API =>{if(!e||0===e.trim().length){x([]),h(!1);return}h(!0);try{let t=await fetch(`/api/products/search?q=${encodeURIComponent(e)}&limit=10`),s=await t.json();if(s.success){let e=s.brands.map(e=>({ty
+/_next/static/chunks/1a6heicj8ndfm.js API xPrice",String(W)),a.set("partials",_?"only":"exclude");try{let l=await fetch(`/api/products?${a}`),r=await l.json();r.success&&(t?d(e=>{let t=new Set(e.map(
