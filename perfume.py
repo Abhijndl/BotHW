@@ -439,6 +439,14 @@ def fetch(w):
         out += [p for p in prods if isinstance(p, dict) and p.get("id") and isinstance(p.get("title"), str)]
         if len(prods) < PAGE:
             break
+    if not out and w["coll"]:
+        # a deleted collection still answers products.json with an empty list
+        try:
+            code, _ = get(f"{w['site']}/collections/{w['coll']}.json?_={int(time.time() * 1000)}")
+        except Exception:
+            code = 0
+        if code == 404:
+            return None, "HTTP 404"
     return out, ""
 
 
