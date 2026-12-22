@@ -1,37 +1,41 @@
 #!/usr/bin/env python3
-"""Sovereign Scents: how many partials exist, and which query the shop page uses."""
+"""Scentira clearance: did the collection empty, or did the reader break?"""
 import json, re, urllib.request
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-S = "https://www.sovereignscents.in"
+S = "https://www.scentira.in"
 
 
 def get(u):
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=30) as r:
-            return r.read()
+            return r.status, r.geturl(), r.read()
     except Exception as e:
-        print("ERR", u, repr(e)[:150])
-        return b""
+        return repr(e)[:150], u, b""
 
 
-allp = []
-for page in (1, 2, 3):
-    d = json.loads(get(f"{S}/api/products?limit=1000&page={page}") or b"{}")
-    allp += d.get("products") or []
-    if not (d.get("pagination") or {}).get("hasMore"):
-        break
-print("total", len(allp))
-par = [p for p in allp if p.get("isPartial")]
-print("isPartial", len(par), "in stock", sum(1 for p in par if p.get("inStock") and not p.get("manuallyDisabled")))
-for p in par[:8]:
-    print(" ", p.get("brand"), "|", p.get("name"), p.get("inStock"), p.get("updatedAt"), p.get("sizes"))
-print("names with 'partial'", sum(1 for p in allp if "partial" in str(p.get("name")).lower()))
-print("types", sorted({str(p.get("type")) for p in allp}))
-html = get(f"{S}/shop?collection=partials").decode("utf-8", "replace")
-for js in sorted(set(re.findall(r"/_next/static/chunks/[A-Za-z0-9_/.-]+\.js", html))):
-    t = get(S + js).decode("utf-8", "replace")
-    for m in re.finditer(r"(?i)partial", t):
-        print(js, t[max(0, m.start() - 120):m.end() + 120].replace("\n", " "))
-        break
-    for m in re.finditer(r"api/products[^\"'`]{0,120}", t):
-        print(js, "API", t[max(0, m.start() - 80):m.end() + 60].replace("\n", " "))
+for path in ("/collections/clearance/products.json?limit=250", "/collections/clearance.json",
+             "/collections/clearance"):
+    st, url, b = get(S + path)
+    print(path, st, url, len(b))
+    if path.endswith("limit=250") and b:
+        try:
+            ps = json.loads(b).get("products") or []
+            print("  products", len(ps), "avail", sum(any(v.get("available") for v in p["variants"]) for p in ps))
+            for p in ps[:5]:
+                print("  ", p["title"], p.get("updated_at"))
+        except ValueError:
+            print("  not json")
+    if path == "/collections/clearance.json" and b:
+        try:
+            c = json.loads(b).get("collection") or {}
+            print("  ", c.get("title"), c.get("products_count"), c.get("updated_at"))
+        except ValueError:
+            pass
+st, url, b = get(S + "/collections.json?limit=250")
+try:
+    cs = json.loads(b).get("collections") or []
+    for c in cs:
+        if re.search(r"clear|sale|offer|partial", c.get("handle", "")):
+            print("coll", c["handle"], c.get("products_count"), c.get("updated_at"))
+except ValueError:
+    print("collections", st)
