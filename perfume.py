@@ -90,6 +90,7 @@ MAX_RUN = float(os.getenv("PERFUME_MAX_RUN_S", "1200"))
 GUARD = float(os.getenv("PERFUME_GUARD_S", "120"))
 XGUARD = float(os.getenv("PERFUME_XGUARD_S", "21600"))
 FAIL_WARN = float(os.getenv("PERFUME_FAIL_WARN_S", "7200"))
+GONE_EVERY = float(os.getenv("PERFUME_GONE_EVERY_S", "600"))   # recheck a page that has gone (404) this often
 NUDGE_EVERY = float(os.getenv("PERFUME_NUDGE_S", "43200"))
 BACKOFF = float(os.getenv("PERFUME_BACKOFF_S", "60"))
 BACKOFF_FIRST = float(os.getenv("PERFUME_BACKOFF_FIRST_S", "15"))
@@ -1292,7 +1293,7 @@ def main():
                         ev, why = None, "unexpected data"
                         log(f"{w['id']}: error {e!r}")
                     urgent = handle(st, w, ev, why, now, pause, refused)
-                    due[w["id"]] = time.time() + w["every"]
+                    due[w["id"]] = time.time() + (max(w["every"], GONE_EVERY) if why == "HTTP 404" else w["every"])
                     if w["site"] in pause and pause[w["site"]] > time.time():
                         due[w["id"]] = min(due[w["id"]], pause[w["site"]])
                     tried.add(w["id"])
