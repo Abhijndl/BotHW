@@ -1,16 +1,30 @@
-/collections/clearance/products.json?limit=250 200 https://www.scentira.in/collections/clearance/products.json?limit=250 15
-  products 0 avail 0
-/collections/clearance.json <HTTPError 404: 'Not Found'> https://www.scentira.in/collections/clearance.json 0
-/collections/clearance 200 https://scentira.in/collections/best-sellers 1549382
-coll all-partials 694 2026-12-22T01:08:53+05:30
-coll body-mist-sale 14 2026-04-24T14:37:48+05:30
-coll carnival-sale 0 2026-05-11T15:36:52+05:30
-coll carnival-sale-10 0 2026-05-11T15:39:55+05:30
-coll carnival-sale-15 0 2026-05-11T15:39:15+05:30
-coll carnival-sale-20 0 2026-05-11T15:37:42+05:30
-coll carnival-sale-25 0 2026-05-11T15:34:51+05:30
-coll carnival-sale-30 0 2026-05-11T15:36:52+05:30
-coll carnival-sale-40-off 0 2026-05-11T15:31:19+05:30
-coll carnival-sale-50 0 2026-05-11T15:30:43+05:30
-coll carnival-sale-bundle 3 2026-05-20T11:24:29+05:30
-coll deo-sale 10 2026-04-24T14:37:47+05:30
+/collections/clearance.json <HTTPError 404: 'Not Found'>
+/collections/clearance-sale.json <HTTPError 404: 'Not Found'>
+/collections/clearance-sale-1.json <HTTPError 404: 'Not Found'>
+collections 439
+coll all-partials | All Partials (full catalogue) 694 2026-12-22T17:40:11+05:30
+coll body-mist-sale | Body Mist Sale 14 2026-04-24T14:37:48+05:30
+coll carnival-sale-bundle | Carnival Sale Bundle 3 2026-05-20T11:24:29+05:30
+coll deo-sale | Deo Sale 10 2026-04-24T14:37:47+05:30
+coll pay-day-sale | NEW ARRIVALS 452 2026-12-22T17:40:11+05:30
+coll new-offers | New Offers 15 2026-12-22T17:40:11+05:30
+coll givenchy-gentleman-reserve-privee-eau-de-parfum | Partial Excluded 24 2026-12-22T17:40:11+05:30
+coll partials | Partials 921 2026-12-22T17:40:11+05:30
+coll sale | Sale 2 2026-12-22T01:07:33+05:30
+recently updated:
+   mens-eau-de-parfum-edp-in-stock 376 2026-12-22T18:19:09+05:30
+   unisex-in-stock 290 2026-12-22T18:19:09+05:30
+   womens-eau-de-parfum-edp-in-stock 297 2026-12-22T18:19:09+05:30
+   eau-de-parfum-edp-in-stock 599 2026-12-22T18:19:08+05:30
+   men-in-stock 519 2026-12-22T18:19:08+05:30
+   women-in-stock 389 2026-12-22T18:19:08+05:30
+   accessories 2 2026-12-22T17:40:11+05:30
+   afnan 34 2026-12-22T17:40:11+05:30
+   ahmed-al-maghribi 16 2026-12-22T17:40:11+05:30
+   ajmal 29 2026-12-22T17:40:11+05:30
+   al-wataniah 4 2026-12-22T17:40:11+05:30
+   aldehyde-perfume 9 2026-12-22T17:40:11+05:30
+partials: products 914 partial variants 1134 in stock 65
+all-partials: products 692 partial variants 870 in stock 27
+in all-partials only: 0 in stock 0
+in partials only: 264
