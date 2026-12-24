@@ -31,7 +31,7 @@ class H(http.server.BaseHTTPRequestHandler):
             return self._send({"message": "Invalid session"}, 401)
         self._send({"status": "success", "data": {
             "id": SID, "items": [{"title": "x", "variant_id": MODE.get("holds", 555), "quantity": 1,
-                                  "out_of_stock": MODE.get("gone", False)}],
+                                  "out_of_stock": MODE.get("gone", False)}] + MODE.get("gift", []),
             "pricing": {"total_payable": MODE.get("total", 1139)}}})
 
     def do_POST(self):
@@ -144,6 +144,10 @@ _, calls, log = run(pf, total=1238)
 check("a different total is pointed out", "₹1,238, alert said ₹1,139" in log, log)
 _, calls, log = run(pf, holds=556)
 check("a checkout holding something else doesn't count", NO in log and "it opened without this bottle)" in log, log)
+# the first live alerts, 24 Dec 04:58: a free vial came with the JPG testers (orders over Rs 5,000)
+_, calls, log = run(pf, gift=[{"title": "Middle Eastern Perfume Vial", "variant_id": 777, "quantity": 1,
+                               "item_price": 159, "total_price": 0, "out_of_stock": False}])
+check("a free gift beside the bottle is fine", "shadow: FlexyPe link works (" in log and "₹1,139)" in log, log)
 _, calls, log = run(pf, gone=True)
 check("sold out there: no link", NO in log and "sold out there already)" in log, log)
 _, calls, log = run(pf, provider="shopify")
