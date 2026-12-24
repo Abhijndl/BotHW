@@ -1,0 +1,16 @@
+99b38f0793b77d1f28efd16e0418e57c63f4b6f3  perfume state [skip ci]
+Python 3.14.4
+total 1676
+drwxr-xr-x 4 runner runner   4096 Dec 24 06:04 .
+drwxr-xr-x 3 runner runner   4096 Dec 24 06:03 ..
+drwxr-xr-x 7 runner runner   4096 Dec 24 06:04 .git
+-rw-r--r-- 1 runner runner      0 Dec 24 06:04 .perfume_done
+drwxr-xr-x 2 runner runner   4096 Dec 24 06:03 __pycache__
+-rw-r--r-- 1 runner runner     80 Dec 24 06:04 branch_head.txt
+-rw-r--r-- 1 runner runner   4052 Dec 24 06:03 flexy_trial.py
+-rw-r--r-- 1 runner runner 518899 Dec 24 06:04 perfume-state.json
+-rw-r--r-- 1 runner runner  65493 Dec 24 06:03 perfume.py
+-rw-r--r-- 1 runner runner   6844 Dec 24 06:04 perfume_probe_log.txt
+-rw-r--r-- 1 runner runner 570550 Dec 24 06:03 seed.json
+-rw-r--r-- 1 runner runner 518899 Dec 24 06:04 state.json
+-rw-r--r-- 1 runner runner   3570 Dec 24 06:04 tg.txt

@@ -1,0 +1,117 @@
+===== a list that is wrong, then one that is right
+--- Rayhaan NOCTURNO ELIXIR Partial: really sold out; the list says sold out, then in stock
+06:03:11 [perfume] whiff-partials: learnt 12 (12 in stock)
+    list: sold out -> nothing sent
+06:03:15 [perfume] whiff-partials: sold out: Rayhaan NOCTURNO ELIXIR Partial
+    list: sold out -> nothing sent
+    list: in stock -> nothing sent
+06:03:18 [perfume] whiff-partials: not sent: back 2 s after selling out, the shop's checkout says sold out there already (0.6 s): Rayhaan NOCTURNO ELIXIR Partial
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+--- Rasasi HAWAS Partial: really in stock; the list says sold out, then in stock
+06:03:29 [perfume] whiff-partials: learnt 12 (12 in stock)
+    list: sold out -> nothing sent
+06:03:33 [perfume] whiff-partials: sold out: Rasasi HAWAS Partial
+    list: sold out -> nothing sent
+    list: in stock -> nothing sent
+06:03:37 [perfume] whiff-partials: back 2 s after selling out, the shop's checkout says in stock (1.8 s): Rasasi HAWAS Partial
+    list: in stock -> ALERT
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+    list: in stock -> nothing sent
+===== a whole run
+whiff-partials: memory says 52 in stock; the shop lists 193, 33 in stock; 19 the memory calls in stock are no longer listed
+  made to look sold out seconds ago: Rasasi HAWAS Partial
+  made to look sold out long ago: Paris Corner KHAIR PEACH DELULU Partial
+whiff-flash: memory says 123 in stock; the shop lists 79, 66 in stock; 57 the memory calls in stock are no longer listed
+  made to look sold out long ago: Mykonos REFLECTION Flash Sale
+whiff-testers: memory says 106 in stock; the shop lists 226, 63 in stock; 43 the memory calls in stock are no longer listed
+  made to look sold out long ago: Cre*d SILVER MOUNTAIN WATER EDP Tester
+06:03:51 [perfume] runner address 20.80.78.241
+06:03:51 [perfume] whiff-partials: back: Paris Corner KHAIR PEACH DELULU Partial
+06:03:52 [perfume] saved (news)
+06:03:52 [perfume] whiff-partials: back -4 s after selling out, the shop's checkout says in stock (1.5 s): Rasasi HAWAS Partial
+06:03:52 [perfume] whiff-partials: FlexyPe link added (1.5 s, ₹829): Paris Corner KHAIR PEACH DELULU Partial
+06:03:53 [perfume] whiff-partials: back: Rasasi HAWAS Partial
+06:03:55 [perfume] whiff-partials: FlexyPe link added (1.9 s, ₹1,069): Rasasi HAWAS Partial
+06:03:56 [perfume] saved (news)
+06:03:57 [perfume] whiff-flash: back: Mykonos REFLECTION Flash Sale
+06:03:58 [perfume] saved (news)
+06:03:58 [perfume] whiff-testers: back: Cre*d SILVER MOUNTAIN WATER EDP Tester
+06:03:58 [perfume] whiff-flash: FlexyPe link added (1.7 s, ₹1,919): Mykonos REFLECTION Flash Sale
+06:03:59 [perfume] saved (news)
+06:04:00 [perfume] whiff-testers: FlexyPe link added (1.3 s, ₹19,999): Cre*d SILVER MOUNTAIN WATER EDP Tester
+06:04:00 [perfume] scentira-clearance: read failed: HTTP 404
+06:04:08 [perfume] saved (news)
+06:04:52 [perfume] saved (end of run)
+06:04:52 [perfume] stopped after 67 checks
+===== what the stand-in Telegram got
+--- TELEGRAM sendMessage 
+🧴 BACK IN STOCK · Whiff Culture partials
+Paris Corner KHAIR PEACH DELULU Partial
+20 ML · ₹829 · fruity, sweet and fresh
+https://www.whiffculture.com/products/paris-corner-khair-peach-delulu-partial
+⚡ checkout: https://0dzeak-1m.myshopify.com/cart/54355760021872:1
+--- TELEGRAM editMessageText 2
+🧴 BACK IN STOCK · Whiff Culture partials
+Paris Corner KHAIR PEACH DELULU Partial
+20 ML · ₹829 · fruity, sweet and fresh
+https://www.whiffculture.com/products/paris-corner-khair-peach-delulu-partial
+⚡ FlexyPe checkout: https://www.whiffculture.com/products/paris-corner-khair-peach-delulu-partial?flx_s=<masked>
+⚡ Cashfree or Razorpay checkout: https://0dzeak-1m.myshopify.com/cart/54355760021872:1
+--- TELEGRAM sendMessage 
+🧴 BACK IN STOCK · Whiff Culture partials
+Rasasi HAWAS Partial
+20 ML · ₹1,069 · woody, sweet and fruity
+https://www.whiffculture.com/products/rasasi-hawas-partial
+⚡ checkout: https://0dzeak-1m.myshopify.com/cart/52673390936432:1
+--- TELEGRAM editMessageText 4
+🧴 BACK IN STOCK · Whiff Culture partials
+Rasasi HAWAS Partial
+20 ML · ₹1,069 · woody, sweet and fruity
+https://www.whiffculture.com/products/rasasi-hawas-partial
+⚡ FlexyPe checkout: https://www.whiffculture.com/products/rasasi-hawas-partial?flx_s=<masked>
+⚡ Cashfree or Razorpay checkout: https://0dzeak-1m.myshopify.com/cart/52673390936432:1
+--- TELEGRAM sendMessage 
+🧴 BACK IN STOCK · Whiff Culture flash sale
+Mykonos REFLECTION Flash Sale
+50ML - Retail Pack · ₹1,919 · citrus, fruity and fresh spicy
+https://www.whiffculture.com/products/mykonos-reflection-flash-sale
+⚡ checkout: https://0dzeak-1m.myshopify.com/cart/68851682869616:1
+--- TELEGRAM sendMessage 
+🧴 BACK IN STOCK · Whiff Culture testers
+Cre*d SILVER MOUNTAIN WATER EDP Tester
+100ML · ₹19,999 · citrus, green and fruity
+https://www.whiffculture.com/products/cre-d-silver-mountain-water-edp-tester
+⚡ checkout: https://0dzeak-1m.myshopify.com/cart/53855621153136:1
+--- TELEGRAM editMessageText 6
+🧴 BACK IN STOCK · Whiff Culture flash sale
+Mykonos REFLECTION Flash Sale
+50ML - Retail Pack · ₹1,919 · citrus, fruity and fresh spicy
+https://www.whiffculture.com/products/mykonos-reflection-flash-sale
+⚡ FlexyPe checkout: https://www.whiffculture.com/products/mykonos-reflection-flash-sale?flx_s=<masked>
+⚡ Cashfree or Razorpay checkout: https://0dzeak-1m.myshopify.com/cart/68851682869616:1
+--- TELEGRAM editMessageText 7
+🧴 BACK IN STOCK · Whiff Culture testers
+Cre*d SILVER MOUNTAIN WATER EDP Tester
+100ML · ₹19,999 · citrus, green and fruity
+https://www.whiffculture.com/products/cre-d-silver-mountain-water-edp-tester
+⚡ FlexyPe checkout: https://www.whiffculture.com/products/cre-d-silver-mountain-water-edp-tester?flx_s=<masked>
+⚡ Cashfree or Razorpay checkout: https://0dzeak-1m.myshopify.com/cart/53855621153136:1
+--- TELEGRAM sendMessage 
+✅ Connected. Perfume alerts will come here.
+• Whiff Culture: partials (52 in stock), flash sale (123), testers (106)
+• Scentoria: partials (107 in stock), hot deals (4), festive sale (17), miniatures (387)
+• Scentira: partials (65 in stock), clearance (23), offers (13)
+• Sovereign Scents: partials (none right now)
+• Sillage: clearance (59 in stock), sale (22), decants (502)
+• The Fragrance Heaven: miniatures (45 in stock)
+• Splash Fragrance: miniatures (newest 100 watched)
+• The Scent Stories: miniatures (newest 40 watched)
+I'll message you the moment something new is listed or comes back in stock, and when one of these stores starts a new sale.
