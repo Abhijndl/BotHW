@@ -144,6 +144,7 @@ _dest = []
 _dest_at = [0.0]
 _last_send = [0.0]
 _last_err = [None]
+_last_msg = [None]   # (token, chat, message id) of the last message sent
 _pushed = [None]
 _outbox = []
 _can_push = [True]
@@ -533,6 +534,12 @@ def link(w, p, vs):
 
 
 CHECKOUT = os.getenv("PERFUME_CHECKOUT", "true").lower() == "true"
+# off by default: 1 adds Whiff Culture's own checkout (FlexyPe) to its alerts
+FLEXY = os.getenv("PERFUME_FLEXY", "0") == "1"
+FLEXY_SHADOW = os.getenv("PERFUME_FLEXY_SHADOW", "1") == "1"   # only makes the link and logs if it works
+FLEXY_API = os.getenv("FLEXY_API", "https://api.flexype.in").rstrip("/")
+FLEXY_REST = 600      # no new links for this long after a refusal
+_flexy_rest = [0.0]
 # codes per shop, e.g. "scentoria.co.in=CODE,www.scentira.in=CODE2"
 CODES = {k.strip().lower().removeprefix("www."): re.sub(r"[^A-Za-z0-9_-]", "", v)
          for k, _, v in (x.partition("=") for x in re.split(r"[\s,;]+", os.getenv("PERFUME_CODES", "")) if "=" in x)}
@@ -551,16 +558,54 @@ def checkout(w, vs):
             + (f"?discount={urllib.parse.quote(code)}" if code else ""))
 
 
+def post_json(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
+        "User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            code, raw = r.status, r.read()
+    except urllib.error.HTTPError as e:
+        code, raw = e.code, e.read()
+    try:
+        d = json.loads(raw)
+    except ValueError:
+        d = None
+    return code, d if isinstance(d, dict) else {}
+
+
+def flexy_link(w, p, v):
+    """The site's own Buy Now for this one bottle: (link, total it shows) or (None, why not)."""
+    item = {"slug": p["handle"], "name": p["title"].strip(), "size": vname(v), "price": num(v.get("price")),
+            "quantity": 1, "shopifyVariantId": f"gid://shopify/ProductVariant/{v['id']}"}
+    code, d = post_json(f"{w['site']}/api/checkout", {"items": [item], "returnUrl": f"{w['site']}/cart"})
+    if f"HTTP {code}" in REFUSED:
+        _flexy_rest[0] = time.time() + FLEXY_REST
+    sid = str(d.get("sessionId") or "")
+    if d.get("provider") != "flexype" or not re.fullmatch(r"[\w-]{8,128}", sid):
+        return None, str(d.get("error") or d.get("provider") or f"HTTP {code}")
+    s, why = read_json(f"{FLEXY_API}/v1/public/session/{sid}?source=CHECKOUT")
+    data = (s or {}).get("data") or {}
+    its = data.get("items") or []
+    if len(its) != 1 or str(its[0].get("variant_id")) != str(v["id"]):
+        return None, why or "it opened without this bottle"
+    if its[0].get("out_of_stock"):
+        return None, "sold out there already"
+    return f"{w['site']}/products/{p['handle']}?flx_s={sid}", num((data.get("pricing") or {}).get("total_payable"))
+
+
 def name(w, p, vs):
     t = p["title"].strip()
     return f"{t} ({vname(vs[0])})" if w.get("variants") and vs and vname(vs[0]) else t
 
 
-def alert_text(w, kind, p, vs):
+def alert_text(w, kind, p, vs, flexy=""):
     head = (f"🧴 {w['new']} · {w['store']}" if kind == "new"
             else f"🧴 BACK IN STOCK · {w['store']} {w['label']}")
     info = " · ".join(x for x in (offer_text(vs), accords(p) if w.get("notes") else "") if x)
-    return "\n".join(x for x in (head, p["title"].strip(), info, link(w, p, vs), checkout(w, vs)) if x)
+    fast = [checkout(w, vs)]
+    if flexy:
+        fast = [f"⚡ FlexyPe checkout: {flexy}", fast[0].replace("⚡ checkout:", "⚡ Cashfree or Razorpay checkout:")]
+    return "\n".join(x for x in (head, p["title"].strip(), info, link(w, p, vs), *fast) if x)
 
 
 def bulk_text(w, ev):
@@ -914,7 +959,9 @@ def raw_send(token, chat, text, preview):
         else:
             break
     _last_err[0] = None if r.get("ok") else r.get("error_code")
-    if not r.get("ok"):
+    if r.get("ok"):
+        _last_msg[0] = (token, chat, (r.get("result") or {}).get("message_id"))
+    else:
         log(f"Telegram refused a message ({r.get('error_code')}: {r.get('description', '')[:80]})")
     return bool(r.get("ok"))
 
@@ -935,6 +982,18 @@ def send(st, text, preview=False):
             _dest[0] = (HW_TOKEN, HW_CHAT, False)
         return raw_send(HW_TOKEN, HW_CHAT, text, preview)
     return False
+
+
+def edit(msg, text):
+    token, chat, mid = msg
+    for _ in range(2):
+        r = tg(token, "editMessageText", {"chat_id": chat, "message_id": mid, "text": text[:4000],
+                                          "disable_web_page_preview": "false"})
+        wait = (r.get("parameters") or {}).get("retry_after")
+        if r.get("ok") or not isinstance(wait, int) or wait > 30:
+            break
+        time.sleep(wait)
+    return bool(r.get("ok"))
 
 
 def summary(st, ids):
@@ -1078,6 +1137,34 @@ def handoff_ok(st, now):
     return len(st["handoffs"]) < HANDOFF_MAX
 
 
+def flexy_job(w, kind, p, vs, v, msg):
+    t0 = time.time()
+    try:
+        url, got = flexy_link(w, p, v)
+    except Exception as e:
+        url, got = None, type(e).__name__
+    took = time.time() - t0
+    if url:
+        price = num(v.get("price"))
+        did, why = "FlexyPe link works", rupees(got)
+        if got != price:
+            why += f", alert said {rupees(price)}"
+        if FLEXY:
+            ok = bool(msg and msg[2]) and edit(msg, alert_text(w, kind, p, vs, url))
+            did = "FlexyPe link added" if ok else "FlexyPe link made but not added"
+    else:
+        did, why = "no FlexyPe link", re.sub(r"[\w-]{20,}", "…", got)[:80]     # public log: no ids
+    log(f"{w['id']}: {'' if FLEXY else 'shadow: '}{did} ({took:.1f} s, {why}): {p['title'].strip()}")
+
+
+def flexy_later(w, kind, p, vs, msg):
+    """Runs beside the watcher once the alert is out, so it can't hold an alert up."""
+    live = [v for v in vs if v.get("available") and v.get("id")]
+    if ((FLEXY or FLEXY_SHADOW) and w.get("kind") == "next" and len(live) == 1 and p.get("handle")
+            and time.time() >= _flexy_rest[0]):
+        threading.Thread(target=flexy_job, args=(w, kind, p, vs, live[0], msg), name="flexy", daemon=True).start()
+
+
 def deliver(st, w, ev, now):
     """Send one watch's news: one message each, or one list when there are many. An item
     another list already announced in the last few hours isn't announced twice."""
@@ -1097,7 +1184,9 @@ def deliver(st, w, ev, now):
         send(st, bulk_text(w, keep))
     else:
         for kind, _, p, vs in keep:
+            _last_msg[0] = None
             send(st, alert_text(w, kind, p, vs), preview=True)
+            flexy_later(w, kind, p, vs, _last_msg[0])
     for k in [k for k, (t, _) in sent.items() if now - t > max(XGUARD, 86400)]:
         del sent[k]
     return bool(keep)
@@ -1352,6 +1441,10 @@ def main():
             st["run"] = run
             save(st)
         final_push(st)
+        end = time.time() + 5
+        for t in threading.enumerate():
+            if t.name == "flexy":      # a link still being made
+                t.join(timeout=max(0, end - time.time()))
         log(f"stopped after {run['checks']} checks")
         open(DONE, "w").close()
 
