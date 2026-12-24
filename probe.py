@@ -1,23 +1,34 @@
 #!/usr/bin/env python3
-"""Whiff Culture: does the bot's current Shopify checkout link also bring the free vial on a bigger order?"""
-import json, re, subprocess, sys, urllib.request
+"""Whiff Culture: the bot's own FlexyPe code on a spread of bottles from all three lists. Links are never printed."""
+import collections, time
+import perfume as pf
 
-SHOP = "https://0dzeak-1m.myshopify.com"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-req = urllib.request.Request(f"{SHOP}/collections/testers/products.json?limit=250", headers={"User-Agent": UA})
-prods = json.loads(urllib.request.urlopen(req, timeout=30).read())["products"]
-pick = [(p["title"], v) for p in prods for v in p["variants"] if v["available"] and 5100 < float(v["price"]) < 9900][:3]
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "playwright"], check=True)
-from playwright.sync_api import sync_playwright
+took, res = [], collections.Counter()
 
-with sync_playwright() as pw:
-    b = pw.chromium.launch(channel="chrome")
-    for title, v in pick:
-        pg = b.new_context(viewport={"width": 1200, "height": 1400}, locale="en-IN", timezone_id="Asia/Kolkata").new_page()
-        pg.goto(f"{SHOP}/cart/{v['id']}:1", wait_until="domcontentloaded", timeout=45000)
-        pg.wait_for_timeout(9000)
-        t = re.sub(r"\s+", " ", pg.locator("body").inner_text(timeout=8000))
-        i = t.find("Order summary")
-        print(f"\n{title} Rs {v['price']}\n  vial or gift mentioned: {bool(re.search(r'vial|free gift', t, re.I))}\n  summary: {t[i:i + 420]}")
-        print("  payment choices:", re.findall(r"(Cashfree \([^)]*\)|Razorpay Secure \([^)]*\)|Cash on Delivery \(COD\))", t))
-    b.close()
+
+def one(w, p, v, how):
+    t = time.time()
+    try:
+        url, got = pf.flexy_link(w, p, v)
+    except Exception as e:
+        url, got = None, repr(e)[:120]
+    s = time.time() - t
+    ok = bool(url) and got == pf.num(v["price"]) and url.startswith(f"{w['site']}/products/{p['handle']}?flx_s=")
+    took.append(s)
+    res["works" if ok else "doesn't"] += 1
+    print(f"  {'ok ' if ok else 'BAD'} {s:.1f} s  {how}  {p['title']} [{pf.vname(v)}] alert {v['price']}, "
+          f"checkout {got if url else 'none: ' + str(got)}")
+    time.sleep(2)
+
+
+for wid in ("whiff-partials", "whiff-flash", "whiff-testers"):
+    w = next(x for x in pf.WATCHES if x["id"] == wid)
+    for how, (prods, why), n in (("live list", pf.fetch(w), 7), ("cached page", pf.fetch_next(w), 2)):
+        rows = [(p, [v for v in vs if v.get("available")]) for p, vs in pf.rows_of(w, prods or []).values()]
+        many = sum(len(vs) > 1 for _, vs in rows)
+        rows = sorted((x for x in rows if len(x[1]) == 1), key=lambda x: pf.num(x[1][0]["price"]) or 0)
+        print(f"{wid}, {how}: {len(rows)} in stock with one size, {many} with more {why}")
+        step = max(1, len(rows) // n)
+        for p, vs in rows[step // 2::step][:n]:
+            one(w, p, vs[0], how)
+print(dict(res), f"| {min(took):.1f} to {max(took):.1f} s, typical {sorted(took)[len(took) // 2]:.1f} s")
