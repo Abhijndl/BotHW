@@ -1,7 +1,7 @@
 name: Perfume probe (temporary)
 # Temporary, claude/probe only: runs the new multi-store perfume.py exactly the
 # way perfume.yml will (sparse checkout, memory on its own branch) for 2.5
-# minutes against the real stores, with no Telegram — would-be messages are
+# minutes against the real stores, with no real Telegram — would-be messages are
 # only written to the log. Its memory goes to perfume-state-probe, never main.
 on:
   push:
@@ -20,26 +20,38 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: claude/probe
-          sparse-checkout: perfume.py
+          sparse-checkout: |
+            perfume.py
+            flexy_trial.py
           sparse-checkout-cone-mode: false
-      - name: Seed a test memory branch with the live memory
-        run: |
-          git fetch -q --depth=1 origin perfume-state
-          git show FETCH_HEAD:perfume.json > seed.json
-          blob=$(git hash-object -w seed.json)
-          tree=$(printf '100644 blob %s\tperfume.json\n' "$blob" | git mktree)
-          commit=$(git -c user.name=github-actions -c user.email=actions@github.com commit-tree "$tree" -m "seed")
-          git push -q -f origin "$commit:refs/heads/perfume-state-probe"
-      - name: Watch (90 seconds, no Telegram)
+      - name: Trial with the FlexyPe link off, then on (60 seconds each, no real Telegram)
         env:
           PERFUME_STATE: perfume-state.json
           PERFUME_STATE_BRANCH: perfume-state-probe
-          PERFUME_MAX_RUN_S: "90"
+          PERFUME_MAX_RUN_S: "60"
           PERFUME_CHAIN: "0"
-          PERFUME_SALES_FIRST_S: "20"
-          PERFUME_SALES_EVERY_S: "60"
+          PERFUME_SALES_FIRST_S: "300"
           PERFUME_PUSH_EVERY_S: "45"
-        run: python3 perfume.py 2>&1 | tee perfume_probe_log.txt
+          PYTHONUNBUFFERED: "1"
+        run: |
+          seed() {
+            git fetch -q --depth=1 origin perfume-state
+            git show FETCH_HEAD:perfume.json > seed.json
+            python3 flexy_trial.py seed
+            blob=$(git hash-object -w seed.json)
+            tree=$(printf '100644 blob %s\tperfume.json\n' "$blob" | git mktree)
+            commit=$(git -c user.name=github-actions -c user.email=actions@github.com commit-tree "$tree" -m "seed")
+            git push -q -f origin "$commit:refs/heads/perfume-state-probe"
+            rm -f perfume-state.json
+          }
+          python3 flexy_trial.py tg > tg.txt 2>&1 &
+          {
+            python3 --version
+            echo "===== OFF (as it will be deployed)"; seed; python3 perfume.py 2>&1
+            echo "===== ON (to a stand-in Telegram)"; seed
+            PERFUME_FLEXY=1 PERFUME_BOT_TOKEN=111:fake PERFUME_CHAT_ID=42 TG_BASE=http://127.0.0.1:8099 python3 perfume.py 2>&1
+            echo "===== what the stand-in Telegram got"; cat tg.txt
+          } | tee perfume_probe_log.txt
       - name: Report to perfume-probe-report
         if: always()
         run: |
