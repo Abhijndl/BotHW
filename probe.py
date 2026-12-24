@@ -1,66 +1,76 @@
 #!/usr/bin/env python3
-"""Scentira: clearance still gone? any replacement? partials vs all-partials coverage."""
-import json, re, time, urllib.request
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-S = "https://www.scentira.in"
+"""Whiff Culture: which checkout and payment gateways does the site use vs our /cart link?"""
+import json, re
+from urllib.parse import urljoin
+from curl_cffi import requests as rq
+
+SITE = "https://www.whiffculture.com"
+SHOP = "https://0dzeak-1m.myshopify.com"
+KEYS = ["cashfree", "razorpay", "payu", "phonepe", "juspay", "paytm", "easebuzz", "ccavenue", "gokwik",
+        "shopflo", "fastrr", "shiprocket", "snapmint", "simpl", "zaakpay", "cashify", "breeze", "checkout.shopify",
+        "checkouturl", "cartcreate", "webUrl", "/checkouts/", "magic checkout", "stripe", "pinelabs", "plural"]
+s = rq.Session(impersonate="chrome")
 
 
-def get(u):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=30) as r:
-            return r.status, r.geturl(), r.read()
-    except Exception as e:
-        return repr(e)[:150], u, b""
+def hits(text):
+    t = text.lower()
+    return {k: t.count(k.lower()) for k in KEYS if k.lower() in t}
 
 
-for path in ("/collections/clearance.json", "/collections/clearance-sale.json", "/collections/clearance-sale-1.json"):
-    st, url, b = get(S + path)
-    print(path, st)
-cs = []
-for pg in (1, 2, 3):
-    st, url, b = get(S + f"/collections.json?limit=250&page={pg}")
-    try:
-        got = json.loads(b).get("collections") or []
-    except ValueError:
-        got = []
-    cs += got
-    if len(got) < 250:
-        break
-print("collections", len(cs))
-for c in cs:
-    if c.get("products_count", 0) and re.search(r"clear|sale|offer|partial|deal|steal|outlet", c.get("handle", "") + " " + c.get("title", ""), re.I):
-        print("coll", c["handle"], "|", c.get("title"), c.get("products_count"), c.get("updated_at"))
-recent = sorted(cs, key=lambda c: c.get("updated_at") or "", reverse=True)[:12]
-print("recently updated:")
-for c in recent:
-    print("  ", c["handle"], c.get("products_count"), c.get("updated_at"))
-
-
-def allp(coll):
-    out = []
-    for pg in range(1, 10):
-        st, url, b = get(S + f"/collections/{coll}/products.json?limit=250&page={pg}")
-        try:
-            ps = json.loads(b)["products"]
-        except Exception:
-            print(coll, "page", pg, st)
-            break
-        out += ps
-        if len(ps) < 250:
-            break
-        time.sleep(1)
+def ctx(text, k, n=3, w=90):
+    out, t = [], text.lower()
+    i = t.find(k.lower())
+    while i >= 0 and len(out) < n:
+        out.append(text[max(0, i - w):i + w].replace("\n", " "))
+        i = t.find(k.lower(), i + 1)
     return out
 
 
-rx = re.compile(r"\bpartial\b", re.I)
-A, B = allp("partials"), allp("all-partials")
-def rows(ps):
-    return {(p["id"], v["id"]): (p["title"], v.get("available")) for p in ps for v in p.get("variants") or [] if rx.search(str(v.get("title") or ""))}
-ra, rb = rows(A), rows(B)
-print("partials: products", len(A), "partial variants", len(ra), "in stock", sum(1 for t, a in ra.values() if a))
-print("all-partials: products", len(B), "partial variants", len(rb), "in stock", sum(1 for t, a in rb.values() if a))
-only = {k: v for k, v in rb.items() if k not in ra}
-print("in all-partials only:", len(only), "in stock", sum(1 for t, a in only.values() if a))
-for k, (t, a) in list(only.items())[:15]:
-    print("  ", t, "available" if a else "sold out")
-print("in partials only:", len([k for k in ra if k not in rb]))
+# an in-stock variant from the live store
+prods = s.get(f"{SHOP}/collections/partial-sale/products.json?limit=50", timeout=30).json()["products"]
+p = next(p for p in prods if any(v["available"] for v in p["variants"]))
+v = next(v for v in p["variants"] if v["available"])
+print("product", p["handle"], "variant", v["id"])
+
+# 1. the site's own pages and scripts
+for url in (SITE + "/", f"{SITE}/products/{p['handle']}", SITE + "/cart"):
+    r = s.get(url, timeout=30)
+    print("\nPAGE", url, r.status_code, r.url, len(r.text))
+    print("  hits", hits(r.text))
+    js = sorted(set(re.findall(r'(?:src|href)="(/_next/static/[^"]+\.js)"', r.text)))
+    ext = sorted(set(re.findall(r'src="(https?://[^"]+)"', r.text)))
+    print("  external scripts", [e for e in ext if "whiffculture" not in e][:30])
+    allj = {}
+    for j in js:
+        try:
+            b = s.get(urljoin(SITE, j), timeout=30).text
+        except Exception:
+            continue
+        h = hits(b)
+        if h:
+            allj[j] = h
+            for k in h:
+                if k in ("cartcreate", "checkouturl", "webUrl", "/checkouts/", "gokwik", "shopflo", "razorpay",
+                         "cashfree", "payu", "phonepe", "juspay", "snapmint", "simpl", "fastrr", "shiprocket", "breeze"):
+                    for c in ctx(b, k, 2):
+                        print(f"    [{j.split('/')[-1]} {k}] {c}")
+    print("  js hits", json.dumps(allj)[:1500])
+
+# 2. our link: where does /cart/VARIANT:1 go?
+for base in (SHOP, SITE):
+    url = f"{base}/cart/{v['id']}:1"
+    print("\nCART LINK", url)
+    r = s.get(url, timeout=30, allow_redirects=False)
+    hop = 0
+    while r.status_code in (301, 302, 303, 307, 308) and hop < 8:
+        loc = urljoin(r.url, r.headers.get("location", ""))
+        print("  ", r.status_code, "->", loc[:160])
+        r = s.get(loc, timeout=30, allow_redirects=False)
+        hop += 1
+    print("  final", r.status_code, r.url[:160], len(r.text))
+    print("  hits", hits(r.text))
+    for k in ("cashfree", "razorpay", "payu", "phonepe", "gokwik", "shopflo", "juspay", "snapmint", "paymentmethod"):
+        for c in ctx(r.text, k, 2):
+            print(f"    [{k}] {c}")
+    names = sorted(set(re.findall(r'"(?:name|displayName|paymentMethodName|label)"\s*:\s*"([^"]{3,60})"', r.text)))
+    print("  names", [n for n in names if re.search(r"pay|card|upi|cash|razor|gateway|netbank|wallet", n, re.I)][:40])
