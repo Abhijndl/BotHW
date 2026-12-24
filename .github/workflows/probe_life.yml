@@ -1,0 +1,23 @@
+name: Link life probe (temporary)
+# claude/probe only: how long one Whiff Culture checkout link keeps opening. Safe to delete.
+on:
+  push:
+    branches: [claude/probe]
+    paths: [probe_life.py]
+permissions:
+  contents: write
+concurrency:
+  group: link-life-probe
+  cancel-in-progress: true
+jobs:
+  life:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/probe
+      - run: |
+          git config user.name  "github-actions"
+          git config user.email "actions@github.com"
+          python3 probe_life.py
