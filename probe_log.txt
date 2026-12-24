@@ -1,119 +1,78 @@
-item mykonos-reflection-partial 67717227315568 20 ML 1329.00
-fewest fields: 200 1.18 s {"success":true,"checkoutUrl":"https://checkout.flexype.in/?session=<sid>","sessionId":"<sid>","provider":"flexype"}
 
-SESSION 200 0.36 s 4630
-{"id": "<sid>", "pricing": {"cart_total": 1329, "sub_total": 1329, "discount": 0, "payment_offer_discount": 0, "shipping": -1, "shipping_discount": 0, "cod_price": 0, "cod_available": false, "cod_order": false, "total": 1329, "tax": 0, "taxes_included": true, "total_payable": 1329, "partial_cod_price": 0, "is_partial_cod": false, "amount_paid": 0, "coin_discount": 0, "coupon_discount": 0}, "merchant_id": "437ee852-9749-4303-b3bf-a804c9b04ec3", "payment_state": "DRAFT", "session_state": "INITIATED", "redirect_url": "https://www.whiffculture.com/cart", "coupons": [], "country_code": "IN", "store_country_code": "IN", "currency_code": "INR", "checkout_config": {"snapexpress": false}, "coin": {"coin_ratio": {"base_currency_value": 0, "coin_value": 0}, "config": {"provider": "NONE", "name": "", "logo": "-"}, "coin_available": 0, "coin_redeemable": 0, "coin_used": 0, "coins_processing": 0}, "order_status_url": null, "shipping_lines": []}
-ITEM [{"title": "Mykonos REFLECTION Partial", "handle": "mykonos-reflection-partial", "product_id": 15424565412208, "variant_id": 67717227315568, "quantity": 1, "properties": {"Perfume": "Mykonos REFLECTION Partial", "Size": "20 ML"}, "variant": {"title": "20 ML", "variant_id": 67717227315568, "compare_at_price": null, "price": 1329}, "grams": 0, "single_variant": true, "item_price": 1329, "total_discount": 0, "sub_total_price": 1329, "total_price": 1329, "out_of_stock": false, "taxable": true, "image": "https://cdn.shopify.com/s/files/1/0890/1073/3424/files/rn-image_picker_lib_temp_34916ee2-fd2e-4b79-afbb-43b494d4ef8c.jpg?v=1791991198", "groups": [{"group_id": "52d4a7a0-2dba-4379-831a-50dc73aecc1d", "quantity": 1, "line_price": {"discounts": [], "sub_total": 1329, "total": 1329, "total_discount": 0, "product_discount": 0, "order_discount": 0}, "group_element_type": "DEFAULT"}], "source": "MA
+whiff-partials: 19 remembered in stock but not listed; days since last listed: {30: 19}
+    30 d  HTTP 404               Ahmed Al Maghribi KAAF Partial
+    30 d  HTTP 404               Rasasi HAWAS Partial
+    30 d  HTTP 404               Rayhaan PACIFIC AURA Partial
+    30 d  HTTP 404               Afnan 9PM Partial
+    30 d  HTTP 404               Lattafa KHAMRAH Partial
+    30 d  HTTP 404               Ahmed Al Maghribi BLUE by AHMED Partial
+    30 d  HTTP 404               Rasasi HAWAS ICE Partial
+    30 d  HTTP 404               Rayhaan NOCTURNO ELIXIR Partial
+    30 d  HTTP 404               Lattafa YARA Partial
+    30 d  HTTP 404               Ajmal SHIRO Partial
+    30 d  HTTP 404               Riiffs TAHIRA EXTRAIT DE PARFUM Partial
+    30 d  HTTP 404               Lattafa ANGHAM SECOND SONG Partial
+    30 d  HTTP 404               Khadlaj ICON Partial
+    30 d  HTTP 404               Lattafa YARA ELIXIR Partial
+    30 d  HTTP 404               Maison Alhambra JEAN LOWE IMMORTAL Partial
+    30 d  HTTP 404               Khadlaj CLOUD CANDY Partial
+    30 d  HTTP 404               Paris Corner KHAIR PEACH DELULU Partial
+    30 d  HTTP 404               Ahmed Al Maghribi IGHR'A Partial
+    30 d  HTTP 404               Mykonos REFLECTION Partial
+  checked: {'HTTP 404': 19}
 
-CONFIG keys ['active_countries', 'cart_config', 'config', 'country_code', 'environment', 'feature_flag', 'merchant_id', 'shopify_domain', 'user_verification'] | config keys ['activation', 'ai_config', 'checkout_strategy', 'customisations', 'integration', 'payment_methods', 'snapexpress', 'snapmint_whitelabel_checkout', 'ui', 'widget_activation']
-payment bits: {"checkout_strategy": "STANDARD", "payment_methods": {"optional_methods": true}}
-rest: {"merchant_id": "437ee852-9749-4303-b3bf-a804c9b04ec3", "shopify_domain": "0dzeak-1m.myshopify.com", "user_verification": true, "country_code": "IN", "active_countries": {"IN": "INR"}, "cart_config": {"coupons": {"show_coupons": true}, "add_ons": {"enable": true}, "activation": false, "trigger_on_add_to_cart": true}, "feature_flag": {"upselling_version": "V2", "captcha_enabled": false}, "environment": "PRODUCTION"}
+whiff-flash: 57 remembered in stock but not listed; days since last listed: {30: 57}
+    30 d  HTTP 404               Rayhaan GRANADA Flash Sale
+    30 d  HTTP 404               French Avenue CHAOS Flash Sale
+    30 d  HTTP 404               Arabiyat Prestige LUTFAH THE SEVENTH HEAVEN Flash Sale
+    30 d  HTTP 404               Rayhaan TIGER Flash Sale
+    30 d  HTTP 404               Lattafa NASMAT Flash Sale
+    30 d  HTTP 404               Rayhaan PHARAOH Flash Sale
+    30 d  HTTP 404               Rayhaan PACIFIC ALOHA Flash Sale
+    30 d  HTTP 404               Rayhaan AZUL Flash Sale
+    30 d  HTTP 404               Khadlaj MUSK PURE MUSK BLEND Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi MUSK AL-SHAMS Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi SUGAR MUSK Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi LUBAN MUSK Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi MUSK AL QAMAR Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi RASPBERRY MUSK Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi ABAQ POMEGRANATE MUSK Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi OCEAN WHISPER Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi SUNRISE MELODY Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi RED CORAL Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi CHASING WAVES Flash Sale
+    30 d  HTTP 404               Ibraheem AlQurashi RIVIERA SUNSET Flash Sale
+    30 d  HTTP 404               Reef 11 Flash Sale
+    30 d  HTTP 404               Reef 19 Flash Sale
+    30 d  HTTP 404               Reef 31 Flash Sale
+    30 d  HTTP 404               Reef SUMMER YELLOW Flash Sale
+    30 d  HTTP 404               Armaf BEACH PARTY Flash Sale
+  checked: {'HTTP 404': 25}
 
-UNKNOWN SESSION (401, '{"message":"Invalid session","code":"error.invalid-session"}')
-
-== flx_s link: landed on https://www.whiffculture.com/products/mykonos-reflection-partial?flx_s=<sid>
-  FlexyPe box {'x': 0, 'y': 0, 'width': 412, 'height': 839} | text: Summary Address Payments Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Order Summary 1 item ₹1,329.00 Free gifts for you! Congratulations! This item is added to your cart Middle Eastern Perfume Vial ₹159.00 Free Add Add items worth ₹3,672.00 or more in the cart to unlock this offer. Congratulations! This item is added to
-
-== dead link: landed on https://www.whiffculture.com/products/mykonos-reflection-partial?flx_s=5d089992-19d5-4006-a00b-cc2523c830a2
-  FlexyPe box {'x': 0, 'y': 0, 'width': 412, 'height': 839} | text: 
-
-== shopify checkout: landed on https://0dzeak-1m.myshopify.com/\1…/en-in?_r=AQABlyRFwGFKVeUe10jtXXMWpjhn8zK3KDNqiUQ9L2B4-iv-n2Gg&cart_link_id=vEB77uP1
-  page text: Skip to content
-WHIFF CULTURE
-Navigate to Online Store
-Order summary
-Total price
-₹1,329.00
-WHIFF CULTURE Checkout
-Contact
-Sign in
-Email
-Used for your order confirmation and cart reminders
-Email me with news and offers
-Delivery
-Country/Region
-India
-First name
-Last name
-Address
-Apartment, suite, etc. (optional)
-City
-State
- 
-Andaman and Nicobar Islands
-Andhra Pradesh
-Arunachal Pradesh
-Assam
-Bihar
-Chandigarh
-Chhattisgarh
-Dadra and Nagar Haveli
-Daman and Diu
-Delhi
-Goa
-Gujarat
-Haryana
-Himachal Pradesh
-Jammu and Kashmir
-Jharkhand
-Karnataka
-Kerala
-Ladakh
-Lakshadweep
-Madhya Pradesh
-Maharashtra
-Manipur
-Meghalaya
-Mizoram
-Nagaland
-Odisha
-Puducherry
-Punjab
-Rajasthan
-Sikkim
-Tamil Nadu
-Telangana
-Tripura
-Uttar Pradesh
-Uttarakhand
-West Bengal
-PIN code
-Phone
-In case we need to contact you about your order
-Save this information for next time
-Message me on WhatsApp with news and offers
-Shipping method
-
-Enter your shipping address to view available shipping methods.
-
-Payment
-
-All transactions are secure and encrypted.
-
-Pay 33% now and rest later via Whiff Culture Pay Later ⦁ 0% EMI on UPI ⦁ by Snapmint
-
-You'll be redirected to Pay 33% now and rest later via Whiff Culture Pay Later ⦁ 0% EMI on UPI ⦁ by Snapmint to complete your purchase
-
-Cashfree (UPI, Card, Intl Card, Apple Pay, Wallet)
-+11
-Razorpay Secure (UPI, Card, Int'l Card, Apple Pay)
-+18
-Cash on Delivery (COD)
-Billing address
-Same as shipping address
-Use a different billing address
-Order summary
-⁠Add discount
-Order summary
-Total
-1 item
-INR
-₹1,329.00
-Finalize order
-Pay now
-₹1,329.00
-Submit
-Terms and policies
-Opens external website in a new window.
-Opens in a new window.
-Opens external website.
+whiff-testers: 43 remembered in stock but not listed; days since last listed: {2: 1, 10: 1, 30: 41}
+    30 d  HTTP 404               CHAN*L BDC EDT Tester
+    30 d  HTTP 404               Davidoff COOLWATER EDT WOMEN Tester
+    30 d  HTTP 404               Versace MAN EAU FRAICHE Tester
+    30 d  HTTP 404               Versace EROS EDT Tester
+    30 d  HTTP 404               Dolce & Gabbana K EDP Tester
+    30 d  HTTP 404               Swiss Arabian SOUL OF BALI Tester
+    30 d  HTTP 404               Mancera BLACK INTENSITIVE AOUD EDP Tester
+    30 d  HTTP 404               Versace CRYSTAL NOIR EDP Tester
+    30 d  HTTP 404               Versace BRIGHT CRYSTAL EDT Tester
+    30 d  HTTP 404               CRE*D SILVER MOUNTAIN WATER EDP Tester
+    30 d  HTTP 404               Swiss Arabian VANILLA 01 Tester
+    30 d  HTTP 404               Swiss Arabian OPULENCE OF DUBAI Tester
+    30 d  HTTP 404               Swiss Arabian SHAGHAF NECTAR BLUSH Tester
+    30 d  HTTP 404               CHAN*L COCO MADEMOISELLE EDP Tester
+    30 d  HTTP 404               CHAN*L COCO MADEMOISELLE EDP INTENSE Tester
+    30 d  HTTP 404               CHAN*L GABRIELLE EDP Tester
+    30 d  HTTP 404               CHAN*L GABRIELLE ESSENCE EDP Tester
+    30 d  HTTP 404               CHAN*L BDC PARFUM Tester
+    30 d  HTTP 404               CHAN*L BDC L'EXCLUSIF Tester
+    30 d  HTTP 404               CHAN*L ALLURE HOMME SPORT EAU EXTREME Tester
+    30 d  HTTP 404               Issey Miyake L'EAU D'ISSEY POUR HOMME EDP Tester
+    30 d  HTTP 404               Hermès TWILLY D'HERMES EAU GINGER Tester
+    30 d  HTTP 404               Lalique ENCRE NOIRE A L’EXTREME Tester
+    30 d  HTTP 404               Swiss Arabian SHAGHAF OUD ASWAD Tester
+    30 d  HTTP 404               Narciso Rodriguez FOR HER EDP INTENSE Tester
+  checked: {'HTTP 404': 25}
