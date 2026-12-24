@@ -369,9 +369,12 @@ def fetch_next(w):
 # off by default: >0 skips a back-in-stock alert this soon after the item's last alert
 QUIET_BACK = float(os.getenv("PERFUME_QUIET_BACK_S", "0"))
 QUIET_SHADOW = float(os.getenv("PERFUME_QUIET_SHADOW_S", "3600"))   # only logs what it would skip
-# off by default: >0 holds a back alert this soon after the sell-out for a second in-stock read
-BACK_CONFIRM = float(os.getenv("PERFUME_BACK_CONFIRM_S", "0"))
-BACK_SHADOW = float(os.getenv("PERFUME_BACK_SHADOW_S", "15"))   # only logs what it would hold
+# off by default: >0 asks Whiff Culture's checkout about a bottle back this soon after selling out
+BACK_ASK = float(os.getenv("PERFUME_BACK_ASK_S", "0"))
+BACK_HOLD = float(os.getenv("PERFUME_BACK_HOLD_S", "60"))    # listed in stock this long: sent whatever it says
+BACK_WAIT = 5        # no answer by then: sent
+GONE = "sold out there already"
+_asked = {}          # handle → (asked at, answer, None while waiting)
 LIVE_TRUST = float(os.getenv("PERFUME_LIVE_TRUST_S", "21600"))
 LIVE_REST = float(os.getenv("PERFUME_LIVE_REST_S", "60"))
 _live_fail = {}       # watch id → when the live read last failed (for the log)
@@ -573,6 +576,12 @@ def post_json(url, body):
     return code, d if isinstance(d, dict) else {}
 
 
+def one_bottle(w, p, vs):
+    """What Whiff Culture's checkout can be asked about: the size in stock, if there's just one."""
+    live = [v for v in vs if v.get("available") and v.get("id")]
+    return live[0] if w.get("kind") == "next" and len(live) == 1 and p.get("handle") else None
+
+
 def flexy_link(w, p, v):
     """The site's own Buy Now for this one bottle: (link, total it shows) or (None, why not)."""
     item = {"slug": p["handle"], "name": p["title"].strip(), "size": vname(v), "price": num(v.get("price")),
@@ -582,7 +591,10 @@ def flexy_link(w, p, v):
         _flexy_rest[0] = time.time() + FLEXY_REST
     sid = str(d.get("sessionId") or "")
     if d.get("provider") != "flexype" or not re.fullmatch(r"[\w-]{8,128}", sid):
-        return None, str(d.get("error") or d.get("provider") or f"HTTP {code}")
+        why = str(d.get("error") or d.get("provider") or f"HTTP {code}")
+        if d.get("outOfStockSlugs") or re.search(r"sold out|out of stock", why, re.I):
+            return None, GONE
+        return None, re.sub(r"[\w-]{20,}", "…", why)[:80]      # goes to the public log: no ids
     s, why = read_json(f"{FLEXY_API}/v1/public/session/{sid}?source=CHECKOUT")
     data = (s or {}).get("data") or {}
     # bigger orders also get a free vial, so look for the bottle
@@ -590,7 +602,7 @@ def flexy_link(w, p, v):
     if it is None:
         return None, why or "it opened without this bottle"
     if it.get("out_of_stock"):
-        return None, "sold out there already"
+        return None, GONE
     return f"{w['site']}/products/{p['handle']}?flx_s={sid}", num((data.get("pricing") or {}).get("total_payable"))
 
 
@@ -623,6 +635,40 @@ def bulk_text(w, ev):
 # ── memory ───────────────────────────────────────────────────────────────────
 def wstate(st, w):
     return st["w"].setdefault(w["id"], {"items": {}})
+
+
+def ask_checkout(w, p, v, at, gap, was):
+    t0 = time.time()
+    try:
+        url, got = flexy_link(w, p, v)
+    except Exception as e:
+        url, got = None, type(e).__name__
+    said, took = "in stock" if url else got, time.time() - t0
+    _asked[p["handle"]] = (at, said)
+    if said != was:
+        log(f"{w['id']}: {'not sent: ' if said == GONE and took < BACK_WAIT else ''}back {gap:.0f} s after selling out, "
+            f"the shop's checkout says {said} ({took:.1f} s): {p['title'].strip()}")
+
+
+def hold_back(w, it, p, vs, now):
+    """True while a bottle back seconds after selling out still needs the shop's checkout to agree."""
+    v = one_bottle(w, p, vs)
+    fresh = it.get("bk") or now - it.get("off", 0) < BACK_ASK
+    if not (BACK_ASK and fresh and v) or time.time() < _flexy_rest[0]:
+        return False
+    since = it.setdefault("bk", now)
+    at, said = _asked.get(p["handle"], (0, None))
+    if at < since or (said == GONE and now - at >= 3):       # first look, or look again
+        at, said = now, said if at >= since else None
+        _asked[p["handle"]] = (at, said)
+        threading.Thread(target=ask_checkout, args=(w, p, v, at, now - it.get("off", 0), said),
+                         name="flexy", daemon=True).start()
+    if (said is None and now - at < BACK_WAIT) or (said == GONE and now - since < BACK_HOLD):
+        return True
+    if said in (None, GONE):
+        why = "the shop's checkout didn't answer" if said is None else f"still listed after {now - since:.0f} s"
+        log(f"{w['id']}: {why}, sending it: {p['title'].strip()}")
+    return False
 
 
 def check(st, w, now, got=None):
@@ -664,13 +710,8 @@ def check(st, w, now, got=None):
             it.pop("so", None)
             if not it["a"]:
                 kind = "back" if it.get("in") else "new"
-                gap = now - it.get("off", 0)
-                if kind == "back" and gap < BACK_CONFIRM and not it.get("bk"):
-                    it["bk"] = 1
-                    log(f"{w['id']}: back {int(gap)} s after selling out; waiting for a second read: {p['title']}")
+                if kind == "back" and hold_back(w, it, p, vs, now):
                     continue
-                if kind == "back" and not BACK_CONFIRM and gap < BACK_SHADOW:
-                    log(f"{w['id']}: shadow: back-confirm would wait ({int(gap)} s after selling out): {p['title']}")
                 it.pop("bk", None)
                 it["a"] = it["in"] = True
                 ago = now - it.get("al", 0)
@@ -683,7 +724,8 @@ def check(st, w, now, got=None):
                     it["al"] = now
                     ev.append((kind, key, p, vs))
         else:
-            it.pop("bk", None)
+            if it.pop("bk", None):      # only a flicker
+                it["off"] = now
             if it["a"]:
                 it["so"] = it.get("so", 0) + 1
                 if it["so"] >= SOLD_CONFIRM:
@@ -1154,16 +1196,15 @@ def flexy_job(w, kind, p, vs, v, msg):
             ok = bool(msg and msg[2]) and edit(msg, alert_text(w, kind, p, vs, url))
             did = "FlexyPe link added" if ok else "FlexyPe link made but not added"
     else:
-        did, why = "no FlexyPe link", re.sub(r"[\w-]{20,}", "…", got)[:80]     # public log: no ids
+        did, why = "no FlexyPe link", got
     log(f"{w['id']}: {'' if FLEXY else 'shadow: '}{did} ({took:.1f} s, {why}): {p['title'].strip()}")
 
 
 def flexy_later(w, kind, p, vs, msg):
     """Runs beside the watcher once the alert is out, so it can't hold an alert up."""
-    live = [v for v in vs if v.get("available") and v.get("id")]
-    if ((FLEXY or FLEXY_SHADOW) and w.get("kind") == "next" and len(live) == 1 and p.get("handle")
-            and time.time() >= _flexy_rest[0]):
-        threading.Thread(target=flexy_job, args=(w, kind, p, vs, live[0], msg), name="flexy", daemon=True).start()
+    v = one_bottle(w, p, vs)
+    if (FLEXY or FLEXY_SHADOW) and v and time.time() >= _flexy_rest[0]:
+        threading.Thread(target=flexy_job, args=(w, kind, p, vs, v, msg), name="flexy", daemon=True).start()
 
 
 def deliver(st, w, ev, now):
