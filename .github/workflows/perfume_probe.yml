@@ -24,7 +24,7 @@ jobs:
             perfume.py
             flexy_trial.py
           sparse-checkout-cone-mode: false
-      - name: Trial with the FlexyPe link off, then on (60 seconds each, no real Telegram)
+      - name: Trial with the settings on, no real Telegram
         env:
           PERFUME_STATE: perfume-state.json
           PERFUME_STATE_BRANCH: perfume-state-probe
@@ -33,8 +33,14 @@ jobs:
           PERFUME_SALES_FIRST_S: "300"
           PERFUME_PUSH_EVERY_S: "45"
           PYTHONUNBUFFERED: "1"
+          PERFUME_BACK_ASK_S: "15"
+          PERFUME_IP_BLOCK_SITES: "3"
+          PERFUME_FLEXY: "1"
         run: |
-          seed() {
+          python3 flexy_trial.py tg > tg.txt 2>&1 &
+          {
+            echo "===== a list that is wrong, then one that is right"; python3 flexy_trial.py hold 2>&1
+            echo "===== a whole run"
             git fetch -q --depth=1 origin perfume-state
             git show FETCH_HEAD:perfume.json > seed.json
             python3 flexy_trial.py seed
@@ -42,14 +48,7 @@ jobs:
             tree=$(printf '100644 blob %s\tperfume.json\n' "$blob" | git mktree)
             commit=$(git -c user.name=github-actions -c user.email=actions@github.com commit-tree "$tree" -m "seed")
             git push -q -f origin "$commit:refs/heads/perfume-state-probe"
-            rm -f perfume-state.json
-          }
-          python3 flexy_trial.py tg > tg.txt 2>&1 &
-          {
-            python3 --version
-            echo "===== OFF (as it will be deployed)"; seed; python3 perfume.py 2>&1
-            echo "===== ON (to a stand-in Telegram)"; seed
-            PERFUME_FLEXY=1 PERFUME_BOT_TOKEN=111:fake PERFUME_CHAT_ID=42 TG_BASE=http://127.0.0.1:8099 python3 perfume.py 2>&1
+            PERFUME_BOT_TOKEN=111:fake PERFUME_CHAT_ID=42 TG_BASE=http://127.0.0.1:8099 python3 perfume.py 2>&1
             echo "===== what the stand-in Telegram got"; cat tg.txt
           } | tee perfume_probe_log.txt
       - name: Report to perfume-probe-report
