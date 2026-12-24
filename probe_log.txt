@@ -1,34 +1,119 @@
-in stock 36
-item mykonos-reflection-partial 67717227315568 20 ML 1329.00 WHIFF CULTURE
-POST /api/checkout 200 1.29 s {"success":true,"checkoutUrl":"https://checkout.flexype.in/?session=<sid 36 chars>","sessionId":"<sid 36 chars>","provider":"flexype"}
-  server Vercel | cache public, max-age=0, must-revalidate
-still in stock on the store after making it: [(67717227315568, True)]
+item mykonos-reflection-partial 67717227315568 20 ML 1329.00
+fewest fields: 200 1.18 s {"success":true,"checkoutUrl":"https://checkout.flexype.in/?session=<sid>","sessionId":"<sid>","provider":"flexype"}
 
-== product page with flx_s: landed on https://www.whiffculture.com/products/mykonos-reflection-partial?flx_s=<sid 36 chars> after 14 s
-  FlexyPe frame text: Summary Address Payments Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Order Summary 1 item ₹1,329.00 Free gifts for you! Congratulations! This item is added to your cart Middle Eastern Perfume Vial ₹159.00 Free Add Add items worth ₹3,672.00 or more in the cart to unlock this offer. Congratulations! This item is added to your cart Designer Perfume Vial or Middle Eastern Perfume Vial ₹249.00 Free View 2 options Add items worth ₹8,671.00 or more in the cart to unlock this offer. Coupons Gift Card Gift Wrap ₹99 Add Contact Details +91 Notify me about updates & offers Fast Shipping Authorized Seller 24/7 Support Continue Coupons for you ₹1,329.00 Flat ₹150 OFF on Retail Pack This coupon is not applicable TOODAMNGOOD View Details Flat ₹150 off on specific products Applicable on prepaid orders APPLY Flat ₹100 OFF This coupon is not applicable WHIFF View Details Flat ₹100 off on All Decant Sets APPLY
-   200 GET https://www.whiffculture.com/api/related
-   200 GET https://checkout.flexype.in/?session=<sid 36 chars>
-   200 GET https://checkout.snapmint.in/session-bridge.html
-   200 GET blob:https://checkout.flexype.in/849a8184-f1ed-482a-b7c6-1c453afaf30d
-   200 GET https://api.flexype.in/v2/public/checkout/config?session_id=<sid 36 chars>
-   200 GET https://api.flexype.in/v1/public/session/<sid 36 chars>?source=CHECKOUT
-   200 GET https://api.flexype.in/v1/public/session/<sid 36 chars>/coupons
-   200 GET https://api.flexype.in/v2/public/checkout/session/<sid 36 chars>/upselling
-  BODY https://api.flexype.in/v2/public/checkout/config?session_id=<sid 36 chars> => {"status":"success","data":{"merchant_id":"437ee852-9749-4303-b3bf-a804c9b04ec3","shopify_domain":"0dzeak-1m.myshopify.com","config":{"activation":true,"widget_activation":false,"snapexpress":false,"snapmint_whitelabel_checkout":false,"ui":{"logo_url":"assets/flexype-full-black.svg","primary_color":"#0052FF","primary_text_color":"#ffffff","display_name":"FlexyPe"},"customisations":{"address_customisation_config":{"banner":{"enabled":true,"background_color":"#000000","text_color":"#ffffff","banners":[{"text":"Dispatched within 24–48 hours","position":"0","enabled":true},{"text":"Genuine fragrances, safely at your door","position":"1","enabled":true},{"text":"No unboxing video, no return or refund","position":"2","enabled":true}]},"button":{"button_text":"Continue"},"coupons":{"show_coupons":true,"lock_coupon_access":false,"display":"COUPON_LIST"},"upselling":{"show_upselling":true,"button_color":"#db2777"},"additional_line_address":{"enabled":true,"required":true},"auto_scroll_to_action":true,"email_required":true,"show_edd":false,"shipping_custom_title":null},"payment_customisation_config":{"banner":{"enabled":true,"background_color":"#000000","text_color":"#FFFFFF","banners":[{"text":"Almost yours. One tap to complete your order","position":"0","enabled":true},{"text":"Prefer COD? Pay a little now, rest at your door","position":"1","enabled":true},{"text":"Pay in easy instalments, zero extra cost with Snapmint!","position":"2","enabled":true}]},"button":{"button_text":"Conti
-  BODY https://api.flexype.in/v1/public/session/<sid 36 chars>?source=CHECKOUT => {"status":"success","data":{"id":"<sid 36 chars>","items":[{"title":"Mykonos REFLECTION Partial","handle":"mykonos-reflection-partial","product_id":15424565412208,"variant_id":67717227315568,"quantity":1,"properties":{"Perfume":"Mykonos REFLECTION Partial","Size":"20 ML","Brand":"WHIFF CULTURE"},"variant":{"title":"20 ML","variant_id":67717227315568,"compare_at_price":null,"price":1329},"grams":0,"single_variant":true,"item_price":1329,"total_discount":0,"sub_total_price":1329,"total_price":1329,"out_of_stock":false,"taxable":true,"image":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/rn-image_picker_lib_temp_34916ee2-fd2e-4b79-afbb-43b494d4ef8c.jpg?v=1791991198","groups":[{"group_id":"34df39bb-e1da-4e65-b624-8df58c45d337","quantity":1,"line_price":{"discounts":[],"sub_total":1329,"total":1329,"total_discount":0,"product_discount":0,"order_discount":0},"group_element_type":"DEFAULT"}],"source":"MANUAL"}],"pricing":{"cart_total":1329,"sub_total":1329,"discount":0,"payment_offer_discount":0,"shipping":-1,"shipping_discount":0,"cod_price":0,"cod_available":false,"cod_order":false,"total":1329,"tax":0,"taxes_included":true,"total_payable":1329,"partial_cod_price":0,"is_partial_cod":false,"amount_paid":0,"coin_discount":0,"coupon_discount":0},"merchant_id":"437ee852-9749-4303-b3bf-a804c9b04ec3","payment_state":"DRAFT","session_state":"INITIATED","redirect_url":"https://www.whiffculture.com/cart","coupons":[],"coupon_data":[],"add_ons":[{"coupon_id":"16f182aa-b73c-41f0-a4c
-  BODY https://api.flexype.in/v1/public/session/<sid 36 chars>/coupons => {"status":"success","data":[{"code":"TOODAMNGOOD","title":"Flat ₹150 OFF on Retail Pack","details":["Flat ₹150 off on specific products","Applicable on prepaid orders"],"combine":true,"application_type":"CODE","user_specific":false,"is_applicable":false,"discount_type":"FIXED","discount_amount":150,"discount_max_cap":null,"benefit_condition":"This coupon is not applicable","cart_discount_amount":0,"target":0,"target_type":"NONE","coupon_type":"PRODUCT_AMOUNT"},{"code":"WHIFF","title":"Flat ₹100 OFF","details":["Flat ₹100 off on All Decant Sets"],"combine":false,"application_type":"CODE","user_specific":false,"is_applicable":false,"discount_type":"FIXED","discount_amount":100,"discount_max_cap":null,"benefit_condition":"This coupon is not applicable","cart_discount_amount":0,"target":0,"target_type":"NONE","coupon_type":"PRODUCT_AMOUNT"}]}
-  BODY https://api.flexype.in/v2/public/checkout/session/<sid 36 chars>/upselling => {"status":"success","data":{"products":[{"product_id":15220514554224,"status":"active","title":"Gift Wrap","vendor":"WHIFF CULTURE","body_html":"","handle":"gift-wrap","image":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/image_ddb29a9f.png?v=1786597515","images":[{"src":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/image_ddb29a9f.png?v=1786597515","id":68791200448880}],"single_variant":true,"variants":[{"image":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/image_ddb29a9f.png?v=1786597515","price":"99.00","product_id":15220514554224,"title":"Default Title","variant_id":54150468305264,"compare_at_price":null,"inventory_quantity":7,"image_id":null}]}],"discount":{"enabled":false},"rule_title":"Gift Card","timer_config":{"enabled":false}}}
+SESSION 200 0.36 s 4630
+{"id": "<sid>", "pricing": {"cart_total": 1329, "sub_total": 1329, "discount": 0, "payment_offer_discount": 0, "shipping": -1, "shipping_discount": 0, "cod_price": 0, "cod_available": false, "cod_order": false, "total": 1329, "tax": 0, "taxes_included": true, "total_payable": 1329, "partial_cod_price": 0, "is_partial_cod": false, "amount_paid": 0, "coin_discount": 0, "coupon_discount": 0}, "merchant_id": "437ee852-9749-4303-b3bf-a804c9b04ec3", "payment_state": "DRAFT", "session_state": "INITIATED", "redirect_url": "https://www.whiffculture.com/cart", "coupons": [], "country_code": "IN", "store_country_code": "IN", "currency_code": "INR", "checkout_config": {"snapexpress": false}, "coin": {"coin_ratio": {"base_currency_value": 0, "coin_value": 0}, "config": {"provider": "NONE", "name": "", "logo": "-"}, "coin_available": 0, "coin_redeemable": 0, "coin_used": 0, "coins_processing": 0}, "order_status_url": null, "shipping_lines": []}
+ITEM [{"title": "Mykonos REFLECTION Partial", "handle": "mykonos-reflection-partial", "product_id": 15424565412208, "variant_id": 67717227315568, "quantity": 1, "properties": {"Perfume": "Mykonos REFLECTION Partial", "Size": "20 ML"}, "variant": {"title": "20 ML", "variant_id": 67717227315568, "compare_at_price": null, "price": 1329}, "grams": 0, "single_variant": true, "item_price": 1329, "total_discount": 0, "sub_total_price": 1329, "total_price": 1329, "out_of_stock": false, "taxable": true, "image": "https://cdn.shopify.com/s/files/1/0890/1073/3424/files/rn-image_picker_lib_temp_34916ee2-fd2e-4b79-afbb-43b494d4ef8c.jpg?v=1791991198", "groups": [{"group_id": "52d4a7a0-2dba-4379-831a-50dc73aecc1d", "quantity": 1, "line_price": {"discounts": [], "sub_total": 1329, "total": 1329, "total_discount": 0, "product_discount": 0, "order_discount": 0}, "group_element_type": "DEFAULT"}], "source": "MA
 
-== flexype page on its own: landed on https://checkout.flexype.in/?session=<sid 36 chars> after 14 s
-  FlexyPe frame text: Summary Address Payments Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Order Summary 1 item ₹1,329.00 Free gifts for you! Congratulations! This item is added to your cart Middle Eastern Perfume Vial ₹159.00 Free Add Add items worth ₹3,672.00 or more in the cart to unlock this offer. Congratulations! This item is added to your cart Designer Perfume Vial or Middle Eastern Perfume Vial ₹249.00 Free View 2 options Add items worth ₹8,671.00 or more in the cart to unlock this offer. Coupons Gift Card Gift Wrap ₹99 Add Contact Details +91 Notify me about updates & offers Fast Shipping Authorized Seller 24/7 Support Continue Coupons for you ₹1,329.00 Flat ₹150 OFF on Retail Pack This coupon is not applicable TOODAMNGOOD View Details Flat ₹150 off on specific products Applicable on prepaid orders APPLY Flat ₹100 OFF This coupon is not applicable WHIFF View Details Flat ₹100 off on All Decant Sets APPLY
-   200 GET https://checkout.flexype.in/?session=<sid 36 chars>
-   200 GET https://checkout.snapmint.in/session-bridge.html
-   200 GET blob:https://checkout.flexype.in/39d25c68-2a7f-43d9-9b02-e169262e19b5
-   200 GET https://api.flexype.in/v2/public/checkout/config?session_id=<sid 36 chars>
-   200 GET https://api.flexype.in/v1/public/session/<sid 36 chars>/upselling
-   200 GET https://api.flexype.in/v1/public/session/<sid 36 chars>?source=CHECKOUT
-   200 GET https://api.flexype.in/v1/public/session/<sid 36 chars>/coupons
-  BODY https://api.flexype.in/v2/public/checkout/config?session_id=<sid 36 chars> => {"status":"success","data":{"merchant_id":"437ee852-9749-4303-b3bf-a804c9b04ec3","shopify_domain":"0dzeak-1m.myshopify.com","config":{"activation":true,"widget_activation":false,"snapexpress":false,"snapmint_whitelabel_checkout":false,"ui":{"logo_url":"assets/flexype-full-black.svg","primary_color":"#0052FF","primary_text_color":"#ffffff","display_name":"FlexyPe"},"customisations":{"address_customisation_config":{"banner":{"enabled":true,"background_color":"#000000","text_color":"#ffffff","banners":[{"text":"Dispatched within 24–48 hours","position":"0","enabled":true},{"text":"Genuine fragrances, safely at your door","position":"1","enabled":true},{"text":"No unboxing video, no return or refund","position":"2","enabled":true}]},"button":{"button_text":"Continue"},"coupons":{"show_coupons":true,"lock_coupon_access":false,"display":"COUPON_LIST"},"upselling":{"show_upselling":true,"button_color":"#db2777"},"additional_line_address":{"enabled":true,"required":true},"auto_scroll_to_action":true,"email_required":true,"show_edd":false,"shipping_custom_title":null},"payment_customisation_config":{"banner":{"enabled":true,"background_color":"#000000","text_color":"#FFFFFF","banners":[{"text":"Almost yours. One tap to complete your order","position":"0","enabled":true},{"text":"Prefer COD? Pay a little now, rest at your door","position":"1","enabled":true},{"text":"Pay in easy instalments, zero extra cost with Snapmint!","position":"2","enabled":true}]},"button":{"button_text":"Conti
-  BODY https://api.flexype.in/v1/public/session/<sid 36 chars>/upselling => {"status":"success","data":{"products":[{"product_id":15220514554224,"status":"active","title":"Gift Wrap","vendor":"WHIFF CULTURE","body_html":"","handle":"gift-wrap","image":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/image_ddb29a9f.png?v=1786597515","images":[{"src":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/image_ddb29a9f.png?v=1786597515","id":68791200448880}],"single_variant":true,"variants":[{"image":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/image_ddb29a9f.png?v=1786597515","price":"99.00","product_id":15220514554224,"title":"Default Title","variant_id":54150468305264,"compare_at_price":null,"inventory_quantity":7,"image_id":null}]}],"discount":{"enabled":false},"rule_title":"Gift Card","timer_config":{"enabled":false}}}
-  BODY https://api.flexype.in/v1/public/session/<sid 36 chars>?source=CHECKOUT => {"status":"success","data":{"id":"<sid 36 chars>","items":[{"title":"Mykonos REFLECTION Partial","handle":"mykonos-reflection-partial","product_id":15424565412208,"variant_id":67717227315568,"quantity":1,"properties":{"Perfume":"Mykonos REFLECTION Partial","Size":"20 ML","Brand":"WHIFF CULTURE"},"variant":{"title":"20 ML","variant_id":67717227315568,"compare_at_price":null,"price":1329},"grams":0,"single_variant":true,"item_price":1329,"total_discount":0,"sub_total_price":1329,"total_price":1329,"out_of_stock":false,"taxable":true,"image":"https://cdn.shopify.com/s/files/1/0890/1073/3424/files/rn-image_picker_lib_temp_34916ee2-fd2e-4b79-afbb-43b494d4ef8c.jpg?v=1791991198","groups":[{"group_id":"abc9cda6-ebb9-4845-bd9c-e02f5b628ff9","quantity":1,"line_price":{"discounts":[],"sub_total":1329,"total":1329,"total_discount":0,"product_discount":0,"order_discount":0},"group_element_type":"DEFAULT"}],"source":"MANUAL"}],"pricing":{"cart_total":1329,"sub_total":1329,"discount":0,"payment_offer_discount":0,"shipping":-1,"shipping_discount":0,"cod_price":0,"cod_available":false,"cod_order":false,"total":1329,"tax":0,"taxes_included":true,"total_payable":1329,"partial_cod_price":0,"is_partial_cod":false,"amount_paid":0,"coin_discount":0,"coupon_discount":0},"merchant_id":"437ee852-9749-4303-b3bf-a804c9b04ec3","payment_state":"DRAFT","session_state":"INITIATED","redirect_url":"https://www.whiffculture.com/cart","coupons":[],"coupon_data":[],"add_ons":[{"coupon_id":"16f182aa-b73c-41f0-a4c
-  BODY https://api.flexype.in/v1/public/session/<sid 36 chars>/coupons => {"status":"success","data":[{"code":"TOODAMNGOOD","title":"Flat ₹150 OFF on Retail Pack","details":["Flat ₹150 off on specific products","Applicable on prepaid orders"],"combine":true,"application_type":"CODE","user_specific":false,"is_applicable":false,"discount_type":"FIXED","discount_amount":150,"discount_max_cap":null,"benefit_condition":"This coupon is not applicable","cart_discount_amount":0,"target":0,"target_type":"NONE","coupon_type":"PRODUCT_AMOUNT"},{"code":"WHIFF","title":"Flat ₹100 OFF","details":["Flat ₹100 off on All Decant Sets"],"combine":false,"application_type":"CODE","user_specific":false,"is_applicable":false,"discount_type":"FIXED","discount_amount":100,"discount_max_cap":null,"benefit_condition":"This coupon is not applicable","cart_discount_amount":0,"target":0,"target_type":"NONE","coupon_type":"PRODUCT_AMOUNT"}]}
+CONFIG keys ['active_countries', 'cart_config', 'config', 'country_code', 'environment', 'feature_flag', 'merchant_id', 'shopify_domain', 'user_verification'] | config keys ['activation', 'ai_config', 'checkout_strategy', 'customisations', 'integration', 'payment_methods', 'snapexpress', 'snapmint_whitelabel_checkout', 'ui', 'widget_activation']
+payment bits: {"checkout_strategy": "STANDARD", "payment_methods": {"optional_methods": true}}
+rest: {"merchant_id": "437ee852-9749-4303-b3bf-a804c9b04ec3", "shopify_domain": "0dzeak-1m.myshopify.com", "user_verification": true, "country_code": "IN", "active_countries": {"IN": "INR"}, "cart_config": {"coupons": {"show_coupons": true}, "add_ons": {"enable": true}, "activation": false, "trigger_on_add_to_cart": true}, "feature_flag": {"upselling_version": "V2", "captcha_enabled": false}, "environment": "PRODUCTION"}
+
+UNKNOWN SESSION (401, '{"message":"Invalid session","code":"error.invalid-session"}')
+
+== flx_s link: landed on https://www.whiffculture.com/products/mykonos-reflection-partial?flx_s=<sid>
+  FlexyPe box {'x': 0, 'y': 0, 'width': 412, 'height': 839} | text: Summary Address Payments Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Welcome to WHIFF CULTURE 100% Authentic Fragrances Trusted by 55,000+ Fragrance Lovers Welcome to WHIFF CULTURE Order Summary 1 item ₹1,329.00 Free gifts for you! Congratulations! This item is added to your cart Middle Eastern Perfume Vial ₹159.00 Free Add Add items worth ₹3,672.00 or more in the cart to unlock this offer. Congratulations! This item is added to
+
+== dead link: landed on https://www.whiffculture.com/products/mykonos-reflection-partial?flx_s=5d089992-19d5-4006-a00b-cc2523c830a2
+  FlexyPe box {'x': 0, 'y': 0, 'width': 412, 'height': 839} | text: 
+
+== shopify checkout: landed on https://0dzeak-1m.myshopify.com/\1…/en-in?_r=AQABlyRFwGFKVeUe10jtXXMWpjhn8zK3KDNqiUQ9L2B4-iv-n2Gg&cart_link_id=vEB77uP1
+  page text: Skip to content
+WHIFF CULTURE
+Navigate to Online Store
+Order summary
+Total price
+₹1,329.00
+WHIFF CULTURE Checkout
+Contact
+Sign in
+Email
+Used for your order confirmation and cart reminders
+Email me with news and offers
+Delivery
+Country/Region
+India
+First name
+Last name
+Address
+Apartment, suite, etc. (optional)
+City
+State
+ 
+Andaman and Nicobar Islands
+Andhra Pradesh
+Arunachal Pradesh
+Assam
+Bihar
+Chandigarh
+Chhattisgarh
+Dadra and Nagar Haveli
+Daman and Diu
+Delhi
+Goa
+Gujarat
+Haryana
+Himachal Pradesh
+Jammu and Kashmir
+Jharkhand
+Karnataka
+Kerala
+Ladakh
+Lakshadweep
+Madhya Pradesh
+Maharashtra
+Manipur
+Meghalaya
+Mizoram
+Nagaland
+Odisha
+Puducherry
+Punjab
+Rajasthan
+Sikkim
+Tamil Nadu
+Telangana
+Tripura
+Uttar Pradesh
+Uttarakhand
+West Bengal
+PIN code
+Phone
+In case we need to contact you about your order
+Save this information for next time
+Message me on WhatsApp with news and offers
+Shipping method
+
+Enter your shipping address to view available shipping methods.
+
+Payment
+
+All transactions are secure and encrypted.
+
+Pay 33% now and rest later via Whiff Culture Pay Later ⦁ 0% EMI on UPI ⦁ by Snapmint
+
+You'll be redirected to Pay 33% now and rest later via Whiff Culture Pay Later ⦁ 0% EMI on UPI ⦁ by Snapmint to complete your purchase
+
+Cashfree (UPI, Card, Intl Card, Apple Pay, Wallet)
++11
+Razorpay Secure (UPI, Card, Int'l Card, Apple Pay)
++18
+Cash on Delivery (COD)
+Billing address
+Same as shipping address
+Use a different billing address
+Order summary
+⁠Add discount
+Order summary
+Total
+1 item
+INR
+₹1,329.00
+Finalize order
+Pay now
+₹1,329.00
+Submit
+Terms and policies
+Opens external website in a new window.
+Opens in a new window.
+Opens external website.
