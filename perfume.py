@@ -585,10 +585,11 @@ def flexy_link(w, p, v):
         return None, str(d.get("error") or d.get("provider") or f"HTTP {code}")
     s, why = read_json(f"{FLEXY_API}/v1/public/session/{sid}?source=CHECKOUT")
     data = (s or {}).get("data") or {}
-    its = data.get("items") or []
-    if len(its) != 1 or str(its[0].get("variant_id")) != str(v["id"]):
+    # bigger orders also get a free vial, so look for the bottle
+    it = next((x for x in data.get("items") or [] if str(x.get("variant_id")) == str(v["id"])), None)
+    if it is None:
         return None, why or "it opened without this bottle"
-    if its[0].get("out_of_stock"):
+    if it.get("out_of_stock"):
         return None, "sold out there already"
     return f"{w['site']}/products/{p['handle']}?flx_s={sid}", num((data.get("pricing") or {}).get("total_payable"))
 
