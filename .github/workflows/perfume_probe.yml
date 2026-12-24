@@ -6,7 +6,7 @@ name: Perfume probe (temporary)
 on:
   push:
     branches: [claude/probe]
-    paths: [perfume.py, .github/workflows/perfume_probe.yml]
+    paths: [perfume.py, flexy_trial.py, .github/workflows/perfume_probe.yml]
 permissions:
   contents: write
 concurrency:
