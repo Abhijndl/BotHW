@@ -49,7 +49,7 @@ jobs:
           PERFUME_STATE_BRANCH: perfume-state
           PERFUME_MAX_RUN_S: "1200"
           # on since 24 Dec, "0" turns one off
-          PERFUME_BACK_ASK_S: "15"       # back within 15 s of selling out: ask the shop's checkout first
+          PERFUME_BACK_ASK_S: "60"       # back within 60 s of selling out: ask the shop's checkout first
           PERFUME_IP_BLOCK_SITES: "3"    # 3 shops refusing a runner: hand over at once
           PERFUME_FLEXY: "1"             # FlexyPe checkout link in Whiff Culture alerts
         run: python3 perfume.py
