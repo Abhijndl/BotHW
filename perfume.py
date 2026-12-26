@@ -113,6 +113,8 @@ FAST = {x for x in re.split(r"[\s,;]+", os.getenv("PERFUME_FAST", "whiff-partial
 BURST_EVERY = float(os.getenv("PERFUME_BURST_EVERY_S", "1.5"))
 BURST_FOR = float(os.getenv("PERFUME_BURST_FOR_S", "900"))
 NEXT_FULL = float(os.getenv("PERFUME_NEXT_FULL_S", "120"))
+STAY = float(os.getenv("PERFUME_BURST_STAY_S", "0"))   # stay past MAX_RUN while news is fresh; 0 = off
+STAY_NEWS = float(os.getenv("PERFUME_BURST_STAY_NEWS_S", "120"))
 LOCK = threading.RLock()
 SEND_GAP = float(os.getenv("PERFUME_SEND_GAP_S", "1.1"))
 STATE = os.getenv("PERFUME_STATE", "perfume.json")
@@ -1280,6 +1282,7 @@ def fast_lane(st, run, shared):
                 log(f"{w['id']}: error {e!r}")
             if handle(st, w, ev, why, now, shared["pause"], shared["refused"]):
                 shared["urgent"] = True
+                shared["news_at"] = now
                 burst[w["id"]] = now + BURST_FOR
             shared["tried"].add(w["id"])
             run["checks"] += 1
@@ -1373,6 +1376,27 @@ def _bye(*_):
     raise SystemExit(0)
 
 
+def running(t0, shared):
+    # past MAX_RUN only while the fast lane had news lately
+    now = time.time()
+    if now - t0 < MAX_RUN:
+        return True
+    ago = now - shared.get("news_at", 0)
+    if ago >= STAY_NEWS:
+        return False
+    if not STAY:
+        if not shared.get("stay_said"):
+            shared["stay_said"] = True
+            log(f"shadow: news {ago:.0f} s ago at the end of the run; would stay on")
+        return False
+    if now - t0 < MAX_RUN + STAY:
+        if not shared.get("stay_said"):
+            shared["stay_said"] = True
+            log(f"news {ago:.0f} s ago; staying on")
+        return True
+    return False
+
+
 def main():
     signal.signal(signal.SIGTERM, _bye)
     for f in (STOP, DONE):
@@ -1397,7 +1421,7 @@ def main():
         lane = threading.Thread(target=fast_lane, args=(st, run, shared), daemon=True)
         lane.start()
     try:
-        while not os.path.exists(STOP) and time.time() - t0 < MAX_RUN:
+        while not os.path.exists(STOP) and running(t0, shared):
             now = time.time()
             if not _can_push[0]:               # no memory, no alerts: an empty one would repeat old news later
                 if now >= next_pull:
