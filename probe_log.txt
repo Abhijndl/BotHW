@@ -1,15 +1,23 @@
-whiff-partials bot live read: 193 rows, 0 available []
-   headers {} available 10
-   headers {'Accept-Language': 'en-IN,en;q=0.9'} available 0
-   headers {'Accept': 'application/json'} available 10
-   page failed not the usual product list
-whiff-flash bot live read: 79 rows, 0 available []
-   headers {} available 64
-   headers {'Accept-Language': 'en-IN,en;q=0.9'} available 0
-   headers {'Accept': 'application/json'} available 64
-   page failed not the usual product list
-whiff-testers bot live read: 226 rows, 0 available []
-   headers {} available 55
-   headers {'Accept-Language': 'en-IN,en;q=0.9'} available 0
-   headers {'Accept': 'application/json'} available 55
-   page failed not the usual product list
+partial-bottles RSC 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
+   around inStock: none
+partial-bottles html 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
+partial-sale RSC 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
+   around inStock: none
+partial-sale html 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
+sale RSC 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
+   around inStock: none
+sale html 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
+flash-sale RSC 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
+   around inStock: none
+flash-sale html 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
+testers RSC 200 len 662935 products None inStock vars - keys ['products'] x-matched-path 
+   around inStock: none
+testers html 200 len 662935 products None inStock vars - keys ['products'] x-matched-path 
+rasasi-hawas-partial 200 inStock true/false 0 0 soldout words 14 add to cart 0
+mykonos-reflection-flash-sale 200 inStock true/false 0 0 soldout words 14 add to cart 0
+versace-eros-edt-tester 200 inStock true/false 0 0 soldout words 14 add to cart 0
+lang en testers available 0
+lang en-US testers available 0
+lang en-IN testers available 0
+lang hi-IN testers available 0
+lang en-GB testers available 0
