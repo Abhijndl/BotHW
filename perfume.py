@@ -167,8 +167,9 @@ def host(site):
 
 # ── reading the stores ───────────────────────────────────────────────────────
 def get(url, timeout=10, accept="application/json", headers=None, info=None):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip",
-                                               "Accept-Language": "en-IN,en;q=0.9", **(headers or {})})
+    hd = {"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip", "Accept-Language": "en-IN,en;q=0.9",
+          **(headers or {})}
+    req = urllib.request.Request(url, headers={k: v for k, v in hd.items() if v is not None})   # None drops a header
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             code, data, enc = r.status, r.read(), r.headers.get("Content-Encoding", "")
@@ -389,8 +390,9 @@ def fetch_live(w):
     out = []
     for page in range(1, MAX_PAGES + 1):
         try:
+            # since 27 Dec Shopify says every product is unavailable when asked with any Accept-Language
             code, body = get(f"{w['live']}/products.json?limit={PAGE}&page={page}&_={int(time.time() * 1000)}",
-                             timeout=12)
+                             timeout=12, headers={"Accept-Language": None})
         except Exception as e:
             return None, type(e).__name__
         if code != 200:
@@ -695,6 +697,7 @@ def check(st, w, now, got=None):
     held = page_only and now - ws.get("live_at", 0) < LIVE_TRUST     # cached page can't overrule recent live stock
     today = int(now // 86400)
     was_in = {k for k, it in items.items() if it.get("a")}
+    mass_check(w, rs, items, was_in, first)
     ev = []
     for key, (p, vs) in rs.items():
         av, pr = available(vs), low_price(vs)
@@ -750,6 +753,36 @@ def check(st, w, now, got=None):
     return ev, ""
 
 
+MASS_MIN = int(os.getenv("PERFUME_MASS_MIN", "20"))      # shadow only: logs a read that sells out most of a list
+
+
+def mass_check(w, rs, items, was_in, first):
+    if first or len(was_in) < MASS_MIN:
+        return
+    off = [k for k in was_in if k in rs and not available(rs[k][1])]
+    if len(off) >= 0.8 * len(was_in):
+        log(f"shadow: {w['id']}: {len(off)} of {len(was_in)} in stock read sold out at once; a mass-sell-out guard would ignore this read")
+
+
+REPAIR_1227 = (1798388220, 1798388460)      # 27 Dec 16:17–16:21 UTC: the Accept-Language misread
+
+
+def repair_1227(st):
+    """Once: put back what the 27 Dec misread marked sold out, so the fix doesn't send them all as back."""
+    if st.get("repair_1227"):
+        return
+    n = 0
+    for wid in ("whiff-partials", "whiff-flash", "whiff-testers"):
+        for it in st["w"].get(wid, {}).get("items", {}).values():
+            if not it.get("a") and REPAIR_1227[0] <= it.get("off", 0) <= REPAIR_1227[1]:
+                it["a"] = it["in"] = True
+                it.pop("off", None)
+                n += 1
+    st["repair_1227"] = n or 1
+    if n:
+        log(f"put back {n} Whiff Culture items the 27 Dec misread marked sold out")
+
+
 def load():
     try:
         with open(STATE, encoding="utf-8") as f:
@@ -766,6 +799,7 @@ def load():
             st["cover"] = ["whiff-partials"]
     st.setdefault("w", {})
     st["v"] = 2
+    repair_1227(st)
     return st
 
 
