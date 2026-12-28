@@ -1,23 +1,15 @@
-partial-sale live 200 
-  products 193 available 10
-    rayhaan-nocturno-elixir-partial [False] 2026-07-21T10:51:22+05:30 2026-12-28T07:51:08+05:30
-    rayhaan-pacific-aura-partial [False] 2026-07-21T10:51:54+05:30 2026-12-28T07:51:08+05:30
-    rasasi-hawas-partial [True] 2026-07-21T10:51:55+05:30 2026-12-28T07:51:08+05:30
-    rasasi-hawas-ice-partial [False] 2026-07-21T10:51:45+05:30 2026-12-28T07:51:08+05:30
-flash-sale live 200 
-  products 79 available 64
-    mykonos-reflection-flash-sale [True] 2026-11-29T14:19:48+05:30 2026-12-28T07:51:10+05:30
-    arabiyat-prestige-marwa-extrait-de-parfum-flash-sale [False] 2026-11-29T14:19:48+05:30 2026-12-28T07:51:10+05:30
-    mykonos-untamed-flash-sale [True] 2026-11-29T14:19:49+05:30 2026-12-28T07:51:10+05:30
-    ajmal-silver-shade-flash-sale [True] 2026-11-12T12:55:34+05:30 2026-12-28T07:51:10+05:30
-testers live 200 
-  products 226 available 55
-    cre-d-silver-mountain-water-edp-tester [True] 2026-06-01T14:05:09+05:30 2026-12-28T07:51:13+05:30
-    arabiyat-prestige-marwa-tester [False] 2026-08-05T14:57:55+05:30 2026-12-28T07:51:13+05:30
-    arabiyat-prestige-mahd-al-dhahab-tester [False] 2026-10-26T10:29:40+05:30 2026-12-28T07:51:13+05:30
-    versace-eros-edt-tester [True] 2026-11-05T11:52:56+05:30 2026-12-28T07:51:13+05:30
-/collections/partial-bottles 200 https://www.whiffculture.com/collections/partial-sale len 662020 soldout 227 addtocart 3 aFS true/false 0 0
-/collections/sale 200 https://www.whiffculture.com/collections/flash-sale len 666948 soldout 122 addtocart 3 aFS true/false 0 0
-/collections/testers 200 https://www.whiffculture.com/collections/testers len 662935 soldout 185 addtocart 3 aFS true/false 0 0
-shop root 301 
-all products page1 250 available 199
+whiff-partials bot live read: 193 rows, 0 available []
+   headers {} available 10
+   headers {'Accept-Language': 'en-IN,en;q=0.9'} available 0
+   headers {'Accept': 'application/json'} available 10
+   page failed not the usual product list
+whiff-flash bot live read: 79 rows, 0 available []
+   headers {} available 64
+   headers {'Accept-Language': 'en-IN,en;q=0.9'} available 0
+   headers {'Accept': 'application/json'} available 64
+   page failed not the usual product list
+whiff-testers bot live read: 226 rows, 0 available []
+   headers {} available 55
+   headers {'Accept-Language': 'en-IN,en;q=0.9'} available 0
+   headers {'Accept': 'application/json'} available 55
+   page failed not the usual product list
