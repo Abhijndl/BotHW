@@ -1,23 +1,26 @@
-partial-bottles RSC 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
-   around inStock: none
-partial-bottles html 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
-partial-sale RSC 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
-   around inStock: none
-partial-sale html 200 len 662020 products None inStock vars - keys ['products'] x-matched-path 
-sale RSC 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
-   around inStock: none
-sale html 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
-flash-sale RSC 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
-   around inStock: none
-flash-sale html 200 len 666948 products None inStock vars - keys ['products'] x-matched-path 
-testers RSC 200 len 662935 products None inStock vars - keys ['products'] x-matched-path 
-   around inStock: none
-testers html 200 len 662935 products None inStock vars - keys ['products'] x-matched-path 
-rasasi-hawas-partial 200 inStock true/false 0 0 soldout words 14 add to cart 0
-mykonos-reflection-flash-sale 200 inStock true/false 0 0 soldout words 14 add to cart 0
-versace-eros-edt-tester 200 inStock true/false 0 0 soldout words 14 add to cart 0
-lang en testers available 0
-lang en-US testers available 0
-lang en-IN testers available 0
-lang hi-IN testers available 0
-lang en-GB testers available 0
+all products, lang None 200 250 available 199
+   eak-1m.myshopify.com rasasi-hawas-partial 200 available True [True]
+   www.whiffculture.com rasasi-hawas-partial 200 available True [True]
+   eak-1m.myshopify.com versace-eros-edt-tester 200 available True [True]
+   www.whiffculture.com versace-eros-edt-tester 200 available True [True]
+all products, lang en-IN 200 250 available 0
+   eak-1m.myshopify.com rasasi-hawas-partial 200 available True [True]
+   www.whiffculture.com rasasi-hawas-partial 200 available True [True]
+   eak-1m.myshopify.com versace-eros-edt-tester 200 available True [True]
+   www.whiffculture.com versace-eros-edt-tester 200 available True [True]
+page 200 https://www.whiffculture.com/products/rasasi-hawas-partial 198920
+   ... rcase font-mono font-normal tracking-wider truncate max-w-[150px]">             5 x 5ML Plastic Atomiser Decants           </span>           <span data-wc-card-soldout class="hidden text-[9px] font-medium up
+  key "available": 1
+  key availableForSale 0
+  key inStock 0
+  key Shopify.shop 2
+  key myshopify 5
+  key __NEXT_DATA__ 0
+  key self.__next_f 0
+  key cdn.shopify.com/s/files 0
+  key ProductJson 0
+  key application/ld+json 0
+  key InStock 0
+  key OutOfStock 0
+coll 200 https://www.whiffculture.com/collections/testers 662938 InStock 0 OutOfStock 0 next_f 0
+  products key: "currencyCode":"INR"},"myshopifyDomain":"0dzeak-1m.myshopify.com","countryCode":"IN","storefrontUrl":"https:\/\/www.whiffculture.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[],"products":[{"id":"15125999354224","handle":"cre-d-silver-mountain-water-edp-tester","isCollective":null,"title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"53855621153136","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"15092194214256","handle":"arabiyat-prestige-marwa-tester","isCollective":null,"title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"53658355270000","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":nu
