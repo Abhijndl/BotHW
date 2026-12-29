@@ -1,41 +1,60 @@
 #!/usr/bin/env python3
-"""Whiff: sold out for real, or a store-side glitch?"""
+"""Whiff: where did /api/checkout go? (404 since 27/28 Dec)"""
 import json, re, time, urllib.request, urllib.error
-import perfume_main as P
-S, SHOP = "https://www.whiffculture.com", P.WHIFF_SHOP
-def g(u, lang=None, acc="application/json"):
-    h = {"User-Agent": P.UA, "Accept": acc}
-    if lang: h["Accept-Language"] = lang
+S, SHOP = "https://www.whiffculture.com", "https://0dzeak-1m.myshopify.com"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+mask = lambda s: re.sub(r"[A-Za-z0-9_-]{20,}", "…", s)
+
+
+def req(u, data=None, acc="*/*", hd=None, method=None):
+    h = {"User-Agent": UA, "Accept": acc, **(hd or {})}
+    if data is not None:
+        h["Content-Type"] = "application/json"
+        data = json.dumps(data).encode()
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=20) as r:
-            return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+        with urllib.request.urlopen(urllib.request.Request(u, data=data, headers=h, method=method), timeout=20) as r:
+            return r.status, dict(r.headers), r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
-        return e.code, u, ""
+        return e.code, dict(e.headers), e.read().decode("utf-8", "replace")
     except Exception as e:
-        return type(e).__name__, u, ""
-for lang in (None, "en-IN"):
-    c, u, b = g(f"{SHOP}/products.json?limit=250&_={int(time.time()*1000)}", lang)
-    ps = json.loads(b)["products"] if c == 200 else []
-    print("all products, lang", lang, c, len(ps), "available", sum(1 for p in ps if any(v.get("available") for v in p["variants"])))
-    for h in ("rasasi-hawas-partial", "versace-eros-edt-tester"):
-        for base in (SHOP, S):
-            c, u, b = g(f"{base}/products/{h}.js?_={int(time.time()*1000)}", lang)
-            try:
-                d = json.loads(b); print("  ", base[-20:], h, c, "available", d.get("available"), [v.get("available") for v in d.get("variants", [])])
-            except Exception:
-                print("  ", base[-20:], h, c, u, "not json", b[:80].replace("\n", " "))
-            time.sleep(1)
-c, u, b = g(f"{S}/products/rasasi-hawas-partial", None, "text/html")
-print("page", c, u, len(b))
-for m in re.finditer(r'sold.?out', b, re.I):
-    print("   ...", b[max(0, m.start() - 160):m.end() + 40].replace("\n", " ")[:220])
-    break
-for k in ('"available":', 'availableForSale', 'inStock', 'Shopify.shop', 'myshopify', '__NEXT_DATA__', 'self.__next_f', 'cdn.shopify.com/s/files', 'ProductJson', 'application/ld+json', 'InStock', 'OutOfStock'):
-    print("  key", k, b.count(k))
-i = b.find('application/ld+json')
-if i >= 0:
-    print("  ld:", b[i:i + 900].replace("\n", " "))
-c, u, b = g(f"{S}/collections/testers", None, "text/html")
-print("coll", c, u, len(b), "InStock", b.count("InStock"), "OutOfStock", b.count("OutOfStock"), "next_f", b.count("self.__next_f"))
-i = b.find('"products"')
-print("  products key:", b[max(0, i - 200):i + 600].replace("\n", " ") if i >= 0 else "none")
+        return type(e).__name__, {}, ""
+
+
+c, h, b = req(S + "/", acc="text/html")
+print("home", c, len(b), "powered", h.get("X-Powered-By"), "server", h.get("Server"), "shopid", h.get("X-ShopId"))
+for k in ("Shopify.theme", "self.__next_f", "__NEXT_DATA__", "flexype", "FlexyPe", "flx", "cashfree", "razorpay", "gokwik", "shiprocket", "fastrr", "/api/checkout"):
+    print("  home key", k, b.count(k))
+for m in list(re.finditer(r"flexype|flx_|FlexyPe", b, re.I))[:6]:
+    print("   ctx:", mask(b[max(0, m.start() - 150):m.end() + 150].replace("\n", " ")))
+for s in sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', b)))[:40]:
+    print("  script", mask(s)[:160])
+
+c, h, b = req(f"{SHOP}/collections/partial-sale/products.json?limit=250", acc="application/json")
+ps = json.loads(b)["products"] if c == 200 else []
+pick = next((p for p in ps if len(p["variants"]) == 1 and p["variants"][0].get("available")), None)
+print("live partials", c, len(ps), "pick", pick and pick["handle"])
+if pick:
+    v = pick["variants"][0]
+    c, h, b = req(f"{S}/products/{pick['handle']}", acc="text/html")
+    print("product page", c, len(b))
+    for k in ("flexype", "FlexyPe", "flx", "buy-now", "Buy Now", "Buy it now", "shopify-payment-button", "/cart/add", "checkout", "/api/"):
+        print("  page key", k, b.count(k))
+    for m in list(re.finditer(r"flexype|flx_s|buy.?now", b, re.I))[:10]:
+        print("   ctx:", mask(b[max(0, m.start() - 200):m.end() + 200].replace("\n", " ")))
+    item = {"slug": pick["handle"], "name": pick["title"], "size": v.get("title"), "price": float(v["price"]),
+            "quantity": 1, "shopifyVariantId": f"gid://shopify/ProductVariant/{v['id']}"}
+    for path in ("/api/checkout", "/api/checkout/", "/api/flexype/checkout", "/apps/flexype/checkout"):
+        c, h, b = req(S + path, {"items": [item], "returnUrl": S + "/cart"}, acc="application/json")
+        print("POST", path, c, h.get("Content-Type"), mask(b[:200].replace("\n", " ")))
+        time.sleep(1)
+    c, h, b = req(f"{S}/products/{pick['handle']}.js", acc="application/json")
+    print("product .js on site", c, mask(b[:120]))
+
+c, h, b = req(S + "/cart.js", acc="application/json")
+print("GET /cart.js", c, mask(b[:150]))
+c, h, b = req(f"{S}/collections/partial-bottles", acc="text/x-component", hd={"RSC": "1"})
+print("RSC collection", c, h.get("Content-Type"), len(b), mask(b[:150].replace("\n", " ")))
+c, h, b = req(f"{S}/collections/partial-bottles/products.json?limit=5", acc="application/json")
+print("site partial-bottles products.json", c, mask(b[:150]))
+c, h, b = req(f"{S}/collections/partial-sale/products.json?limit=5", acc="application/json")
+print("site partial-sale products.json", c, mask(b[:150]))
