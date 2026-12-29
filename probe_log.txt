@@ -1,60 +1,8 @@
-sdk 200 96047
-  url https://api.flexype.in
-  url https://checkout.flexype.in
-  url https://checkout.flexype.io
-  url https://grade.flexype.in
-  url https://static.flexype.in/assets/powered-snapmint.webp
-  url https://x-api.flexype.in
-  url https://x-checkout.flexype.in
-  path /a/bundles/checkout/
-  path /api/v1/metric
-  path /browsing_context_suggestions.json
-  path /cart
-  path /cart.js
-  path /cart/add
-  path /cart/change
-  path /cart/clear.js
-  path /cart/update.js
-  path /checkout
-  path /checkout/
-  path /checkout/contact_information
-  path /checkout/payment_method
-  path /checkout/processing
-  path /checkout/shipping_method
-  path /pages/flexy-checkout
-  path /products/
-  path /scripts/checkout.min.js
-  path /scripts/flexype-v2.dev.min.js
-  path /scripts/flexype-v2.min.js
-  path /scripts/snapmint-checkout.min.js
-  path /subscriptions/
-  path /token-sync.html
-  path /v1/public/session
-  key session 39
-  key checkout 230
-  key cart 110
-  key buynow 1
-  key createSession 0
-  key flx_s 1
-  key fetch( 8
-  key lines 0
-  key variant_id 13
-  key variantId 1
-  key cartToken 0
-   ctx: "flexy-checkout-get-web-config-cb",e.PREVIEW_TOKENS="flexy-checkout-preview-token",e.SYNC_TOKENS="flexy-checkout-sync-tokens",e.PROPAGATE_SESSION_TOKENS="flexy-session-propagated",e.GET_TOKENS="flexy-checkout-get-tokens",e.GET_TOKENS_CB="flexy-checkout-get-tokens-cb",e.CLEAR_TOKENS="flexy-checkout-clear-tokens",e.RAZORPAY_POP
-   ctx: ent-popup-cb",e.REQUEST_COUPON="flexy-checkout-request-coupon",e.REQUEST_COUPON_CB="flexy-checkout-request-coupon-cb",e.GET_SESSION_DETAILS="flexy-checkout-get-session-details",e.GET_SESSION_DETAILS_CB="flexy-checkout-get-session-details-cb",e.SESSION_LOADED="flexy-checkout-session-loaded",e.IFRAME_LOADED="flexy-checkout-ifra
-   ctx: ,e.REQUEST_COUPON_CB="flexy-checkout-request-coupon-cb",e.GET_SESSION_DETAILS="flexy-checkout-get-session-details",e.GET_SESSION_DETAILS_CB="flexy-checkout-get-session-details-cb",e.SESSION_LOADED="flexy-checkout-session-loaded",e.IFRAME_LOADED="flexy-checkout-iframe-loaded",e.SEND_GOOGLE_EVENT="flexy-checkout-google-event",e
-   ctx: b",e.GET_SESSION_DETAILS="flexy-checkout-get-session-details",e.GET_SESSION_DETAILS_CB="flexy-checkout-get-session-details-cb",e.SESSION_LOADED="flexy-checkout-session-loaded",e.IFRAME_LOADED="flexy-checkout-iframe-loaded",e.SEND_GOOGLE_EVENT="flexy-checkout-google-event",e.SEND_META_EVENT="flexy-checkout-meta-event",e.SEND_S
-   ctx: rrer URL:",r),o=""}return{utm:e,orig_referer:n,referer_host:o,landing_page:(t==null?void 0:t.landingPage)||"/"}}catch(e){return console.error("Error retrieving session metadata:",e),{}}},rr=3,gt=e=>typeof e=="number"&&Number.isFinite(e),cr=e=>{if(!e||typeof e!="object")return null;const{tenure:t,no_cost_emi:n,dp_rate:o,dp_typ
-   ctx: ent(i||"")}}},wt="-";class sr{constructor(t){this.resolvedValues=new Map,this.pendingCallbacks=[],this.requiredKeys=t;for(const n of this.requiredKeys){const o=sessionStorage.getItem(n);o&&this.resolvedValues.set(n,o)}}set(t,n){this.resolvedValues.get(t)!==n&&(this.resolvedValues.set(t,n),sessionStorage.setItem(t,n),this.areA
-   ctx: of this.requiredKeys){const o=sessionStorage.getItem(n);o&&this.resolvedValues.set(n,o)}}set(t,n){this.resolvedValues.get(t)!==n&&(this.resolvedValues.set(t,n),sessionStorage.setItem(t,n),this.areAllDependenciesResolved()&&this.drainPending(this.getResolvedPayload()))}enqueue(t){this.areAllDependenciesResolved()?t(this.getRes
-   ctx: ;if(o>0){const r=e.transferSize*8/o;In(vn,r)}}e.nextHopProtocol&&(St=e.nextHopProtocol)},Yr=e=>{if(e.quality!=="pending")try{const t={savedAt:Date.now(),ctx:e};sessionStorage.setItem(Pn,JSON.stringify(t))}catch{}},Br=()=>{try{const e=sessionStorage.getItem(Pn);if(!e)return null;const t=JSON.parse(e);return!t||typeof t.savedAt
-   ctx: tHopProtocol)},Yr=e=>{if(e.quality!=="pending")try{const t={savedAt:Date.now(),ctx:e};sessionStorage.setItem(Pn,JSON.stringify(t))}catch{}},Br=()=>{try{const e=sessionStorage.getItem(Pn);if(!e)return null;const t=JSON.parse(e);return!t||typeof t.savedAt!="number"||Date.now()-t.savedAt>Ir||!t.ctx?null:t.ctx}catch{return null}}
-   ctx: RAME_LOADED="checkout_iframe_loaded",e.IFRAME_PERFORMANCE="checkout_iframe_performance",e.ORDER_CANCELED="checkout_order_canceled",e.SESSION_CREATION="checkout_session_creation",e.SHOPIFY_FALLBACK="checkout_failure_redirect",e.LOAD_ABANDONED="checkout_abandoned_during_load",e.SHOPIFY_REDIRECT="checkout_redirect",e.CIPHER_INTE
-   ctx: onAttemptError:Fn}),Xr=_t({baseURL:An,timeout:2e4,retry:{retries:Nn},onSuccess:Ln,onAttemptError:Fn}),Dn=()=>window.flexypeEnv===He.CANARY?jr:Xr,Un=e=>{const t=sessionStorage.getItem(h.FLEXYPE_ID);return t?{...e,headers:{...e==null?void 0:e.headers,"x-fp-id":t}}:e??{}},Hn={get:(e,t)=>Dn().get(e,Un(t)),post:(e,t,n)=>Dn().post(
-   ctx: cation/json"},body:JSON.stringify(e)});return We(t)},zn=async()=>{const e=await fetch("/cart/clear.js",{method:"POST"});return We(e)},Vr=e=>Hn.post("/v1/public/session",{data:e}),Kr=async e=>{var n;const t=new URLSearchParams({shop_domain:e.shop_domain,...e.country_code&&{country_code:e.country_code}}).toString();try{return a
-inline sdk glue: FLEXY_OPTIONS = {       watchdog: false,       readyTimeoutMs: 7000,     };      const BTN = '.flexy-btn';     const READY_EVENT = 'flexype:checkout-ready';     const FAILED_EVENT = 'flexype:checkout-failed';      let ready = !!window.flexypeCheckoutReady;     let failed = !!window.flexypeCheckoutFailed;     let firing = false;      const productFormFor = (btn) => {       const inside = btn.closest('form[action*="/cart/add"]');       if (inside) return inside;        const container = btn.closest(         'product-form, .product-form, [data-product-form], .product, [data-section-type="product"]'       );       if (container) {         const scoped = container.querySelector('form[action*="/cart/add"]');         if (scoped) return scoped;       }        const all = document.querySelectorAll('form[action*="/cart/add"]');       return all.length === 1 ? all[0] : null;     };      const nativeCheckout = () => {       window.location.href = '/checkout';     };      const nativeBuyNow = (btn) => {       const form = productFormFor(btn);       if (form) form.submit();       else nativeCheckout();     };      const runFlexy = (btn) => {       if (firing) return;       firing = true;       setTimeout(() => {         firing = false;       }, 1500);        document.querySelectorAll('dialog[ref="dialog"]').forEach((d) => d.open && d.close());       const wcDrawer = document.getElementById('wc-cart-drawer');       const wcBackdrop = document.getElementById('wc-cart-backdrop');       if (wcDrawer && !wcDrawer.classList.contains('translate-x-full')) {         wcDrawer.classList.add('translate-x-full');         if (wcBackdrop) wcBackdrop.classList.add('hidden');       }        if (btn.getAttribute('data-flexy-type') === 'buynow') {         if (typeof window.handleFlexyBuyNow === 'function') window.handleFlexyBuyNow(btn);         else nativeBuyNow(btn);       } else {         if (typeof window.openFlexyCheckout === 'function') window.openFlexyCheckout();         else nativeCheckout();       }     };      document.addEventListener(       'click',       (e) => {         const btn = e.target?.closest?.(BTN);         if (!btn || !e.isTrusted) return;          e.…();         e.stopPropagation();         e.preventDefault();          if (btn.classList.contains('flexy-skeleton') || btn.disabled || btn.getAttribute('aria-disabled') === 'true')           return;         runFlexy(btn);       },       true     );      const patched = new WeakSet();     const patchOnclick = (el) => {       if (patched.has(el)) return;       patched.add(el);       try {         Object.defineProperty(el, 'onclick', {           configurable: false,           enumerable: false,           set() {},           get() {             return null;           },         });       } catch (_) {}     };      const addToCartDisabled = (form) => {       const add = form?.querySelector("button[name='add'], input[name='add'], [name='add']");       return !!(add && (add.disabled || add.hasAt
-add.js in stock //www.whiffculture.com 200 {"items":[{"id":52673390936432,"properties":{},"quantity":1,"variant_id":52673390936432,"key":"52673390936432:…","title":"Rasasi HAWAS Partial - 20 ML","product_title":"Rasasi HAWAS Partial
-add.js in stock dzeak-1m.myshopify.com 422 {"status":422,"message":"The product 'Rasasi HAWAS Partial - 20 ML' is already sold out.","description":"The product 'Rasasi HAWAS Partial - 20 ML' is already sold out."}
-add.js sold out //www.whiffculture.com 422 {"status":422,"message":"The product 'Rayhaan NOCTURNO ELIXIR Partial - 20 ML' is already sold out.","description":"The product 'Rayhaan NOCTURNO ELIXIR Partial - 20 ML' is already sold out."}
-add.js sold out dzeak-1m.myshopify.com 429 <!DOCTYPE html> <html lang="en"> <head>     <meta charset="utf-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <title>Verifying your connection...</title>      <style type="text/css
+dzeak-1m.myshopify.com hop 0 301 https://www.whiffculture.com/cart/52673390936432:1?cart_link_id=xHLqBu7U  
+dzeak-1m.myshopify.com hop 1 302 https://www.whiffculture.com/checkouts/cn/…/en-in?_r=AQABYHspT7wxAbIKnKNIRkEr8jKdCtyl1t0ibH7eazTp  
+dzeak-1m.myshopify.com hop 2 302 https://www.whiffculture.com/checkouts/cn/…/en-in?_r=AQABYPS544OHpdcKy_JP1RCuKtnF2D3db3qZ4PKD_JED  
+dzeak-1m.myshopify.com hop 3 302 https://www.whiffculture.com/checkouts/cn/…/en-in?_r=AQABBSWHW5kJWyH201ZGyO49VZsmUgzlCNAW_cEj8JKt  
+//www.whiffculture.com hop 0 302 https://www.whiffculture.com/checkouts/cn/…/en-in?_r=AQABP0oyzwX7QwHjfRHbz8xNr5Vr4MHjlLTUtqNbpRR7  
+//www.whiffculture.com hop 1 302 https://www.whiffculture.com/checkouts/cn/…/en-in?_r=AQABwmkAIuzWQdtp8pYOuTBp6FDYVzhgr9_8f0QTLd5X  
+//www.whiffculture.com hop 2 302 https://www.whiffculture.com  
+//www.whiffculture.com hop 3 200   
