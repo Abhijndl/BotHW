@@ -1,26 +1,34 @@
-in stock fields ['variant_id', 'quantity']
-   200 True 0.8s  payable 1069 items [(True, 'Rasasi HAWAS Partial', False)]
-in stock fields ['variant_id', 'quantity', 'id', 'price', 'title']
-   200 True 0.8s  payable 1069 items [(True, 'Rasasi HAWAS Partial', False)]
-sold out fields ['variant_id', 'quantity']
-   200 True 0.7s  payable 959 items [(True, 'Rayhaan NOCTURNO ELIXIR Partial', True)]
-sold out fields ['variant_id', 'quantity', 'id', 'price', 'title']
-   200 True 0.7s  payable 959 items [(True, 'Rayhaan NOCTURNO ELIXIR Partial', True)]
-    console error Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh
-    console error Failed to load resource: the server responded with a status of 403 ()
-    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=US
-    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=US
-    api 201 POST https://grade.flexype.in/api/v1/metric
-    api 201 POST https://grade.flexype.in/api/v1/metric
-== link 200 WHIFF CULTURE
-  ready [True, None, 'function'] at https://www.whiffculture.com/
-    console error Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh
-    console error Failed to load resource: the server responded with a status of 403 ()
-    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=US
+list in stock | Rasasi HAWAS Partial | link True | 1069.0 | price 1069.00 | 0.8s
+list in stock | Lattafa ANGHAM SECOND SONG Partial | link True | 1069.0 | price 1069.00 | 0.7s
+list in stock | Paris Corner KHAIR PEACH DELULU Partial | link True | 829.0 | price 829.00 | 0.8s
+list in stock | Khadlaj ICON Partial | link True | 1119.0 | price 1119.00 | 0.7s
+list in stock | Rue Broca THEOREME Partial | link True | 829.0 | price 829.00 | 0.7s
+list in stock | Lattafa ECLAIRE Partial | link True | 1089.0 | price 1089.00 | 0.7s
+list in stock | Lattafa PETRA Partial | link True | 1199.0 | price 1199.00 | 0.6s
+list in stock | Lattafa ATLAS CANYON Partial | link True | 1749.0 | price 1849.00 | 0.7s
+list sold out | Rayhaan NOCTURNO ELIXIR Partial | link False | sold out there already | price 959.00 | 0.7s
+list sold out | Rayhaan PACIFIC AURA Partial | link False | sold out there already | price 959.00 | 0.7s
+list sold out | Rasasi HAWAS ICE Partial | link False | sold out there already | price 1119.00 | 0.7s
+list sold out | Lattafa KHAMRAH Partial | link False | sold out there already | price 1169.00 | 0.7s
+list sold out | Ahmed Al Maghribi KAAF Partial | link False | sold out there already | price 1139.00 | 0.7s
+    nav main https://www.whiffculture.com/products/…?flx_s=…
+    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=IN
+    nav main https://www.whiffculture.com/products/…?flx_s=…
+    nav frame https://checkout.flexype.in/token-sync.html
+    nav frame https://checkout.flexype.in/?_a=0
+== link 200 Rasasi Hawas Partial 20ML – WHIFF CULTURE
+    api 200 GET https://api.flexype.in/v1/public/session/…?source=CHECKOUT
+    api 200 GET https://api.flexype.in/v2/public/checkout/session/…/upselling
+    api 200 GET https://api.flexype.in/v1/public/session/…/coupons
+  frame https://checkout.flexype.in/?_a=0 | Summary / Address / Payments /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Order Summary / 1 item / ₹1,069.00 / Coupons / Gift Card /  / Gift Wrap /  / ₹99 / Add / Contact Details / +91 / Notify me about updates & offers / Fast Shipping / Author
+    nav main https://www.whiffculture.com/products/…
+    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=IN
+    nav frame https://checkout.flexype.in/token-sync.html
 == button 200 Rasasi Hawas Partial 20ML – WHIFF CULTURE
-    api 201 POST https://grade.flexype.in/api/v1/metric
-    api 201 POST https://grade.flexype.in/api/v1/metric
-    api 201 POST https://grade.flexype.in/api/v1/metric
-    console error Failed to load resource: the server responded with a status of 401 ()
-    console error Failed to load resource: the server responded with a status of 404 ()
-  ready [None, None, 'undefined'] at https://www.whiffculture.com/checkouts/cn/…/en-in?_r=…
+    nav main https://www.whiffculture.com/products/…
+    nav frame https://checkout.flexype.in/?_a=0
+    api 200 POST https://api.flexype.in/v1/public/session
+    api 200 GET https://api.flexype.in/v1/public/session/…?source=CHECKOUT
+    api 200 GET https://api.flexype.in/v2/public/checkout/session/…/upselling
+    api 200 GET https://api.flexype.in/v1/public/session/…/coupons
+  frame https://checkout.flexype.in/?_a=0 | Summary / Address / Payments /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Order Summary / 1 item / ₹1,069.00 / Coupons / Gift Card /  / Gift Wrap /  / ₹99 / Add / Contact Details / +91 / Notify me about updates & offers / Fast Shipping / Author
