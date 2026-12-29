@@ -568,12 +568,11 @@ def checkout(w, vs):
             + (f"?discount={urllib.parse.quote(code)}" if code else ""))
 
 
-def post_json(url, body, op=None):
-    """POSTs body, or a GET when it's None; op: an opener that keeps the cart's cookies."""
-    req = urllib.request.Request(url, data=None if body is None else json.dumps(body).encode(), headers={
+def post_json(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
         "User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"})
     try:
-        with (op.open if op else urllib.request.urlopen)(req, timeout=15) as r:
+        with urllib.request.urlopen(req, timeout=15) as r:
             code, raw = r.status, r.read()
     except urllib.error.HTTPError as e:
         code, raw = e.code, e.read()
@@ -596,20 +595,9 @@ def flexy_link(w, p, v):
         if why in REFUSED:
             _link_rest[0] = time.time() + FLEXY_REST
         return None, why
-    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor())
-    said = cart_add(w, v, op)
-    if said != "in stock":
-        return no(said)
-    code, cart = post_json(f"{w['site']}/cart.js", None, op)
-    if code != 200 or not cart.get("items"):
-        return no(f"HTTP {code}" if code != 200 else "empty cart")
-    code, d = post_json(f"{FLEXY_API}/v1/public/session", {"data": {       # what its script sends, tracking ids blank
-        "shop_domain": urllib.parse.urlparse(w["live"]).netloc, "items": cart["items"], "token": cart.get("token"),
-        "attributes": cart.get("attributes") or {}, "note": cart.get("note") or "", "country_code": "IN",
-        "redirect_url": f"{w['site']}/products/{p['handle']}",
-        "fp_id": "", "shopify_s": "", "shopify_y": "", "flexy_trace_s": "", "flexy_trace_y": "", "flexy_trace_p": "",
-        "analytics": {"fb": {}, "sc": {}, "ga": {}},
-        "metadata": {"utm": {}, "orig_referer": "", "referer_host": "", "landing_page": "/"}}})
+    code, d = post_json(f"{FLEXY_API}/v1/public/session", {"data": {       # the id is enough: nothing asked of Whiff
+        "shop_domain": urllib.parse.urlparse(w["live"]).netloc, "items": [{"variant_id": v["id"], "quantity": 1}],
+        "attributes": {}, "note": "", "country_code": "IN", "redirect_url": f"{w['site']}/products/{p['handle']}"}})
     data = d.get("data")
     sid = str(data.get("session_id") or "") if isinstance(data, dict) else ""
     if not re.fullmatch(r"[\w-]{8,128}", sid):
@@ -625,22 +613,17 @@ def flexy_link(w, p, v):
     return f"{w['site']}/products/{p['handle']}?flx_s={sid}", num((data.get("pricing") or {}).get("total_payable"))
 
 
-def cart_add(w, v, op=None):
+def stock_says(w, v):
     """Since 27 Dec Whiff is a Shopify theme: adding the bottle to a fresh cart tells if it's really there."""
-    code, d = post_json(f"{w['site']}/cart/add.js", {"items": [{"id": v["id"], "quantity": 1}]}, op)
+    code, d = post_json(f"{w['site']}/cart/add.js", {"items": [{"id": v["id"], "quantity": 1}]})
+    if f"HTTP {code}" in REFUSED:
+        _flexy_rest[0] = time.time() + FLEXY_REST
     if code == 200 and d.get("items"):
         return "in stock"
     why = str(d.get("description") or d.get("message") or "")
     if code == 422 and re.search(r"sold out|out of stock", why, re.I):
         return GONE
     return f"HTTP {code}"
-
-
-def stock_says(w, v):
-    said = cart_add(w, v)
-    if said in REFUSED:
-        _flexy_rest[0] = time.time() + FLEXY_REST
-    return said
 
 
 def name(w, p, vs):
