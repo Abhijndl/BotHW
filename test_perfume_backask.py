@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""19-24 Dec, 135 alerts: the only three false ones were partials "back" 2, 4 and 8 s after selling out
+"""(29 Dec: the checkout asked is now Shopify's /cart/add.js.) 19-24 Dec, 135 alerts: the only three false ones were partials "back" 2, 4 and 8 s after selling out
 (Liquid Brun, 9PM Night Out, Khamrah Qahwa); every real return came 29 s or more after. Whiff Culture's
 checkout already called Liquid Brun sold out. With PERFUME_BACK_ASK_S set, such a bottle is announced only
 once that checkout agrees; no answer, an error or 60 s in the list still sends it, so none is lost."""
@@ -44,20 +44,19 @@ class H(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         raw = self.rfile.read(int(self.headers.get("Content-Length") or 0)).decode()
         path = urllib.parse.urlparse(self.path).path
-        if path == "/whiff/api/checkout":
+        if path == "/whiff/cart/add.js":      # Whiff is a Shopify theme since 27 Dec
             with lock:
                 SHOP["asked"] += 1
                 says, slow = SHOP["says"], SHOP["slow"]
             time.sleep(slow)
-            if says == "gone":           # as the real one answers, 24 Dec
-                return self._send({"error": "The product 'Liquid Brun Partial - 20 ML' is already sold out.",
-                                   "outOfStockSlugs": ["liquid-brun-partial"]}, 422)
+            if says == "gone":           # as the real one answers, 29 Dec
+                m = "The product 'Liquid Brun Partial - 20 ML' is already sold out."
+                return self._send({"status": 422, "message": m, "description": m}, 422)
             if says == "error":
-                return self._send({"error": "Unable to create checkout"}, 500)
+                return self._send({"status": 500, "message": "Internal error"}, 500)
             if says == "refused":
                 return self._send({"error": "Too many requests"}, 429)
-            return self._send({"success": True, "sessionId": SID, "provider": "flexype",
-                               "checkoutUrl": f"https://checkout.flexype.in/?session={SID}"})
+            return self._send({"items": [{"id": 555, "variant_id": 555, "quantity": 1}]})
         if path.endswith("/sendMessage"):
             with lock:
                 SHOP["sent"].append((time.time(), urllib.parse.parse_qs(raw)["text"][0]))
