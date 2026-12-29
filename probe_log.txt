@@ -1,13 +1,11 @@
---- metadata fn: e){console.error("Error updating analytics:",e)}},fn=()=>{try{const e=Et(),t=yt(),n=(t==null?void 0:t.referrer)||"direct";let o="";if(n!=="direct")try{o=new URL(n).host}catch(r){console.warn("Invalid referrer URL:",r),o=""}return{utm:e,orig_referer:n,referer_host:o,landing_page:(t==null?void 0:t.landingPage)||"/"}}catch(e){return console.error("Error retrieving session metadata:",e),{}}},cr=3,wt=e=>typeof e=="number"&&Number.isFinite(e),ir=e=>{if(!e||typeof e!="object")return null;const{tenure:t,no_cost_emi:n,dp_rate:o,dp_type:r,emi_amount_rate:c}=e;return!wt(t)||!Number.isInteger(t)||t<=0||!wt(o)||o<0||!wt(c)||c<=0?null:{tenure:t,no_cost_emi:n===!0,dp_rate:o,dp_type:typeof r=="string"?r:"percentage",emi_amount_rate:c}},ar=e=>{try{const t=typeof e=="string"?JSON.parse(atob(e)):e;if(!Array.isArray(t))return[];const n=[];for(const o of t){const r=ir(o);if(r&&!n.some(c=>c.tenure===r.tenure)&&n.push(r),n.length===cr)break}return n}catch{return[]}}
---- fb: ,er=()=>({fbp:W(jo),fbc:W(Xo)}),un=e=>{var t;return(t=e.match(Wo))==null?void 0:t[1]},dn=()=>{try{const e=un(window.location.href)||un(document.referrer);return e&&localStorage.setItem(Z.SNAP_CLICK_ID,e),e||localStorage.getItem(Z.SNAP_CLICK_ID)||void 0}catch(e){console.error("Error resolving Snapchat click id:",e);return}},_n=()=>({scid:W(Go),sc_click_i
---- sc: ,_n=()=>({scid:W(Go),sc_click_id:dn()}),tr=e=>{var r;const[t="",,n=""]=(e==null?void 0:e.split("."))??[];if(!Ko.includes(t))return;const o=t==="2"?(r=n.split("$").find(c=>c.startsWith("k")))==null?void 0:r.slice(1):n;return o&&Zo.test(o)?o:void 0},nr=e=>{try{return tr(W(e))}catch{return}},gt=(e,t)=>{var n;return((n=e.find(o=>o.name===t))==null?void 0:n.
---- ga: ,or=()=>{try{const e=Et(!1);return{gclid:gt(e,"gclid"),gbraid:gt(e,"gbraid"),wbraid:gt(e,"wbraid")}}catch(e){return console.error("Error resolving Google click ids:",e),{}}},rr=()=>{try{const e=yt(),t={utmParams:Et(!1),landingPage:(e==null?void 0:e.landingPage)||window.location.pathname,referrer:(e==null?void 0:e.referrer)||document.referrer||"direct"};
---- x-headers: }),Un=()=>window.flexypeEnv===He.CANARY?Xr:Wr,Hn=e=>{const t=sessionStorage.getItem(h.FLEXYPE_ID);return t?{...e,headers:{...e==null?void 0:e.headers,"x-fp-id":t}}:e??{}},Yn={get:(e,t)=>Un().get(e,Hn(t)),post:(e,t,n)=>Un().post(e,t,Hn(n))},We=async e=>{if(!e.ok)throw await e.json().catch(()=>({message:"Unkno
-add.js 200 0.6s
-cart.js 200 0.2s keys ['attributes', 'cart_level_discount_applications', 'currency', 'discount_codes', 'item_count', 'items', 'items_subtotal_price', 'note', 'original_total_price', 'requires_shipping', 'token', 'total_discount', 'total_price', 'total_weight'] items 1
-POST +token 400 0.3s {"status": "failure", "error": {"code": "error.invalid-request", "message": "Invalid Request"}}
-POST +token, site origin 400 0.3s {"status": "failure", "error": {"code": "error.invalid-request", "message": "Invalid Request"}}
-POST +blank ids 400 0.4s {"status": "failure", "error": {"code": "error.invalid-request", "message": "Invalid Request"}}
-POST +metadata 400 0.3s {"status": "failure", "error": {"code": "error.invalid-request", "message": "Invalid Request"}}
-POST wrapped 200 0.5s {"status": "success", "data": {"session_id": "…", "merchant_id": "…"}}
-GET 200 0.4s keys ['add_ons', 'checkout_config', 'coin', 'country_code', 'coupon_data', 'coupons', 'currency_code', 'id', 'items', 'merchant_id', 'order_status_url', 'payment_state', 'pricing', 'redirect_url', 'session_state', 'shipping_lines', 'store_country_code'] payable 1069 price 1069.00 same bottle [True] out [False]
+list 193 
+Rasasi HAWAS Partial | link True | total 1069.0 | price 1069.00 | 1.2s | guard says in stock
+Lattafa ANGHAM SECOND SONG Partial | link True | total 1069.0 | price 1069.00 | 1.3s | guard says in stock
+Paris Corner KHAIR PEACH DELULU Partial | link True | total 829.0 | price 829.00 | 1.1s | guard says in stock
+sold out one: Rayhaan NOCTURNO ELIXIR Partial (None, 'sold out there already') HTTP 429
+4s frames: []
+8s frames: []
+12s frames: []
+16s frames: []
+20s frames: []
+24s frames: []
