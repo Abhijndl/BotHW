@@ -422,9 +422,12 @@ def fetch(w):
                 _live_refused[w["id"]] = _live_refused.get(w["id"], 0) + 1
                 _live_rest[w["id"]] = time.time() + LIVE_REST
             if time.time() - _live_fail.get(w["id"], 0) > 300:
-                log(f"{w['id']}: live stock unreadable ({got[1]}); using the cached page")
+                log(f"{w['id']}: live stock unreadable ({got[1]}); using the site's own list")
                 _live_fail[w["id"]] = time.time()
-            prods, why = fetch_next(w)
+            # the site itself is Shopify since 27 Dec: same list, other host
+            prods, why = fetch_live({**w, "live": w["site"] + "/collections/" + w["live"].split("/collections/", 1)[1]})
+            if prods is None:
+                prods, why = fetch_next(w)
             return ([{**p, "_page": True} for p in prods] if prods is not None else None), why
         return fetch_next(w)
     if w.get("kind") == "odoo":
@@ -610,6 +613,19 @@ def flexy_link(w, p, v):
     return f"{w['site']}/products/{p['handle']}?flx_s={sid}", num((data.get("pricing") or {}).get("total_payable"))
 
 
+def stock_says(w, v):
+    """Since 27 Dec Whiff is a Shopify theme: adding the bottle to a fresh cart tells if it's really there."""
+    code, d = post_json(f"{w['site']}/cart/add.js", {"items": [{"id": v["id"], "quantity": 1}]})
+    if f"HTTP {code}" in REFUSED:
+        _flexy_rest[0] = time.time() + FLEXY_REST
+    if code == 200 and d.get("items"):
+        return "in stock"
+    why = str(d.get("description") or d.get("message") or "")
+    if code == 422 and re.search(r"sold out|out of stock", why, re.I):
+        return GONE
+    return f"HTTP {code}"
+
+
 def name(w, p, vs):
     t = p["title"].strip()
     return f"{t} ({vname(vs[0])})" if w.get("variants") and vs and vname(vs[0]) else t
@@ -644,10 +660,10 @@ def wstate(st, w):
 def ask_checkout(w, p, v, at, gap, was):
     t0 = time.time()
     try:
-        url, got = flexy_link(w, p, v)
+        said = stock_says(w, v)
     except Exception as e:
-        url, got = None, type(e).__name__
-    said, took = "in stock" if url else got, time.time() - t0
+        said = type(e).__name__
+    took = time.time() - t0
     _asked[p["handle"]] = (at, said)
     if said != was:
         log(f"{w['id']}: {'not sent: ' if said == GONE and took < BACK_WAIT else ''}back {gap:.0f} s after selling out, "
