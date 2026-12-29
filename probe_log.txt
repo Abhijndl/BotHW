@@ -1,11 +1,26 @@
-list 193 
-Rasasi HAWAS Partial | link True | total 1069.0 | price 1069.00 | 1.2s | guard says in stock
-Lattafa ANGHAM SECOND SONG Partial | link True | total 1069.0 | price 1069.00 | 1.3s | guard says in stock
-Paris Corner KHAIR PEACH DELULU Partial | link True | total 829.0 | price 829.00 | 1.1s | guard says in stock
-sold out one: Rayhaan NOCTURNO ELIXIR Partial (None, 'sold out there already') HTTP 429
-4s frames: []
-8s frames: []
-12s frames: []
-16s frames: []
-20s frames: []
-24s frames: []
+in stock fields ['variant_id', 'quantity']
+   200 True 0.8s  payable 1069 items [(True, 'Rasasi HAWAS Partial', False)]
+in stock fields ['variant_id', 'quantity', 'id', 'price', 'title']
+   200 True 0.8s  payable 1069 items [(True, 'Rasasi HAWAS Partial', False)]
+sold out fields ['variant_id', 'quantity']
+   200 True 0.7s  payable 959 items [(True, 'Rayhaan NOCTURNO ELIXIR Partial', True)]
+sold out fields ['variant_id', 'quantity', 'id', 'price', 'title']
+   200 True 0.7s  payable 959 items [(True, 'Rayhaan NOCTURNO ELIXIR Partial', True)]
+    console error Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh
+    console error Failed to load resource: the server responded with a status of 403 ()
+    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=US
+    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=US
+    api 201 POST https://grade.flexype.in/api/v1/metric
+    api 201 POST https://grade.flexype.in/api/v1/metric
+== link 200 WHIFF CULTURE
+  ready [True, None, 'function'] at https://www.whiffculture.com/
+    console error Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh
+    console error Failed to load resource: the server responded with a status of 403 ()
+    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=US
+== button 200 Rasasi Hawas Partial 20ML – WHIFF CULTURE
+    api 201 POST https://grade.flexype.in/api/v1/metric
+    api 201 POST https://grade.flexype.in/api/v1/metric
+    api 201 POST https://grade.flexype.in/api/v1/metric
+    console error Failed to load resource: the server responded with a status of 401 ()
+    console error Failed to load resource: the server responded with a status of 404 ()
+  ready [None, None, 'undefined'] at https://www.whiffculture.com/checkouts/cn/…/en-in?_r=…
