@@ -2,6 +2,8 @@
 """The perfume bot's Telegram routing: a hiccup must not switch bots or send the 'tap Start' note."""
 import importlib.util, os, sys, time
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 os.environ.update({"PERFUME_BOT_TOKEN": "111:perfume", "PERFUME_CHAT_ID": "",
                    "TELEGRAM_BOT_TOKEN": "222:hw", "TELEGRAM_CHAT_ID": "5550001"})
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"

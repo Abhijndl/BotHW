@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """24 Dec: Whiff Culture's own Buy Now opens a FlexyPe checkout; the bot's ⚡ link opens Shopify's.
 PERFUME_FLEXY is off by default: the alert is unchanged, and the bot only makes the link after sending
-and logs if it works. When 1, the sent alert is edited to add it. The log is public, so never the link."""
+and logs if it works. When 1, the sent alert is edited to add it. The log is public, so never the link.
+29 Dec: Whiff is a Shopify theme now: a FlexyPe session from the bottle's id, and nothing asked of Whiff
+(it refused a runner after about 8 quick cart requests). The switch is PERFUME_FLEXY2,
+so the old one left at 1 can't turn it on."""
 import contextlib, http.server, importlib.util, io, json, os, sys, threading, time, urllib.parse
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
@@ -37,16 +40,20 @@ class H(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         raw = self.rfile.read(int(self.headers.get("Content-Length") or 0)).decode()
         path = urllib.parse.urlparse(self.path).path
-        if path == "/whiff/api/checkout":
+        if path == "/fx/v1/public/session":
             time.sleep(MODE.get("slow", 0))
+            d = json.loads(raw)
             with lock:
-                CALLS.append(("checkout", path, json.loads(raw)))
-            if MODE.get("site") == "429":
-                return self._send({"error": "Too many requests"}, 429)
-            if MODE.get("site") == "error":
-                return self._send({"error": f"Session {SID} failed"}, 500)
-            return self._send({"success": True, "checkoutUrl": f"https://checkout.flexype.in/?session={SID}",
-                               "sessionId": SID, "provider": MODE.get("provider", "flexype")})
+                CALLS.append(("checkout", path, d))
+            if MODE.get("api"):
+                return self._send({"status": "failure", "error": {"message": f"Session {SID} failed"}}, MODE["api"])
+            if "data" not in d:          # as the real one, 29 Dec
+                return self._send({"status": "failure", "error": {"message": "Invalid Request"}}, 400)
+            return self._send({"status": "success", "data": {"session_id": SID, "merchant_id": "m"}})
+        if path.startswith("/whiff/"):
+            with lock:
+                CALLS.append(("whiff", path, None))
+            return self._send({}, 404)
         _, bot, meth = path.rsplit("/", 2)
         q = {k: v[0] for k, v in urllib.parse.parse_qs(raw).items()}
         with lock:
@@ -71,9 +78,9 @@ os.environ.pop("PERFUME_WATCHES", None)
 
 
 def load(flexy=None):
-    os.environ.pop("PERFUME_FLEXY", None)
+    os.environ.pop("PERFUME_FLEXY2", None)
     if flexy is not None:
-        os.environ["PERFUME_FLEXY"] = flexy
+        os.environ["PERFUME_FLEXY2"] = flexy
     spec = importlib.util.spec_from_file_location("perfume_under_test", SRC)
     pf = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(pf)
@@ -129,11 +136,10 @@ check("off: the alert is the usual one and is never edited",
 check("the alert goes out first and isn't held up by a slow site",
       took < 1 and [c[0] for c in calls if c[0] in ("sendMessage", "checkout")] == ["sendMessage", "checkout"],
       (took, calls))
-body = (of(calls, "checkout") or [(0, 0, {})])[0][2]
-check("asks for the one bottle, like the site's Buy Now",
-      body.get("returnUrl") == f"{BASE}/whiff/cart" and body.get("items") == [
-          {"slug": "kaaf-partial", "name": "Ahmed Al Maghribi KAAF Partial", "size": "20 ML", "price": 1139.0,
-           "quantity": 1, "shopifyVariantId": "gid://shopify/ProductVariant/555"}], body)
+body = (of(calls, "checkout") or [(0, 0, {})])[0][2].get("data") or {}
+check("asks for the one bottle", body.get("items") == [{"variant_id": 555, "quantity": 1}]
+      and body.get("shop_domain") == f"127.0.0.1:{srv.server_port}", body)
+check("nothing is asked of Whiff itself", not of(calls, "whiff"), calls)
 check("logs that it works, with the price", "shadow: FlexyPe link works (" in log and "₹1,139)" in log, log)
 check("the public log never has the link", SID not in log and "flx_s" not in log, log)
 
@@ -150,10 +156,8 @@ _, calls, log = run(pf, gift=[{"title": "Middle Eastern Perfume Vial", "variant_
 check("a free gift beside the bottle is fine", "shadow: FlexyPe link works (" in log and "₹1,139)" in log, log)
 _, calls, log = run(pf, gone=True)
 check("sold out there: no link", NO in log and "sold out there already)" in log, log)
-_, calls, log = run(pf, provider="shopify")
-check("the site fell back to Shopify: no link", NO in log and " s, shopify)" in log, log)
-_, calls, log = run(pf, site="error")
-check("ids in an error text are hidden", NO in log and "Session … failed)" in log and SID not in log, log)
+_, calls, log = run(pf, api=500)
+check("FlexyPe has an error: logged without ids", NO in log and "HTTP 500)" in log and SID not in log, log)
 
 # only for one Whiff Culture bottle at a time
 _, calls, log = run(pf, whiff=False)
@@ -164,10 +168,15 @@ _, calls, log = run(pf, n=6)
 check("one message listing many: not asked", not of(calls, "checkout") and len(of(calls, "sendMessage")) == 1, calls)
 
 # a refusal rests it, the alerts carry on
-_, calls, log = run(pf, site="429")
-check("refused: logged", NO in log and "Too many requests)" in log, log)
+_, calls, log = run(pf, api=429)
+check("refused: logged", NO in log and "HTTP 429)" in log, log)
+check("refused: the stock question isn't paused", pf._flexy_rest[0] == 0, pf._flexy_rest)
 _, calls, log = run(pf)
 check("refused: rests, alerts still go", not of(calls, "checkout") and len(of(calls, "sendMessage")) == 1, calls)
+
+os.environ["PERFUME_FLEXY"] = "1"
+check("the old switch left on doesn't turn it on", load().FLEXY is False)
+os.environ.pop("PERFUME_FLEXY")
 
 # on: the alert that was sent gets the link added
 pf = load("1")
@@ -185,7 +194,7 @@ check("on: with several alerts, each link lands in its own message",
       len(sent) == 3 and sorted(c[2]["text"].split("\n")[1] for c in edits) == [f"{P['title']} {i}" for i in range(3)]
       and len({c[2]["message_id"] for c in edits}) == 3
       and all(TITLE_OF[c[2]["message_id"]] == c[2]["text"].split("\n")[1] for c in edits), (sent, edits))
-_, calls, log = run(pf, site="error")
+_, calls, log = run(pf, api=500)
 check("on: no link, no edit, the alert stays", len(of(calls, "sendMessage")) == 1 and not of(calls, "editMessageText")
       and "whiff-partials: no FlexyPe link (" in log, (calls, log))
 _, calls, log = run(pf, down=("bot111:perfume",))

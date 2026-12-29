@@ -4,6 +4,8 @@ the next run read the page 23 s later and Khadlaj SHIYAAKA SHADOW came in then. 
 stay on while the fast lane had news in the last PERFUME_BURST_STAY_NEWS_S. Off (default): only a shadow line."""
 import http.server, json, os, subprocess, sys, threading, time, urllib.parse
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 T0, SENT = [0.0], []
 LENGTH = 5

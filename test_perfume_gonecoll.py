@@ -2,6 +2,8 @@
 """A deleted Shopify collection reads as gone (404), not as an empty list (22 Dec: Scentira clearance)."""
 import importlib.util, json, os, sys
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 PATH = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 os.environ.pop("PERFUME_WATCHES", None)
 spec = importlib.util.spec_from_file_location("pf", PATH)

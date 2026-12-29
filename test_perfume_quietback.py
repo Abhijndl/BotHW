@@ -4,6 +4,8 @@ PERFUME_QUIET_BACK_S is off by default (alerts unchanged, shadow log only); when
 a back alert that soon after the item's last alert. Sell-outs are logged."""
 import importlib.util, io, os, sys, contextlib
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 
 

@@ -2,6 +2,8 @@
 """Early hand-over when several stores refuse the runner at once (17 Dec: 5 runs lost ~1 min each)."""
 import contextlib, importlib.util, io, os, sys
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 PATH = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 
 

@@ -2,6 +2,8 @@
 """Perfume alerts: a one-tap Shopify checkout link for the one bottle on offer."""
 import importlib.util, os, sys
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 os.environ.update({"PERFUME_BOT_TOKEN": "", "TELEGRAM_BOT_TOKEN": "", "TELEGRAM_CHAT_ID": "",
                    "PERFUME_CODES": "scentoria.co.in=SCENT10, www.sniff.co.in=SNF5"})
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"

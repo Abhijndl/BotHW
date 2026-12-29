@@ -4,6 +4,8 @@ says 429 from the first request. With PERFUME_IP_BLOCK_SITES=3 the run hands ove
 instead of about 45 s later. One shop refusing, or three hand-overs already, changes nothing. Times are 1/10."""
 import http.server, json, os, subprocess, sys, threading, time, urllib.parse
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 REFUSE, SEEN = set(), []
 lock = threading.Lock()

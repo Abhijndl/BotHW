@@ -2,6 +2,8 @@
 """Whiff Culture's new site: the Next.js reader, against a fake store and a fake Telegram."""
 import email.utils, hashlib, http.server, json, os, subprocess, sys, threading, time, urllib.parse
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 LOG = []
 SENT = []
 SENT_T = []

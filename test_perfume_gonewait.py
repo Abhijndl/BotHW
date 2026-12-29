@@ -2,6 +2,8 @@
 """A gone (404) page is rechecked every few minutes, not every 30 s (22 Dec: Scentira clearance, 2,798 failed reads)."""
 import contextlib, importlib.util, io, json, os, sys, tempfile
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 PATH = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 tmp = tempfile.mkdtemp()
 os.environ.update({

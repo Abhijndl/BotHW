@@ -3,6 +3,8 @@
 without saving. The last save of a run is now retried."""
 import contextlib, importlib.util, io, os, sys
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 os.environ.pop("PERFUME_WATCHES", None)
 os.environ["PERFUME_STATE_BRANCH"] = "perfume-state"

@@ -3,6 +3,8 @@
 Accept-Language header, so the bot read the whole store as sold out for ten hours."""
 import http.server, importlib.util, json, os, sys, tempfile, threading
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/bothw/perfume.py"
 tmp = tempfile.mkdtemp()
 os.environ.update(PERFUME_STATE=os.path.join(tmp, "perfume.json"), PERFUME_STATE_BRANCH="")

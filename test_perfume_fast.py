@@ -2,6 +2,8 @@
 """The perfume watcher's fast lane, against fake stores and a fake Telegram."""
 import http.server, json, os, subprocess, sys, threading, time, urllib.parse
 
+os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
+
 LOG = []          # (time, path)
 STATE = {"fast": [{"id": i, "title": f"Partial {i}", "available": True} for i in range(1, 6)], "sent": []}
 lock = threading.Lock()
