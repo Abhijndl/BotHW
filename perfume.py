@@ -66,7 +66,6 @@ WATCHES = [
       live=f"{WHIFF_SHOP}/collections/testers"),
     W("scentoria-deals", "Scentoria", SCENTORIA, "deals-of-the-week", "hot deals", "NEW HOT DEAL", 30),
     W("scentoria-festive", "Scentoria", SCENTORIA, "festive-sale", "festive sale", "NEW IN FESTIVE SALE", 30),
-    W("scentira-clearance", "Scentira", SCENTIRA, "clearance", "clearance", "NEW IN CLEARANCE", 30),
     W("scentira-offers", "Scentira", SCENTIRA, "new-offers", "offers", "NEW OFFER", 30),
     W("sillage-steals", "Sillage", SILLAGE, "clearance-sale", "clearance", "NEW IN CLEARANCE", 30),
     W("sillage-sale", "Sillage", SILLAGE, "sale", "sale", "NEW IN SALE", 30),
@@ -545,11 +544,12 @@ def link(w, p, vs):
 
 CHECKOUT = os.getenv("PERFUME_CHECKOUT", "true").lower() == "true"
 # off by default: 1 adds Whiff Culture's own checkout (FlexyPe) to its alerts
-FLEXY = os.getenv("PERFUME_FLEXY", "0") == "1"
+FLEXY = os.getenv("PERFUME_FLEXY2", "0") == "1"      # new name: the old one was left on in the workflow
 FLEXY_SHADOW = os.getenv("PERFUME_FLEXY_SHADOW", "1") == "1"   # only makes the link and logs if it works
 FLEXY_API = os.getenv("FLEXY_API", "https://api.flexype.in").rstrip("/")
 FLEXY_REST = 600      # no new links for this long after a refusal
-_flexy_rest = [0.0]
+_flexy_rest = [0.0]   # the stock question
+_link_rest = [0.0]    # the FlexyPe link, apart so it can't pause the stock question
 # codes per shop, e.g. "scentoria.co.in=CODE,www.scentira.in=CODE2"
 CODES = {k.strip().lower().removeprefix("www."): re.sub(r"[^A-Za-z0-9_-]", "", v)
          for k, _, v in (x.partition("=") for x in re.split(r"[\s,;]+", os.getenv("PERFUME_CODES", "")) if "=" in x)}
@@ -591,23 +591,23 @@ def one_bottle(w, p, vs):
 
 def flexy_link(w, p, v):
     """The site's own Buy Now for this one bottle: (link, total it shows) or (None, why not)."""
-    item = {"slug": p["handle"], "name": p["title"].strip(), "size": vname(v), "price": num(v.get("price")),
-            "quantity": 1, "shopifyVariantId": f"gid://shopify/ProductVariant/{v['id']}"}
-    code, d = post_json(f"{w['site']}/api/checkout", {"items": [item], "returnUrl": f"{w['site']}/cart"})
-    if f"HTTP {code}" in REFUSED:
-        _flexy_rest[0] = time.time() + FLEXY_REST
-    sid = str(d.get("sessionId") or "")
-    if d.get("provider") != "flexype" or not re.fullmatch(r"[\w-]{8,128}", sid):
-        why = str(d.get("error") or d.get("provider") or f"HTTP {code}")
-        if d.get("outOfStockSlugs") or re.search(r"sold out|out of stock", why, re.I):
-            return None, GONE
-        return None, re.sub(r"[\w-]{20,}", "…", why)[:80]      # goes to the public log: no ids
+    def no(why):
+        if why in REFUSED:
+            _link_rest[0] = time.time() + FLEXY_REST
+        return None, why
+    code, d = post_json(f"{FLEXY_API}/v1/public/session", {"data": {       # the id is enough: nothing asked of Whiff
+        "shop_domain": urllib.parse.urlparse(w["live"]).netloc, "items": [{"variant_id": v["id"], "quantity": 1}],
+        "attributes": {}, "note": "", "country_code": "IN", "redirect_url": f"{w['site']}/products/{p['handle']}"}})
+    data = d.get("data")
+    sid = str(data.get("session_id") or "") if isinstance(data, dict) else ""
+    if not re.fullmatch(r"[\w-]{8,128}", sid):
+        return no(f"HTTP {code}" if code != 200 else "no session")
     s, why = read_json(f"{FLEXY_API}/v1/public/session/{sid}?source=CHECKOUT")
     data = (s or {}).get("data") or {}
     # bigger orders also get a free vial, so look for the bottle
     it = next((x for x in data.get("items") or [] if str(x.get("variant_id")) == str(v["id"])), None)
     if it is None:
-        return None, why or "it opened without this bottle"
+        return no(why or "it opened without this bottle")
     if it.get("out_of_stock"):
         return None, GONE
     return f"{w['site']}/products/{p['handle']}?flx_s={sid}", num((data.get("pricing") or {}).get("total_payable"))
@@ -1255,7 +1255,7 @@ def flexy_job(w, kind, p, vs, v, msg):
 def flexy_later(w, kind, p, vs, msg):
     """Runs beside the watcher once the alert is out, so it can't hold an alert up."""
     v = one_bottle(w, p, vs)
-    if (FLEXY or FLEXY_SHADOW) and v and time.time() >= _flexy_rest[0]:
+    if (FLEXY or FLEXY_SHADOW) and v and w.get("live") and time.time() >= _link_rest[0]:
         threading.Thread(target=flexy_job, args=(w, kind, p, vs, v, msg), name="flexy", daemon=True).start()
 
 

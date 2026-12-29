@@ -51,5 +51,5 @@ jobs:
           # on since 24 Dec, "0" turns one off
           PERFUME_BACK_ASK_S: "60"       # back within 60 s of selling out: ask the shop's checkout first
           PERFUME_IP_BLOCK_SITES: "3"    # 3 shops refusing a runner: hand over at once
-          PERFUME_FLEXY: "1"             # FlexyPe checkout link in Whiff Culture alerts
+          PERFUME_FLEXY2: "0"            # 1 adds the FlexyPe checkout link to Whiff alerts; 0 only logs it
         run: python3 perfume.py
