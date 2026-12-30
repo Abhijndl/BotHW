@@ -1,41 +1,24 @@
-#!/usr/bin/env python3
-"""The bot's id-only flexy_link live, then the link in Chrome with the US region lookup blocked. No order is placed."""
-import re, subprocess, sys, time
-import perfume_new as P
-mask = lambda s: re.sub(r"[A-Za-z0-9_-]{20,}", "…", str(s))
-w = next(x for x in P.WATCHES if x["id"] == "whiff-partials")
-rows, why = P.fetch_live(w)
-good = [p for p in rows if P.one_bottle(w, p, p["variants"])][:10]
-gone = [p for p in rows if not P.available(p["variants"]) and len(p["variants"]) == 1][:5]
-url = None
-for p in good + gone:
-    v, t = p["variants"][0], time.time()
-    u, got = P.flexy_link(w, p, v)
-    print("list in stock" if p in good else "list sold out", "|", p["title"], "| link", bool(u), "|", got, "| price", v["price"], f"| {time.time() - t:.1f}s")
-    url = url or u
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "playwright"], check=True)
-from playwright.sync_api import sync_playwright
-with sync_playwright() as pw:
-    b = pw.chromium.launch(channel="chrome")
-    for label, u in (("link", url), ("button", url.split("?")[0])):
-        c = b.new_context(viewport={"width": 390, "height": 844}, locale="en-IN", timezone_id="Asia/Kolkata")
-        c.route("**/browsing_context_suggestions.json*", lambda r: r.abort())
-        pg = c.new_page()
-        pg.on("framenavigated", lambda f: print("    nav", "main" if f == f.page.main_frame else "frame", mask(f.url)[:120]) if f == f.page.main_frame or "flexype" in f.url else None)
-        pg.on("response", lambda r: print("    api", r.status, r.request.method, mask(r.url)[:120]) if "api.flexype" in r.url else None)
-        r = pg.goto(u, wait_until="load", timeout=60000)
-        print("==", label, r.status, pg.title()[:80])
-        pg.wait_for_timeout(8000)
-        if label == "button":
-            try:
-                pg.click("#wc-pdp-buy-now", timeout=8000)
-            except Exception as e:
-                print("  click", type(e).__name__)
-        pg.wait_for_timeout(12000)
-        for f in pg.frames:
-            if "flexype" in f.url:
-                try:
-                    print("  frame", mask(f.url)[:110], "|", mask(f.inner_text("body", timeout=3000)[:400].replace("\n", " / ")))
-                except Exception as e:
-                    print("  frame", mask(f.url)[:110], type(e).__name__)
-    b.close()
+import json, urllib.request, time
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36", "Accept": "application/json,text/html,*/*"}
+def get(u):
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25)
+        return r.status, r.read()
+    except Exception as e:
+        return getattr(e, "code", type(e).__name__), getattr(e, "read", lambda: b"")() if hasattr(e, "read") else b""
+S = "https://www.sovereignscents.in"
+for q in ["partials=only&limit=1000&page=1", "limit=50&page=1", "collection=partials&limit=200", "category=partials&limit=200"]:
+    c, b = get(f"{S}/api/products?{q}")
+    print("API", q, c, len(b))
+    try:
+        d = json.loads(b); ps = d.get("products") if isinstance(d, dict) else d
+        print("  keys", list(d.keys())[:12] if isinstance(d, dict) else type(d).__name__, "n", len(ps) if isinstance(ps, list) else None, "pag", d.get("pagination") if isinstance(d, dict) else None)
+        if isinstance(ps, list):
+            for p in ps[:6]:
+                print("   ", {k: p.get(k) for k in ("name", "brand", "inStock", "category", "collection", "type", "isPartial", "tags")})
+            if ps: print("   allkeys", sorted(ps[0].keys()))
+    except Exception as e:
+        print("  notjson", b[:200])
+c, b = get(f"{S}/shop?collection=partials"); print("PAGE", c, len(b), b.count(b"artial"))
+c, b = get(f"{S}/"); print("HOME", c, len(b))
+import re; print(sorted(set(re.findall(rb'/api/[a-zA-Z0-9_/?=&-]+', b)))[:30])
