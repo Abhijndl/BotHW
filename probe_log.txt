@@ -1,25 +1,23 @@
-API partials=only&limit=1000&page=1 200 120
-  keys ['success', 'products', 'pagination'] n 0 pag {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 1000, 'hasMore': False}
-API limit=50&page=1 200 43199
-  keys ['success', 'products', 'pagination'] n 50 pag {'currentPage': 1, 'totalPages': 32, 'totalCount': 1588, 'limit': 50, 'hasMore': True}
-    {'name': 'Club De Nuit Timeless', 'brand': 'Armaf', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Lunar Blush', 'brand': 'Riiffs', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Lunar Pulse', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Taif', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Paradoxe Sweet Chemistry', 'brand': 'Prada', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
-    {'name': 'Eilish No.1', 'brand': 'BILLIE EILISH', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
-   allkeys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
-API collection=partials&limit=200 200 175959
-  keys ['success', 'products', 'pagination'] n 200 pag {'currentPage': 1, 'totalPages': 8, 'totalCount': 1588, 'limit': 200, 'hasMore': True}
-    {'name': 'Club De Nuit Timeless', 'brand': 'Armaf', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Lunar Blush', 'brand': 'Riiffs', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Lunar Pulse', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Taif', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
-    {'name': 'Paradoxe Sweet Chemistry', 'brand': 'Prada', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
-    {'name': 'Eilish No.1', 'brand': 'BILLIE EILISH', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
-   allkeys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
-API category=partials&limit=200 200 119
-  keys ['success', 'products', 'pagination'] n 0 pag {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 200, 'hasMore': False}
-PAGE 200 16373 0
-HOME 200 50132
-[]
+isPartial=true&limit=50 1588 0
+partials=true&limit=50 1588 0
+partial=only&limit=50 1588 0
+partials=only&limit=50 0 0
+partials=include&limit=50 1588 0
+type=Partial&limit=50 0 0
+includePartials=true&limit=50 1588 0
+total 1588 isPartial 0 cloneOf 686 namePartial 0 disabled 80
+   Arabiyat Prestige | Qissat Al Najah Nedawi None True True False 95 2026-12-30T01:17:54.141Z ['3ml', '5ml', '8ml']
+   French Avenue | Amber Empire None True True False 22 2026-12-30T01:17:54.073Z ['3ml', '5ml', '8ml']
+   Maison Alhambra | Opulence Leather None True True False 64 2026-12-30T01:17:54.005Z ['3ml', '5ml', '8ml']
+   Paris Corner | Blend Afgano None True True False 69 2026-12-30T01:17:53.938Z ['5ml', '8ml', '10ml']
+   Rasasi | Hawas OG None True True False 9 2026-12-30T01:17:53.733Z ['3ml', '5ml', '8ml']
+   Armaf | Club de Nuit  Sillage None True True False 82 2026-12-30T00:09:20.702Z ['3ml', '5ml', '8ml']
+   Rasasi | Hawas Black None True True False 42 2026-12-30T00:09:20.635Z ['3ml', '5ml', '8ml']
+   Ahmed Al Maghribi | Blue None True True False 85 2026-12-30T00:09:20.500Z ['3ml', '5ml', '8ml']
+   Khadlaj | Titan None True True False 22 2026-12-29T23:09:14.305Z ['3ml', '5ml', '8ml']
+   Afnan | Supremacy Collector's Edition None True True False 328 2026-12-29T23:09:14.238Z ['3ml', '5ml', '8ml']
+   Armaf | Club de Nuit Intense Man EDT False True True False 58 2026-12-29T23:09:14.171Z ['3ml', '5ml', '8ml']
+   Rasasi | Hawas Ice None True True False 2730 2026-12-29T23:09:14.104Z ['3ml', '5ml', '8ml']
+   Ahmed Al Maghribi | Kaaf None True True False 1 2026-12-29T21:33:25.875Z ['3ml', '5ml', '8ml']
+   Afnan | Supremacy Not Only Intense(SNOI) None True True False 10 2026-12-29T20:32:50.378Z ['3ml', '5ml', '8ml']
+   French Avenue | Liquid Brun None True True False 7 2026-12-29T20:32:50.312Z ['3ml', '5ml', '8ml']
