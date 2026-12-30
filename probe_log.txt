@@ -1,34 +1,25 @@
-list in stock | Rasasi HAWAS Partial | link True | 1069.0 | price 1069.00 | 0.8s
-list in stock | Lattafa ANGHAM SECOND SONG Partial | link True | 1069.0 | price 1069.00 | 0.7s
-list in stock | Paris Corner KHAIR PEACH DELULU Partial | link True | 829.0 | price 829.00 | 0.8s
-list in stock | Khadlaj ICON Partial | link True | 1119.0 | price 1119.00 | 0.7s
-list in stock | Rue Broca THEOREME Partial | link True | 829.0 | price 829.00 | 0.7s
-list in stock | Lattafa ECLAIRE Partial | link True | 1089.0 | price 1089.00 | 0.7s
-list in stock | Lattafa PETRA Partial | link True | 1199.0 | price 1199.00 | 0.6s
-list in stock | Lattafa ATLAS CANYON Partial | link True | 1749.0 | price 1849.00 | 0.7s
-list sold out | Rayhaan NOCTURNO ELIXIR Partial | link False | sold out there already | price 959.00 | 0.7s
-list sold out | Rayhaan PACIFIC AURA Partial | link False | sold out there already | price 959.00 | 0.7s
-list sold out | Rasasi HAWAS ICE Partial | link False | sold out there already | price 1119.00 | 0.7s
-list sold out | Lattafa KHAMRAH Partial | link False | sold out there already | price 1169.00 | 0.7s
-list sold out | Ahmed Al Maghribi KAAF Partial | link False | sold out there already | price 1139.00 | 0.7s
-    nav main https://www.whiffculture.com/products/…?flx_s=…
-    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=IN
-    nav main https://www.whiffculture.com/products/…?flx_s=…
-    nav frame https://checkout.flexype.in/token-sync.html
-    nav frame https://checkout.flexype.in/?_a=0
-== link 200 Rasasi Hawas Partial 20ML – WHIFF CULTURE
-    api 200 GET https://api.flexype.in/v1/public/session/…?source=CHECKOUT
-    api 200 GET https://api.flexype.in/v2/public/checkout/session/…/upselling
-    api 200 GET https://api.flexype.in/v1/public/session/…/coupons
-  frame https://checkout.flexype.in/?_a=0 | Summary / Address / Payments /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Order Summary / 1 item / ₹1,069.00 / Coupons / Gift Card /  / Gift Wrap /  / ₹99 / Add / Contact Details / +91 / Notify me about updates & offers / Fast Shipping / Author
-    nav main https://www.whiffculture.com/products/…
-    api 200 GET https://api.flexype.in/v2/public/checkout/config?shop_domain=0dzeak-1m.myshopify.com&country_code=IN
-    nav frame https://checkout.flexype.in/token-sync.html
-== button 200 Rasasi Hawas Partial 20ML – WHIFF CULTURE
-    nav main https://www.whiffculture.com/products/…
-    nav frame https://checkout.flexype.in/?_a=0
-    api 200 POST https://api.flexype.in/v1/public/session
-    api 200 GET https://api.flexype.in/v1/public/session/…?source=CHECKOUT
-    api 200 GET https://api.flexype.in/v2/public/checkout/session/…/upselling
-    api 200 GET https://api.flexype.in/v1/public/session/…/coupons
-  frame https://checkout.flexype.in/?_a=0 | Summary / Address / Payments /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Welcome to WHIFF CULTURE /  / 100% Authentic Fragrances /  / Trusted by 55,000+ Fragrance Lovers /  / Welcome to WHIFF CULTURE /  / Order Summary / 1 item / ₹1,069.00 / Coupons / Gift Card /  / Gift Wrap /  / ₹99 / Add / Contact Details / +91 / Notify me about updates & offers / Fast Shipping / Author
+API partials=only&limit=1000&page=1 200 120
+  keys ['success', 'products', 'pagination'] n 0 pag {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 1000, 'hasMore': False}
+API limit=50&page=1 200 43199
+  keys ['success', 'products', 'pagination'] n 50 pag {'currentPage': 1, 'totalPages': 32, 'totalCount': 1588, 'limit': 50, 'hasMore': True}
+    {'name': 'Club De Nuit Timeless', 'brand': 'Armaf', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Lunar Blush', 'brand': 'Riiffs', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Lunar Pulse', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Taif', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Paradoxe Sweet Chemistry', 'brand': 'Prada', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
+    {'name': 'Eilish No.1', 'brand': 'BILLIE EILISH', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
+   allkeys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
+API collection=partials&limit=200 200 175959
+  keys ['success', 'products', 'pagination'] n 200 pag {'currentPage': 1, 'totalPages': 8, 'totalCount': 1588, 'limit': 200, 'hasMore': True}
+    {'name': 'Club De Nuit Timeless', 'brand': 'Armaf', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Lunar Blush', 'brand': 'Riiffs', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Lunar Pulse', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Taif', 'brand': 'Riiffs', 'inStock': True, 'category': 'Unisex', 'collection': None, 'type': 'Middle Eastern', 'isPartial': False, 'tags': None}
+    {'name': 'Paradoxe Sweet Chemistry', 'brand': 'Prada', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
+    {'name': 'Eilish No.1', 'brand': 'BILLIE EILISH', 'inStock': True, 'category': 'Women', 'collection': None, 'type': 'Designers', 'isPartial': False, 'tags': None}
+   allkeys ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
+API category=partials&limit=200 200 119
+  keys ['success', 'products', 'pagination'] n 0 pag {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 200, 'hasMore': False}
+PAGE 200 16373 0
+HOME 200 50132
+[]
