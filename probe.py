@@ -1,24 +1,21 @@
-import json, urllib.request, time
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36", "Accept": "application/json,text/html,*/*"}
-def get(u):
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25)
-        return r.status, r.read()
-    except Exception as e:
-        return getattr(e, "code", type(e).__name__), getattr(e, "read", lambda: b"")() if hasattr(e, "read") else b""
+import json, urllib.request
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36", "Accept": "application/json"}
 S = "https://www.sovereignscents.in"
-for q in ["partials=only&limit=1000&page=1", "limit=50&page=1", "collection=partials&limit=200", "category=partials&limit=200"]:
-    c, b = get(f"{S}/api/products?{q}")
-    print("API", q, c, len(b))
+def j(q):
     try:
-        d = json.loads(b); ps = d.get("products") if isinstance(d, dict) else d
-        print("  keys", list(d.keys())[:12] if isinstance(d, dict) else type(d).__name__, "n", len(ps) if isinstance(ps, list) else None, "pag", d.get("pagination") if isinstance(d, dict) else None)
-        if isinstance(ps, list):
-            for p in ps[:6]:
-                print("   ", {k: p.get(k) for k in ("name", "brand", "inStock", "category", "collection", "type", "isPartial", "tags")})
-            if ps: print("   allkeys", sorted(ps[0].keys()))
+        return json.loads(urllib.request.urlopen(urllib.request.Request(f"{S}/api/products?{q}", headers=UA), timeout=40).read())
     except Exception as e:
-        print("  notjson", b[:200])
-c, b = get(f"{S}/shop?collection=partials"); print("PAGE", c, len(b), b.count(b"artial"))
-c, b = get(f"{S}/"); print("HOME", c, len(b))
-import re; print(sorted(set(re.findall(rb'/api/[a-zA-Z0-9_/?=&-]+', b)))[:30])
+        return {"err": repr(e)[:100]}
+for q in ["isPartial=true&limit=50", "partials=true&limit=50", "partial=only&limit=50", "partials=only&limit=50", "partials=include&limit=50", "type=Partial&limit=50", "includePartials=true&limit=50"]:
+    d = j(q); print(q, d.get("err") or (d.get("pagination") or {}).get("totalCount"), sum(1 for p in d.get("products") or [] if p.get("isPartial")))
+allp = []
+for page in range(1, 4):
+    d = j(f"limit=1000&page={page}")
+    ps = d.get("products") or []
+    allp += ps
+    if not (d.get("pagination") or {}).get("hasMore"): break
+print("total", len(allp), "isPartial", sum(1 for p in allp if p.get("isPartial")), "cloneOf", sum(1 for p in allp if p.get("cloneOf")),
+      "namePartial", sum(1 for p in allp if "partial" in str(p.get("name")).lower()), "disabled", sum(1 for p in allp if p.get("manuallyDisabled")))
+part = [p for p in allp if p.get("isPartial") or p.get("cloneOf") or "partial" in str(p.get("name")).lower()]
+for p in sorted(part, key=lambda p: p.get("updatedAt") or "", reverse=True)[:15]:
+    print("  ", p.get("brand"), "|", p.get("name"), p.get("isPartial"), bool(p.get("cloneOf")), p.get("inStock"), p.get("manuallyDisabled"), p.get("totalMl"), p.get("updatedAt"), [s.get("size") for s in p.get("sizes") or []][:3])
