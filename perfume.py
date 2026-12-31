@@ -425,8 +425,7 @@ def fetch(w):
                 _live_fail[w["id"]] = time.time()
             # the site itself is Shopify since 27 Dec: same list, other host
             prods, why = fetch_live({**w, "live": w["site"] + "/collections/" + w["live"].split("/collections/", 1)[1]})
-            if prods is None:
-                prods, why = fetch_next(w)
+            # no Next.js page fallback: it can't read the Shopify theme and hid this read's 429/403
             return ([{**p, "_page": True} for p in prods] if prods is not None else None), why
         return fetch_next(w)
     if w.get("kind") == "odoo":
