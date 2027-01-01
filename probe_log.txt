@@ -1,16 +1,5 @@
-2027-01-01 12:34:25 UTC
-old way: 403 refused (challenge): strict spell
-API | partials, stock only                 | 200 {'a': (196, 15, False)} 6580 bytes 0.25 s, version 2026-10, cost 24, errors []
-API | partials, one size each with price   | 200 {'a': (196, 15, False)} 9654 bytes 0.13 s, version 2026-10, cost 57, errors []
-API | partials, up to 3 sizes              | 200 {'a': (196, 15, False)} 9654 bytes 0.11 s, version 2026-10, cost 79, errors []
-API | all three lists, stock only          | 200 {'a': (196, 15, False), 'b': (79, 62, False), 'c': (227, 56, False)} 16270 bytes 0.22 s, version 2026-10, cost 72, errors []
-
-same stock as the list the bot reads?
-   whiff-partials: list 196/15 in stock, API 196/15 in stock, differences 0 {}
-   whiff-flash: list 79/62 in stock, API 79/62 in stock, differences 0 {}
-   whiff-testers: list 227/56 in stock, API 227/56 in stock, differences 0 {}
-
-API 10 times, 2 s apart
-   ['200:15 0.07s', '200:15 0.10s', '200:15 0.07s', '200:15 0.08s', '200:15 0.08s', '200:15 0.08s', '200:15 0.07s', '200:15 0.07s', '200:15 0.07s', '200:15 0.07s']
-old way: 403 refused (challenge): strict spell
-2027-01-01 12:34:54 UTC
+2027-01-01 12:36:23 UTC
+    1 s, read 1: first 200
+API answers: {'200': 300} | median 0.12 s, slowest 0.46 s
+old way, once a minute: ['403', '403', '403', '403', '403', '403', '403', '403', '403', '403']
+2027-01-01 12:46:23 UTC
