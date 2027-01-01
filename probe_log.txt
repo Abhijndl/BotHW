@@ -1,30 +1,50 @@
-2027-01-01 02:46:16 UTC
-round 1 | whiff myshopify  | no language         | 403, cf-mitigated=challenge
-round 1 | whiff myshopify  | en-IN               | 200, 193 products, 0 in stock
-round 1 | whiff myshopify  | en-IN + country=IN  | 200, 193 products, 11 in stock
-round 1 | whiff www        | no language         | 403, cf-mitigated=challenge
-round 1 | whiff www        | en-IN               | 200, 193 products, 11 in stock
-round 1 | whiff www        | en-IN + country=IN  | 200, 193 products, 11 in stock
-round 1 | scentoria        | no language         | 403, cf-mitigated=challenge
-round 1 | scentoria        | en-IN               | 200, 93 products, 93 in stock
-round 1 | scentira         | no language         | 403, cf-mitigated=challenge
-round 1 | scentira         | en-IN               | 200, 15 products, 13 in stock
-round 1 | sillage          | no language         | 403, cf-mitigated=challenge
-round 1 | sillage          | en-IN               | 200, 45 products, 22 in stock
-round 1 | fheaven          | no language         | 403, cf-mitigated=challenge
-round 1 | fheaven          | en-IN               | 200, 66 products, 45 in stock
-round 2 | whiff myshopify  | en-IN + country=IN  | 200, 193 products, 11 in stock
-round 2 | whiff myshopify  | en-IN               | 200, 193 products, 0 in stock
-round 2 | whiff myshopify  | no language         | 403, cf-mitigated=challenge
-round 2 | whiff www        | en-IN + country=IN  | 200, 193 products, 11 in stock
-round 2 | whiff www        | en-IN               | 200, 193 products, 11 in stock
-round 2 | whiff www        | no language         | 403, cf-mitigated=challenge
-round 2 | scentoria        | en-IN               | 200, 93 products, 93 in stock
-round 2 | scentoria        | no language         | 403, cf-mitigated=challenge
-round 2 | scentira         | en-IN               | 200, 15 products, 13 in stock
-round 2 | scentira         | no language         | 403, cf-mitigated=challenge
-round 2 | sillage          | en-IN               | 200, 45 products, 22 in stock
-round 2 | sillage          | no language         | 403, cf-mitigated=challenge
-round 2 | fheaven          | en-IN               | 200, 66 products, 45 in stock
-round 2 | fheaven          | no language         | 403, cf-mitigated=challenge
-2027-01-01 02:46:46 UTC
+2027-01-01 02:49:09 UTC
+partial-sale  | shop, no language  | 193 products, 11 in stock (0.19 s)
+       {'cf-cache-status': 'DYNAMIC', 'content-language': 'en-IN', 'powered-by': 'Shopify', 'cdn-cache-control': 'no-cache, no-store', 'vary': 'Accept, Accept-Encoding', 'server-timing': 'processing;dur=13, db;dur=5, asn;desc="8075", edge;desc="MSP", country;desc="US", servedBy;desc="kbz8", requestID;desc="'}
+partial-sale  | shop, en-IN + IN   | 193 products, 11 in stock (0.13 s)
+       {'cf-cache-status': 'DYNAMIC', 'content-language': 'en-IN', 'powered-by': 'Shopify', 'cdn-cache-control': 'no-cache, no-store', 'vary': 'Accept, Accept-Encoding', 'server-timing': 'processing;dur=9, db;dur=3, asn;desc="8075", edge;desc="MSP", country;desc="US", servedBy;desc="665w", requestID;desc="2'}
+partial-sale  | www, en-IN         | 193 products, 11 in stock (0.27 s)
+       {'cf-cache-status': 'DYNAMIC', 'content-language': 'en-IN', 'powered-by': 'Shopify', 'cdn-cache-control': 'no-cache, no-store', 'vary': 'Accept, Accept-Encoding', 'server-timing': 'processing;dur=61, db;dur=35, asn;desc="8075", edge;desc="MSP", country;desc="US", servedBy;desc="k985", requestID;desc='}
+partial-sale  | www, en-IN + IN    | 193 products, 11 in stock (0.17 s)
+       {'cf-cache-status': 'DYNAMIC', 'content-language': 'en-IN', 'powered-by': 'Shopify', 'cdn-cache-control': 'no-cache, no-store', 'vary': 'Accept, Accept-Encoding', 'server-timing': 'processing;dur=55, db;dur=38, asn;desc="8075", edge;desc="MSP", country;desc="US", servedBy;desc="zkt2", requestID;desc='}
+flash-sale    | shop, no language  | 79 products, 62 in stock (0.15 s)
+flash-sale    | shop, en-IN + IN   | 79 products, 62 in stock (0.12 s)
+flash-sale    | www, en-IN         | 79 products, 62 in stock (0.14 s)
+flash-sale    | www, en-IN + IN    | 79 products, 62 in stock (0.15 s)
+testers       | shop, no language  | 226 products, 55 in stock (0.15 s)
+testers       | shop, en-IN + IN   | 226 products, 55 in stock (0.14 s)
+testers       | www, en-IN         | 226 products, 55 in stock (0.18 s)
+testers       | www, en-IN + IN    | 226 products, 55 in stock (0.18 s)
+
+same read 12 times, 2 s apart (shop, en-IN + IN)
+   in stock each time: ['11', '11', '11', '11', '11', '11', '11', '11', '11', '11', '11', '11']
+
+cart question (an anonymous empty cart, one bottle)
+   in stock, no language  | 200 items=1  (0.54 s)
+   in stock, en-IN        | 200 items=1  (0.46 s)
+   sold out, en-IN        | 422 items=0 The product 'Rayhaan NOCTURNO ELIXIR Partial - 20 ML' is already sold out. (0.47 s)
+
+robots.txt
+429 <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verifying your connection...</title>
+
+    <style type="text/css">
+        *{box-sizing:border-box;margin:0;padding:0}html{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#FFF;font-size:62.5%;color:#303030;min-height:100%}body{padding:0;margin:0;line-height:2.7rem}a{color:#303030;border-bottom:1px solid #303030;text-decoration:none;padding-bottom:1rem;transition:border-color 0.2s ease-in}svg{width:40%}a:hover{border-bottom-color:#A9A9A9}h1{font-weight:400;margin:0 0 1.4rem 0}p{font-size:1.5rem;margin:0}.page{padding:4rem 3.5rem;margin:0;display:flex;min-height:100vh;flex-direction:column}.text-container--main{flex:1;display:flex;align-items:start;margin-bottom:1.6rem;margin:auto}.action{border:1px solid #A9A9A9;padding:1.2rem 2.5rem;border-radius:6px;text-decoration:none;margin-top:1.6rem;display:inline-block;font-size:1.5rem;transition:border-color 0.2s ease-in}.action:hover{border-color:#000}@media all and (min-width:500px){.text-container--main{align-items:start}.page{padding:7.5rem 10.5rem}}
+    </style>
+<meta http-equiv="refresh" content="360"></head>
+
+<body>
+  <div class="page">
+    <div class="text-container text-container--main">
+      <div>
+        <h1 data-i18n="content-title">Your connection needs to be verified before you can proceed</h1>
+        <div class="cf-injected-html"><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Ct4Bkd7w8FErlafKLvwhM1iXxceZQZMfi026ZFo8sl6QO24Dc7ypINXYN2h-Eg0YYOnrbUf21po9_7_t6It0ceLfYv0nitqhHj78DMjsLnp_1ozGxiw98GsBsE0xHIqs',cITimeS: '1798771789',cRay: 'a72e36870c79f6da',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/robots.txt?__cf_chl_tk=Clz8aCVVqk3Sq-QPXo_PKzyiMA55H8jyMPEZT61ZZfBvxncecMsYVenWiN6tmaTujES5WZcDHbqYvO4x7QZoY4T17lvakZ-SDZcyHrL20KhhxaFAthrC6WdUZ0GbVkKvuBv8VDp-CQliplZJwDRBmp6tufxk7EZepA",cvId: '3',cZone: 'www.whiffculture.com',fa:"/robots.txt?__cf_chl_f_tk=Clz8aCVVqk3Sq-QPXo_PKzyiMA55H8jyMPEZT61ZZfBvxncecMsYVenWiN6tmaTujES5WZcDHbqYvO4x7QZoY4T17lvakZ-SDZcyHrL20KhhxaFAthrC6WdUZ0GbVkKvuBv8VDp-CQliplZJwDRBmp6tufxk7EZepA",md: 'CgMcf-uymIFTKKkx8F3PsubGlH9RTuQFIEZ1AST-G-nOBHOJo1zO3Wj8RrNoqH1RuCKdr8ij4ryIhRwi3st11LYoAGAbFALYfSOTwo7JECTC22YJ-WKi_i4zKmia_F_0BATzNW2sZkC_fzPW3qwuExHXD0qXCtuW2SL8bU2s1_dweOEcw4mNBW8rTnBpaj0q-VXrk9IVH8c0i
+
+terms
+429 132 chars; lines naming bots or automation:
+
+2027-01-01 02:49:49 UTC
