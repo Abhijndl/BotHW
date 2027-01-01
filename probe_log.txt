@@ -1,8 +1,341 @@
-shop partial-sale: 200 0.11s products 193 available 13 {'Content-Type': 'application/json; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare'}
-www  partial-sale: 200 0.15s products 193 available 13 {'Content-Type': 'application/json; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare'}
-shop partial-sale: 200 0.10s products 193 available 13 {'Content-Type': 'application/json; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare'}
-www  partial-sale: 200 0.09s products 193 available 13 {'Content-Type': 'application/json; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare'}
-shop partial-sale: 200 0.09s products 193 available 13 {'Content-Type': 'application/json; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare'}
-www  partial-sale: 200 0.09s products 193 available 13 {'Content-Type': 'application/json; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare'}
-www page partial-bottles RSC: 200 0.27s not json; initialProducts=False; head='<!doctype html>\n<html class="no-js" lang="en">\n  <head><script data-source-attribution="shopify.exit_interstitial">(()=>{var p=Function.prototype.bind' {'Content-Type': 'text/html; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Cache-Control': 'private, max-age=0, must-revalidate', 'Server': 'cloudflare'}
-www page partial-sale RSC: 200 0.17s not json; initialProducts=False; head='<!doctype html>\n<html class="no-js" lang="en">\n  <head><script data-source-attribution="shopify.exit_interstitial">(()=>{var p=Function.prototype.bind' {'Content-Type': 'text/html; charset=utf-8', 'cf-cache-status': 'DYNAMIC', 'Cache-Control': 'private, max-age=0, must-revalidate', 'Server': 'cloudflare'}
+2027-01-01 02:45:00 UTC
+
+== whiff list, myshopify: 403 in 0.05s, 10989 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f745d4675c2"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f745d4675c2-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff list, www: 403 in 0.13s, 10977 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f753f6e570b"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f753f6e570b-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff home page: 403 in 0.03s, 10766 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f7569bcc66f"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f7569bcc66f-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff partials page: 403 in 0.03s, 10864 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f759f28b12d"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f759f28b12d-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff cart.js: 403 in 0.03s, 10797 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f75cfd2ded9"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f75cfd2ded9-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff robots.txt: 403 in 0.03s, 10806 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f75facf6838"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f75facf6838-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff terms: 403 in 0.03s, 10875 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f762cb776e5"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f762cb776e5-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== https://www.scentoria.co.in: 403 in 0.07s, 10867 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f76ae3bd7dd"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f76ae3bd7dd-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== https://www.scentira.in: 403 in 0.06s, 10859 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f770d70908e"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f770d70908e-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== https://www.sillageperfumes.in: 403 in 0.06s, 10872 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f776b901300"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f776b901300-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== https://www.fragranceheaven.in: 403 in 0.07s, 10882 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f77b8bc86ca"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    vary = accept-encoding
+    cf-cache-status = DYNAMIC
+    CF-RAY = a72e2f77b8bc86ca-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+== whiff list, myshopify, again: 403 in 0.03s, 10988 bytes, title='Verifying your connection...'
+    Date = Fri, 01 Jan 2027 02:45:00 GMT
+    Content-Type = text/html; charset=UTF-8
+    Transfer-Encoding = chunked
+    Connection = close
+    Accept-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cf-Mitigated = challenge
+    X-Frame-Options = SAMEORIGIN
+    Server = cloudflare
+    Critical-Ch = Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+    Cross-Origin-Embedder-Policy = require-corp
+    Cross-Origin-Opener-Policy = same-origin
+    Cross-Origin-Resource-Policy = same-origin
+    Origin-Agent-Cluster = ?1
+    Permissions-Policy = accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+    Referrer-Policy = same-origin
+    Server-Timing = chlray;desc="a72e2f77f8ecf570"
+    X-Content-Type-Options = nosniff
+    Report-To = (hidden)
+    Nel = (hidden)
+    X-XSS-Protection = 1; mode=block
+    X-Permitted-Cross-Domain-Policies = none
+    X-Download-Options = noopen
+    Content-Encoding = gzip
+    CF-RAY = a72e2f77f8ecf570-SEA
+    alt-svc = h3=":443"; ma=86400
+    text: Verifying your connection... Your connection needs to be verified before you can proceed Enable JavaScript and cookies to continue
+
+2027-01-01 02:45:00 UTC
