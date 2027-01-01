@@ -1,57 +1,39 @@
-import gzip, html, re, time, urllib.request, urllib.error
-# why Whiff answers 403: one look at each page while the bot is being refused (12 requests in all)
+import gzip, json, time, urllib.request, urllib.error
+# is the bot check about one header? same runner, same minute, with and without Accept-Language
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
-WWW, SHOP = "https://www.whiffculture.com", "https://0dzeak-1m.myshopify.com"
+LANG = {"Accept-Language": "en-IN,en;q=0.9"}
+WHIFF = "collections/partial-sale/products.json?limit=250"
+LISTS = [("whiff myshopify", "https://0dzeak-1m.myshopify.com/" + WHIFF), ("whiff www", "https://www.whiffculture.com/" + WHIFF),
+         ("scentoria", "https://www.scentoria.co.in/collections/partials/products.json?limit=250"),
+         ("scentira", "https://www.scentira.in/collections/new-offers/products.json?limit=250"),
+         ("sillage", "https://www.sillageperfumes.in/collections/sale/products.json?limit=250"),
+         ("fheaven", "https://www.fragranceheaven.in/collections/miniatures/products.json?limit=250")]
+WAYS = [("no language", {}, ""), ("en-IN", LANG, ""), ("en-IN + country=IN", LANG, "&country=IN")]
 
 
-def get(url, accept):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip"})
-    t = time.time()
+def read(url, hd):
+    req = urllib.request.Request(f"{url}&_={int(time.time() * 1000)}",
+                                 headers={"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip", **hd})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            code, body, h = r.status, r.read(), r.headers.items()
+            body = r.read()
+            if "gzip" in (r.headers.get("Content-Encoding") or ""):
+                body = gzip.decompress(body)
+            ps = json.loads(body)["products"]
+            return f"200, {len(ps)} products, {sum(any(v.get('available') for v in p['variants']) for p in ps)} in stock"
     except urllib.error.HTTPError as e:
-        code, body, h = e.code, e.read(), e.headers.items()
+        return f"{e.code}, cf-mitigated={e.headers.get('cf-mitigated')}"
     except Exception as e:
-        return 0, type(e).__name__, [], time.time() - t
-    h = list(h)
-    if any(k.lower() == "content-encoding" and "gzip" in v for k, v in h):
-        body = gzip.decompress(body)
-    return code, body.decode("utf-8", "replace"), h, time.time() - t
-
-
-def text(body):
-    title = re.search(r"<title[^>]*>(.*?)</title>", body, re.S | re.I)
-    b = re.sub(r"<(script|style)\b.*?</\1>", " ", body, flags=re.S | re.I)
-    b = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", b))).strip()
-    return (title.group(1).strip() if title else ""), b
-
-
-def show(tag, url, accept="application/json", full=0):
-    code, body, h, dt = get(url, accept)
-    title, t = text(body)
-    print(f"\n== {tag}: {code} in {dt:.2f}s, {len(body)} bytes, title={title!r}")
-    if code != 200:
-        for k, v in h:
-            print("   ", k, "=", "(hidden)" if k.lower() in ("set-cookie", "report-to", "nel") else v[:300])
-        print("    text:", t[:900])
-    else:
-        keep = {k: v[:80] for k, v in h if k.lower() in ("server", "powered-by", "cf-cache-status", "x-cache", "retry-after")}
-        print("   ", keep, "|", (body if full else t)[:full or 160].replace("\n", "\n    "))
+        return type(e).__name__
 
 
 print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
-show("whiff list, myshopify", f"{SHOP}/collections/partial-sale/products.json?limit=250")
-show("whiff list, www", f"{WWW}/collections/partial-sale/products.json?limit=250")
-show("whiff home page", f"{WWW}/", "text/html")
-show("whiff partials page", f"{WWW}/collections/partial-sale", "text/html")
-show("whiff cart.js", f"{WWW}/cart.js")
-show("whiff robots.txt", f"{WWW}/robots.txt", "text/plain", 3500)
-show("whiff terms", f"{WWW}/policies/terms-of-service", "text/html")
-# the same read on other Shopify shops, same runner, same minute
-for s in ("https://www.scentoria.co.in", "https://www.scentira.in", "https://www.sillageperfumes.in",
-          "https://www.fragranceheaven.in"):
-    show(s, f"{s}/products.json?limit=1")
-show("whiff list, myshopify, again", f"{SHOP}/collections/partial-sale/products.json?limit=250")
-print(time.strftime("\n%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
+for rnd, ways in ((1, WAYS), (2, WAYS[::-1])):
+    for shop, url in LISTS:
+        for way, hd, extra in ways:
+            if extra and not shop.startswith("whiff"):
+                continue
+            print(f"round {rnd} | {shop:16} | {way:19} | {read(url + extra, hd)}", flush=True)
+            time.sleep(1)
+print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
