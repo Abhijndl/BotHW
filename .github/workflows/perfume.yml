@@ -52,5 +52,5 @@ jobs:
           PERFUME_BACK_ASK_S: "60"       # back within 60 s of selling out: ask the shop's checkout first
           PERFUME_IP_BLOCK_SITES: "3"    # 3 shops refusing a runner: hand over at once
           PERFUME_FLEXY2: "0"            # 1 adds the FlexyPe checkout link to Whiff alerts; 0 only logs it
-          PERFUME_HANDOFF_DUD: "0"       # 1 stops hand-overs for 30 min once a fresh runner is refused at once too; 0 only logs
+          PERFUME_HANDOFF_DUD: "1"       # on since 1 Jan: no hand-overs for 30 min once a fresh runner is refused at once too; 0 only logs
         run: python3 perfume.py
