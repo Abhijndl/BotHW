@@ -1231,6 +1231,25 @@ def handoff_ok(st, now):
     return len(st["handoffs"]) < HANDOFF_MAX
 
 
+# off by default: 1 stops handing over for half an hour once a fresh runner is refused at once too
+HANDOFF_DUD = os.getenv("PERFUME_HANDOFF_DUD", "0") == "1"
+_dud_said = [False]
+
+
+def stay_on(st, now, t0):
+    """True when a hand-over is pointless: the store refuses fresh runners too (31 Dec: 48 of 48)."""
+    last = max(st.get("handoffs") or [0])
+    if 0 <= t0 - last < 120 and now - t0 < 120:     # this run is the fresh one and is refused already
+        st["handoff_dud"] = int(now)
+    if now - st.get("handoff_dud", 0) >= HANDOFF_WINDOW:
+        return False
+    if not _dud_said[0]:
+        _dud_said[0] = True
+        log(("" if HANDOFF_DUD else "shadow: ") + "a fresh runner was refused at once too, so it's the store, "
+            "not this runner; " + ("staying on" if HANDOFF_DUD else "would stay on instead of handing over"))
+    return HANDOFF_DUD
+
+
 def flexy_job(w, kind, p, vs, v, msg):
     t0 = time.time()
     try:
@@ -1490,7 +1509,7 @@ def main():
             sale = next((s for s in sites if now >= sales_due[s[0]] and now >= pause.get(s[0], 0)), None)
             if w is None and sale is None:
                 who = None if handed else refused_by(refused, sites)
-                if who and handoff_ok(st, now):
+                if who and handoff_ok(st, now) and not stay_on(st, now, t0):
                     handed = True
                     if queue_next():
                         st["handoffs"].append(int(now))
@@ -1522,7 +1541,7 @@ def main():
                         log(f"{sale[1]}: sales check error {e!r}")
                     sales_due[sale[0]] = time.time() + SALES_EVERY
                 who = None if handed else refused_by(refused, sites)
-                if who and handoff_ok(st, now):
+                if who and handoff_ok(st, now) and not stay_on(st, now, t0):
                     handed = True
                     if queue_next():
                         st["handoffs"].append(int(now))
