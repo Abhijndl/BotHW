@@ -165,10 +165,12 @@ def host(site):
 
 
 # ── reading the stores ───────────────────────────────────────────────────────
+LANG = "en-IN,en;q=0.9"      # Shopify's bot check refuses reads without a language (since 30 Dec, at times)
+
+
 def get(url, timeout=10, accept="application/json", headers=None, info=None):
-    hd = {"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip", "Accept-Language": "en-IN,en;q=0.9",
-          **(headers or {})}
-    req = urllib.request.Request(url, headers={k: v for k, v in hd.items() if v is not None})   # None drops a header
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip",
+                                               "Accept-Language": LANG, **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             code, data, enc = r.status, r.read(), r.headers.get("Content-Encoding", "")
@@ -389,9 +391,9 @@ def fetch_live(w):
     out = []
     for page in range(1, MAX_PAGES + 1):
         try:
-            # since 27 Dec Shopify says every product is unavailable when asked with any Accept-Language
-            code, body = get(f"{w['live']}/products.json?limit={PAGE}&page={page}&_={int(time.time() * 1000)}",
-                             timeout=12, headers={"Accept-Language": None})
+            # asked with a language but no country, Shopify calls everything unavailable (27 Dec)
+            code, body = get(f"{w['live']}/products.json?limit={PAGE}&page={page}&country=IN"
+                             f"&_={int(time.time() * 1000)}", timeout=12)
         except Exception as e:
             return None, type(e).__name__
         if code != 200:
@@ -425,8 +427,7 @@ def fetch(w):
                 _live_fail[w["id"]] = time.time()
             # the site itself is Shopify since 27 Dec: same list, other host
             prods, why = fetch_live({**w, "live": w["site"] + "/collections/" + w["live"].split("/collections/", 1)[1]})
-            if prods is None:
-                prods, why = fetch_next(w)
+            # no Next.js page fallback: it can't read the Shopify theme and hid this read's 429/403
             return ([{**p, "_page": True} for p in prods] if prods is not None else None), why
         return fetch_next(w)
     if w.get("kind") == "odoo":
@@ -570,7 +571,7 @@ def checkout(w, vs):
 
 def post_json(url, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
-        "User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"})
+        "User-Agent": UA, "Accept": "application/json", "Accept-Language": LANG, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             code, raw = r.status, r.read()
@@ -1232,6 +1233,25 @@ def handoff_ok(st, now):
     return len(st["handoffs"]) < HANDOFF_MAX
 
 
+# off by default: 1 stops handing over for half an hour once a fresh runner is refused at once too
+HANDOFF_DUD = os.getenv("PERFUME_HANDOFF_DUD", "0") == "1"
+_dud_said = [False]
+
+
+def stay_on(st, now, t0):
+    """True when a hand-over is pointless: the store refuses fresh runners too (31 Dec: 48 of 48)."""
+    last = max(st.get("handoffs") or [0])
+    if 0 <= t0 - last < 120 and now - t0 < 120:     # this run is the fresh one and is refused already
+        st["handoff_dud"] = int(now)
+    if now - st.get("handoff_dud", 0) >= HANDOFF_WINDOW:
+        return False
+    if not _dud_said[0]:
+        _dud_said[0] = True
+        log(("" if HANDOFF_DUD else "shadow: ") + "a fresh runner was refused at once too, so it's the store, "
+            "not this runner; " + ("staying on" if HANDOFF_DUD else "would stay on instead of handing over"))
+    return HANDOFF_DUD
+
+
 def flexy_job(w, kind, p, vs, v, msg):
     t0 = time.time()
     try:
@@ -1491,7 +1511,7 @@ def main():
             sale = next((s for s in sites if now >= sales_due[s[0]] and now >= pause.get(s[0], 0)), None)
             if w is None and sale is None:
                 who = None if handed else refused_by(refused, sites)
-                if who and handoff_ok(st, now):
+                if who and handoff_ok(st, now) and not stay_on(st, now, t0):
                     handed = True
                     if queue_next():
                         st["handoffs"].append(int(now))
@@ -1523,7 +1543,7 @@ def main():
                         log(f"{sale[1]}: sales check error {e!r}")
                     sales_due[sale[0]] = time.time() + SALES_EVERY
                 who = None if handed else refused_by(refused, sites)
-                if who and handoff_ok(st, now):
+                if who and handoff_ok(st, now) and not stay_on(st, now, t0):
                     handed = True
                     if queue_next():
                         st["handoffs"].append(int(now))
