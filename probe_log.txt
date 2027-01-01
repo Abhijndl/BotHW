@@ -1,5 +1,7 @@
-2027-01-01 12:36:23 UTC
-    1 s, read 1: first 200
-API answers: {'200': 300} | median 0.12 s, slowest 0.46 s
-old way, once a minute: ['403', '403', '403', '403', '403', '403', '403', '403', '403', '403']
-2027-01-01 12:46:23 UTC
+2027-01-01 12:47:00 UTC | backup on: True
+whiff-partials: list 196 in 0.23 s, API 196 in 0.20 s | only in one 0 | stock differs 0 | alert text differs 0 | with scent notes (174, 174)
+whiff-flash: list 79 in 0.12 s, API 79 in 0.19 s | only in one 0 | stock differs 0 | alert text differs 0 | with scent notes (52, 52)
+whiff-testers: list 227 in 0.18 s, API 227 in 0.16 s | only in one 0 | stock differs 0 | alert text differs 0 | with scent notes (176, 176)
+12:47:04 [perfume] whiff-partials: list unreadable (resting after a refusal); reading Shopify's public API instead
+as after a refusal: 196 partials, 15 in stock | counts toward a hand-over: False
+2027-01-01 12:47:04 UTC
