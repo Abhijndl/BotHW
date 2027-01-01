@@ -1,41 +1,27 @@
-import html, os, re, time, urllib.request, urllib.error
-# the fixed perfume.py (perfume_new.py) against the real shop: reads only, no Telegram, no memory
+import os, time, urllib.request, urllib.error
+# the reader now on main against the real shop, next to the old way of asking; reads only
 os.environ["PERFUME_STATE_BRANCH"] = ""
 import perfume_new as P
-WWW = "https://www.whiffculture.com"
-print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
 
 
-def bare():
-    req = urllib.request.Request(f"{P.WHIFF_SHOP}/collections/partial-sale/products.json?limit=1",
+def old_way():
+    req = urllib.request.Request(f"{P.WHIFF_SHOP}/collections/partial-sale/products.json?limit=250&_={int(time.time() * 1000)}",
                                  headers={"User-Agent": P.UA, "Accept": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
-            return f"{r.status}: bot check relaxed for this runner"
+            return f"{r.status} let through"
     except urllib.error.HTTPError as e:
-        return f"{e.code} {e.headers.get('cf-mitigated')}: strict spell"
+        return f"{e.code} refused ({e.headers.get('cf-mitigated')})"
 
 
-print("read without a language:", bare())
-for path, accept in (("/robots.txt", "text/plain"), ("/policies/terms-of-service", "text/html")):
-    time.sleep(2)
-    code, body = P.get(WWW + path, accept=accept)
-    t = body
-    if "html" in accept:
-        t = re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S | re.I)
-        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
-        print(f"\n{path}: {code}, {len(t)} chars; sentences naming bots or automation:")
-        for s in re.split(r"(?<=[.;:])\s", t):
-            if re.search(r"\b(bots?|robots?|spider|crawl|scrap|automat|data mining|harvest|resell|resale)", s, re.I):
-                print("   -", s.strip()[:500])
-    else:
-        print(f"\n{path}: {code}\n{t[:3800]}")
-print()
-for wid in ("whiff-partials", "whiff-flash", "whiff-testers"):
-    w = next(x for x in P.WATCHES if x["id"] == wid)
-    for tag, live in (("shop", w["live"]), ("www ", WWW + "/collections/" + w["live"].split("/collections/", 1)[1])):
+print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
+for _ in range(3):
+    print("old way:", old_way())
+    for wid in ("whiff-partials", "whiff-flash", "whiff-testers"):
+        w = next(x for x in P.WATCHES if x["id"] == wid)
+        got, why = P.fetch(w)
+        print(f"   fixed reader {wid:15}", why or f"{len(got)} products, {sum(P.available(p['variants']) for p in got)} in stock"
+              + (" (site's own list)" if got and got[0].get("_page") else ""))
         time.sleep(1)
-        got, why = P.fetch_live({**w, "live": live})
-        print(f"{wid:15} {tag}", why or f"{len(got)} products, {sum(P.available(p['variants']) for p in got)} in stock")
-print("read without a language:", bare())
+    time.sleep(3)
 print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
