@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Whiff Culture, 27 Dec: Shopify says every product is unavailable when asked with an
-Accept-Language header, so the bot read the whole store as sold out for ten hours."""
+"""Whiff Culture's two Shopify traps. 27 Dec: asked with a language but no country it says every product is
+unavailable, so the bot read the whole store as sold out for ten hours. 30 Dec on: in strict spells its bot check
+answers 403 to any read without a language (12 of 12 refused, 16 of 16 with one fine, same runner, 1 Jan 02:46 UTC),
+so dropping the header cost 6.6 hours of Whiff. Reads send the language and country=IN."""
 import http.server, importlib.util, json, os, sys, tempfile, threading
 
 os.environ["FLEXY_API"] = "http://127.0.0.1:9"      # never the real one
@@ -16,6 +18,7 @@ spec.loader.exec_module(P)
 LOG = []
 P.log = lambda m: LOG.append(m)
 SEEN = []
+STRICT = [False]      # the bot check's strict spells
 
 
 class H(http.server.BaseHTTPRequestHandler):
@@ -23,13 +26,21 @@ class H(http.server.BaseHTTPRequestHandler):
         pass
 
     def do_GET(self):
-        lang = self.headers.get("Accept-Language")
+        lang, india = self.headers.get("Accept-Language"), "country=IN" in self.path
         SEEN.append(lang)
         prods = [{"id": i, "title": f"Tester {i}", "handle": f"tester-{i}",
-                  "variants": [{"id": 100 + i, "title": "100 ML", "price": "999.00", "available": lang is None}]}
+                  "variants": [{"id": 100 + i, "title": "100 ML", "price": "999.00", "available": lang is None or india}]}
                  for i in range(3)]
-        b = json.dumps({"products": prods}).encode()
-        self.send_response(200)
+        self.answer({"products": prods}, lang)
+
+    def do_POST(self):
+        self.rfile.read(int(self.headers.get("Content-Length") or 0))
+        self.answer({"items": [{"id": 100}]}, self.headers.get("Accept-Language"))
+
+    def answer(self, body, lang):
+        refused = STRICT[0] and not lang
+        b = b"<title>Verifying your connection...</title>" if refused else json.dumps(body).encode()
+        self.send_response(403 if refused else 200)
         self.send_header("Content-Type", "application/json")
         self.send_header("Content-Length", str(len(b)))
         self.end_headers()
@@ -48,11 +59,20 @@ def ok(cond, what):
         fails.append(what)
 
 
-# 1. the live read sends no Accept-Language, so it sees the real stock
+# 1. the live read sees the real stock, in a strict spell too, on both addresses
 w = {**next(x for x in P.WATCHES if x["id"] == "whiff-testers"), "live": f"{base}/collections/testers", "site": base}
-prods, why = P.fetch_live(w)
-ok(prods is not None and all(P.available(p["variants"]) for p in prods), f"live read sees stock (got {why or 'rows'})")
-ok(SEEN and all(x is None for x in SEEN), f"no Accept-Language sent (sent {SEEN[:1]})")
+for strict in (True, False):
+    STRICT[0] = strict
+    prods, why = P.fetch_live(w)
+    ok(prods is not None and len(prods) == 3 and all(P.available(p["variants"]) for p in prods),
+       f"live read sees stock, bot check {'strict' if strict else 'relaxed'} (got {why or 'rows'})")
+STRICT[0] = True
+got, why = P.fetch({**w, "live": "http://127.0.0.1:9/collections/testers"})      # the shop address down: the site's own list
+ok(got is not None and all(P.available(p["variants"]) for p in got), f"the fallback list sees stock too (got {why or 'rows'})")
+said = P.stock_says(w, {"id": 100})
+ok(said == "in stock", f"the cart question gets an answer in a strict spell (got {said})")
+ok(SEEN and all(x == "en-IN,en;q=0.9" for x in SEEN), f"every read sends the language (sent {SEEN[:1]})")
+STRICT[0] = False
 
 # 2. other reads keep their header
 SEEN.clear()
