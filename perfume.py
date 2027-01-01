@@ -411,6 +411,41 @@ def fetch_live(w):
     return (out, "") if out else (None, "empty list")
 
 
+# off by default: 1 reads Whiff through Shopify's public shop API while its list is unreadable
+API_BACKUP = os.getenv("PERFUME_API_BACKUP", "0") == "1"
+API_PATH = "/api/2026-10/graphql.json"
+API_UA = "perfume-restock-watcher/1.0 (personal stock alerts)"      # made for programs, so it says what it is
+API_QUERY = """query($coll: String!, $after: String) @inContext(country: IN) { collection(handle: $coll) {
+  products(first: 250, after: $after) { pageInfo { hasNextPage endCursor } nodes { handle title description(truncateAt: 500)
+    variants(first: 20) { nodes { id title availableForSale price { amount } compareAtPrice { amount } } } } } } }"""
+
+
+def fetch_api(w):
+    """The same list as fetch_live, from the API Shopify opens to anyone's programs (no token)."""
+    shop, coll = w["live"].split("/collections/", 1)
+    out, after = [], None
+    for _ in range(MAX_PAGES):
+        try:
+            code, d = post_json(shop + API_PATH, {"query": API_QUERY, "variables": {"coll": coll, "after": after}}, API_UA)
+            if code != 200:
+                return None, f"HTTP {code}"
+            got = d["data"]["collection"]["products"]
+            for p in got["nodes"]:
+                vs = [{"id": int(gid(v["id"])), "title": v["title"], "price": v["price"]["amount"],
+                       "compare_at_price": (v.get("compareAtPrice") or {}).get("amount"),
+                       "available": v["availableForSale"]} for v in p["variants"]["nodes"]]
+                out.append({"id": p["handle"], "handle": p["handle"], "title": p["title"], "variants": vs,
+                            "body_html": p.get("description") or "", "url": f"{w['site']}/products/{p['handle']}", "_live": True})
+            after = got["pageInfo"]["endCursor"] if got["pageInfo"]["hasNextPage"] else None
+        except (KeyError, TypeError, ValueError):
+            return None, "not the usual product list"
+        except Exception as e:
+            return None, type(e).__name__
+        if not after:
+            break
+    return (out, "") if out else (None, "empty list")
+
+
 def fetch(w):
     if w.get("kind") == "next":
         if w.get("live"):
@@ -422,6 +457,15 @@ def fetch(w):
             if got[1] in REFUSED:
                 _live_refused[w["id"]] = _live_refused.get(w["id"], 0) + 1
                 _live_rest[w["id"]] = time.time() + LIVE_REST
+            if API_BACKUP:
+                prods, why = fetch_api(w)
+                if prods is not None:
+                    _live_refused.pop(w["id"], None)       # still reading, so no hand-over
+                    if time.time() - _live_fail.get(w["id"], 0) > 300:
+                        log(f"{w['id']}: list unreadable ({got[1]}); reading Shopify's public API instead")
+                        _live_fail[w["id"]] = time.time()
+                    return prods, ""
+                log(f"{w['id']}: Shopify's public API unreadable too ({why})")
             if time.time() - _live_fail.get(w["id"], 0) > 300:
                 log(f"{w['id']}: live stock unreadable ({got[1]}); using the site's own list")
                 _live_fail[w["id"]] = time.time()
@@ -569,9 +613,9 @@ def checkout(w, vs):
             + (f"?discount={urllib.parse.quote(code)}" if code else ""))
 
 
-def post_json(url, body):
+def post_json(url, body, ua=UA):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
-        "User-Agent": UA, "Accept": "application/json", "Accept-Language": LANG, "Content-Type": "application/json"})
+        "User-Agent": ua, "Accept": "application/json", "Accept-Language": LANG, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             code, raw = r.status, r.read()

@@ -53,5 +53,6 @@ jobs:
           PERFUME_IP_BLOCK_SITES: "3"    # 3 shops refusing a runner: hand over at once
           PERFUME_FLEXY2: "0"            # 1 adds the FlexyPe checkout link to Whiff alerts
           PERFUME_FLEXY_SHADOW: "0"      # off since 1 Jan; 1 opens a FlexyPe checkout after each Whiff alert, only to log if it works
+          PERFUME_API_BACKUP: "1"        # on since 1 Jan: reads Whiff through Shopify's public shop API while its list is unreadable
           PERFUME_HANDOFF_DUD: "1"       # on since 1 Jan: no hand-overs for 30 min once a fresh runner is refused at once too; 0 only logs
         run: python3 perfume.py
