@@ -178,6 +178,13 @@ os.environ["PERFUME_FLEXY"] = "1"
 check("the old switch left on doesn't turn it on", load().FLEXY is False)
 os.environ.pop("PERFUME_FLEXY")
 
+# 1 Jan: the trial is off too, so nothing is left behind at Whiff's checkout company
+os.environ["PERFUME_FLEXY_SHADOW"] = "0"
+_, calls, log = run(load())
+check("trial off: the alert goes as usual, nothing is opened at FlexyPe", len(of(calls, "sendMessage")) == 1
+      and not of(calls, "checkout") and not of(calls, "session") and "FlexyPe" not in log, (calls, log))
+os.environ.pop("PERFUME_FLEXY_SHADOW")
+
 # on: the alert that was sent gets the link added
 pf = load("1")
 took, calls, log = run(pf, slow=1.5, busy=True)
