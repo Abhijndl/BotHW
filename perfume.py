@@ -165,10 +165,12 @@ def host(site):
 
 
 # ── reading the stores ───────────────────────────────────────────────────────
+LANG = "en-IN,en;q=0.9"      # Shopify's bot check refuses reads without a language (since 30 Dec, at times)
+
+
 def get(url, timeout=10, accept="application/json", headers=None, info=None):
-    hd = {"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip", "Accept-Language": "en-IN,en;q=0.9",
-          **(headers or {})}
-    req = urllib.request.Request(url, headers={k: v for k, v in hd.items() if v is not None})   # None drops a header
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip",
+                                               "Accept-Language": LANG, **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             code, data, enc = r.status, r.read(), r.headers.get("Content-Encoding", "")
@@ -389,9 +391,9 @@ def fetch_live(w):
     out = []
     for page in range(1, MAX_PAGES + 1):
         try:
-            # since 27 Dec Shopify says every product is unavailable when asked with any Accept-Language
-            code, body = get(f"{w['live']}/products.json?limit={PAGE}&page={page}&_={int(time.time() * 1000)}",
-                             timeout=12, headers={"Accept-Language": None})
+            # asked with a language but no country, Shopify calls everything unavailable (27 Dec)
+            code, body = get(f"{w['live']}/products.json?limit={PAGE}&page={page}&country=IN"
+                             f"&_={int(time.time() * 1000)}", timeout=12)
         except Exception as e:
             return None, type(e).__name__
         if code != 200:
@@ -569,7 +571,7 @@ def checkout(w, vs):
 
 def post_json(url, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
-        "User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"})
+        "User-Agent": UA, "Accept": "application/json", "Accept-Language": LANG, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             code, raw = r.status, r.read()
