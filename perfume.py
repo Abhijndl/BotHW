@@ -1323,6 +1323,59 @@ def flexy_later(w, kind, p, vs, msg):
         threading.Thread(target=flexy_job, args=(w, kind, p, vs, v, msg), name="flexy", daemon=True).start()
 
 
+def _per_watch(name, default):
+    return {k: float(v) for k, _, v in (x.partition("=") for x in re.split(r"[\s,;]+", os.getenv(name, default)) if "=" in x)}
+
+
+# off by default: watch=seconds folds that list's new items into one message per window
+DIGEST = _per_watch("PERFUME_NEW_DIGEST", "")
+DIGEST_SHADOW = _per_watch("PERFUME_NEW_DIGEST_SHADOW", "sillage-decants=900")   # only logs
+
+
+def slim(p, vs):
+    keep = ("id", "title", "price", "compare_at_price", "available")
+    return ({k: p[k] for k in ("id", "title", "handle", "url", "scent") if k in p},
+            [{k: v[k] for k in keep if k in v} for v in vs])
+
+
+def digest_hold(st, w, keep, now):
+    """New items of a digest list wait for the window; the shadow only logs what it would hold."""
+    new = [e for e in keep if e[0] == "new"]
+    if not new:
+        return keep
+    wid = w["id"]
+    if DIGEST.get(wid):
+        d = st.setdefault("digest", {}).setdefault(wid, {"t": now, "ev": []})
+        d["ev"] += [["new", k, *slim(p, vs)] for _, k, p, vs in new]
+        return [e for e in keep if e[0] != "new"]
+    if DIGEST_SHADOW.get(wid):
+        d = st.setdefault("digest_shadow", {}).get(wid)
+        if not d or now - d["t"] >= DIGEST_SHADOW[wid]:
+            d = st["digest_shadow"][wid] = {"t": now, "n": 0}
+        d["n"] += len(new)
+        if d["n"] > len(new):
+            log(f"shadow: {wid}: new-digest would fold this into one message ({d['n']} new in "
+                f"{int(DIGEST_SHADOW[wid] // 60)} min): {new[0][2]['title'].strip()}")
+    return keep
+
+
+def digest_flush(st, now, force=False):
+    """Sends each digest whose window is over. True when something was sent."""
+    out = False
+    for wid, d in list((st.get("digest") or {}).items()):
+        win = DIGEST.get(wid)
+        if win and now - d["t"] < win and not force:
+            continue
+        del st["digest"][wid]
+        w = next((x for x in WATCHES if x["id"] == wid), None)
+        ev = [tuple(e) for e in d["ev"]]
+        if w is None or not ev:
+            continue
+        send(st, bulk_text(w, ev) if len(ev) > 1 else alert_text(w, *ev[0][:1], *ev[0][2:]), preview=len(ev) == 1)
+        out = True
+    return out
+
+
 def deliver(st, w, ev, now):
     """Send one watch's news: one message each, or one list when there are many. An item
     another list already announced in the last few hours isn't announced twice."""
@@ -1338,6 +1391,7 @@ def deliver(st, w, ev, now):
         keep.append(e)
     for kind, _, p, _ in keep:
         log(f"{w['id']}: {kind}: {p['title']}")
+    keep = digest_hold(st, w, keep, now)
     if len(keep) > BULK:
         send(st, bulk_text(w, keep))
     else:
@@ -1594,6 +1648,7 @@ def main():
                         log(f"{who} refusing this runner (too many requests); handing over to a fresh run")
                         break
                 flush(st)
+                urgent = digest_flush(st, time.time()) or urgent
                 run["to"] = int(time.time())
                 st["run"] = run
                 if not greeted and len(tried) == len(WATCHES):
