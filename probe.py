@@ -1,30 +1,26 @@
-import os, time
-# the backup reader itself: would every alert read the same as from the usual list
-os.environ.update(PERFUME_STATE_BRANCH="", PERFUME_API_BACKUP="1")
+import os, time, json
+os.environ.update(PERFUME_STATE_BRANCH="")
 import perfume_new as P
-print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()), "| backup on:", P.API_BACKUP)
-for wid in ("whiff-partials", "whiff-flash", "whiff-testers"):
-    w = next(x for x in P.WATCHES if x["id"] == wid)
-    t = time.time()
-    a, why_a = P.fetch_live(w)
-    t1 = time.time()
-    b, why_b = P.fetch_api(w)
-    t2 = time.time()
-    if a is None or b is None:
-        print(wid, "list:", why_a or "fine", "| API:", why_b or "fine")
-        continue
-    A, B = P.rows_of(w, a), P.rows_of(w, b)
-    both = A.keys() & B.keys()
-    text = [k for k in both if any(P.alert_text(w, kind, *A[k]) != P.alert_text(w, kind, *B[k]) for kind in ("new", "back"))]
-    stock = [k for k in both if P.available(A[k][1]) != P.available(B[k][1])]
-    notes = sum(bool(P.accords(p)) for p, _ in A.values()), sum(bool(P.accords(p)) for p, _ in B.values())
-    print(f"{wid}: list {len(A)} in {t1 - t:.2f} s, API {len(B)} in {t2 - t1:.2f} s | only in one {len(A.keys() ^ B.keys())} | stock differs {len(stock)} | alert text differs {len(text)} | with scent notes {notes}")
-    for k in text[:3]:
-        print("   list:", P.alert_text(w, "back", *A[k]).replace("\n", " | ")[:330])
-        print("   API :", P.alert_text(w, "back", *B[k]).replace("\n", " | ")[:330])
-    time.sleep(1)
-w = next(x for x in P.WATCHES if x["id"] == "whiff-partials")
-P._live_rest[w["id"]] = time.time() + 30          # as after a refusal
-got, why = P.fetch(w)
-print("as after a refusal:", why or f"{len(got)} partials, {sum(P.available(p['variants']) for p in got)} in stock", "| counts toward a hand-over:", bool(P._live_refused))
 print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
+w = next(x for x in P.WATCHES if x["id"] == "sovereign-partials")
+got, why = P.fetch(w)
+print("bot read:", why or f"{len(got)} items")
+S = P.SOVEREIGN
+for q in ("partials=only&limit=1000&page=1", "limit=5&page=1", "collection=partials&limit=50", "category=partials&limit=50", "search=partial&limit=50"):
+    d, why = P.read_json(f"{S}/api/products?{q}")
+    if d is None:
+        print(q, "->", why); continue
+    ps = d.get("products") if isinstance(d, dict) else None
+    print(q, "-> keys", list(d)[:8] if isinstance(d, dict) else type(d).__name__, "| products", len(ps) if isinstance(ps, list) else ps, "| pagination", d.get("pagination") if isinstance(d, dict) else "")
+    if isinstance(ps, list) and ps:
+        p = ps[0]
+        print("   sample keys:", sorted(p)[:40])
+        print("   sample:", {k: p.get(k) for k in ("name", "brand", "category", "collection", "collections", "type", "isPartial", "partial", "tags", "inStock")})
+import urllib.request
+for path in ("/shop?collection=partials", "/api/collections", "/api/categories"):
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(S + path, headers={"User-Agent": P.UA if hasattr(P, "UA") else "Mozilla/5.0"}), timeout=20)
+        b = r.read().decode("utf-8", "replace")
+        print(path, r.status, len(b), b[:400].replace("\n", " "))
+    except Exception as e:
+        print(path, "->", e)
