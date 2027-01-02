@@ -1,7 +1,14 @@
-2027-01-01 12:47:00 UTC | backup on: True
-whiff-partials: list 196 in 0.23 s, API 196 in 0.20 s | only in one 0 | stock differs 0 | alert text differs 0 | with scent notes (174, 174)
-whiff-flash: list 79 in 0.12 s, API 79 in 0.19 s | only in one 0 | stock differs 0 | alert text differs 0 | with scent notes (52, 52)
-whiff-testers: list 227 in 0.18 s, API 227 in 0.16 s | only in one 0 | stock differs 0 | alert text differs 0 | with scent notes (176, 176)
-12:47:04 [perfume] whiff-partials: list unreadable (resting after a refusal); reading Shopify's public API instead
-as after a refusal: 196 partials, 15 in stock | counts toward a hand-over: False
-2027-01-01 12:47:04 UTC
+2027-01-02 02:20:22 UTC
+bot read: 0 items
+partials=only&limit=1000&page=1 -> keys ['success', 'products', 'pagination'] | products 0 | pagination {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 1000, 'hasMore': False}
+limit=5&page=1 -> keys ['success', 'products', 'pagination'] | products 5 | pagination {'currentPage': 1, 'totalPages': 319, 'totalCount': 1593, 'limit': 5, 'hasMore': True}
+   sample keys: ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
+   sample: {'name': 'Club De Nuit Bling Gold', 'brand': 'Armaf', 'category': 'Women', 'collection': None, 'collections': None, 'type': 'Middle Eastern', 'isPartial': False, 'partial': None, 'tags': None, 'inStock': True}
+collection=partials&limit=50 -> keys ['success', 'products', 'pagination'] | products 50 | pagination {'currentPage': 1, 'totalPages': 32, 'totalCount': 1593, 'limit': 50, 'hasMore': True}
+   sample keys: ['__v', '_id', 'accords', 'archivedImages', 'brand', 'category', 'cloneOf', 'createdAt', 'description', 'details', 'discountEligible', 'driveFileId', 'featured', 'images', 'inStock', 'isPartial', 'manuallyDisabled', 'name', 'notes', 'rating', 'reviews', 'sizes', 'totalMl', 'type', 'updatedAt']
+   sample: {'name': 'Club De Nuit Bling Gold', 'brand': 'Armaf', 'category': 'Women', 'collection': None, 'collections': None, 'type': 'Middle Eastern', 'isPartial': False, 'partial': None, 'tags': None, 'inStock': True}
+category=partials&limit=50 -> keys ['success', 'products', 'pagination'] | products 0 | pagination {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 50, 'hasMore': False}
+search=partial&limit=50 -> keys ['success', 'products', 'pagination'] | products 0 | pagination {'currentPage': 1, 'totalPages': 0, 'totalCount': 0, 'limit': 50, 'hasMore': False}
+/shop?collection=partials 200 16373 <!DOCTYPE html><html lang="en" class="inter_69c47db0-module__CR0QZG__variable playfair_display_7ebe1e2b-module__Uk4sCG__variable"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/
+/api/collections -> HTTP Error 404: Not Found
+/api/categories -> HTTP Error 404: Not Found
