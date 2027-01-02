@@ -1,26 +1,30 @@
-import os, time, json
+import os, time, re, urllib.request
 os.environ.update(PERFUME_STATE_BRANCH="")
 import perfume_new as P
 print(time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
-w = next(x for x in P.WATCHES if x["id"] == "sovereign-partials")
-got, why = P.fetch(w)
-print("bot read:", why or f"{len(got)} items")
 S = P.SOVEREIGN
-for q in ("partials=only&limit=1000&page=1", "limit=5&page=1", "collection=partials&limit=50", "category=partials&limit=50", "search=partial&limit=50"):
-    d, why = P.read_json(f"{S}/api/products?{q}")
+allp = []
+for page in (1, 2, 3):
+    d, why = P.read_json(f"{S}/api/products?limit=1000&page={page}")
     if d is None:
-        print(q, "->", why); continue
-    ps = d.get("products") if isinstance(d, dict) else None
-    print(q, "-> keys", list(d)[:8] if isinstance(d, dict) else type(d).__name__, "| products", len(ps) if isinstance(ps, list) else ps, "| pagination", d.get("pagination") if isinstance(d, dict) else "")
-    if isinstance(ps, list) and ps:
-        p = ps[0]
-        print("   sample keys:", sorted(p)[:40])
-        print("   sample:", {k: p.get(k) for k in ("name", "brand", "category", "collection", "collections", "type", "isPartial", "partial", "tags", "inStock")})
-import urllib.request
-for path in ("/shop?collection=partials", "/api/collections", "/api/categories"):
+        print("page", page, why); break
+    allp += d.get("products") or []
+    if not (d.get("pagination") or {}).get("hasMore"):
+        break
+part = [p for p in allp if p.get("isPartial")]
+print("all products", len(allp), "| isPartial", len(part), "| isPartial in stock", sum(1 for p in part if p.get("inStock") and not p.get("manuallyDisabled")))
+for p in sorted(part, key=lambda p: p.get("updatedAt") or "", reverse=True)[:8]:
+    print("  ", p.get("brand"), "|", p.get("name"), "| inStock", p.get("inStock"), "| disabled", p.get("manuallyDisabled"), "| updated", p.get("updatedAt"), "| created", p.get("createdAt"))
+for q in ("isPartial=true", "partials=true", "partial=true", "partials=1", "type=partial", "partials=only&includeOutOfStock=true"):
+    d, why = P.read_json(f"{S}/api/products?{q}&limit=1000&page=1")
+    print(q, "->", why or (d.get("pagination") or {}).get("totalCount"))
+h = urllib.request.urlopen(urllib.request.Request(S + "/shop?collection=partials", headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read().decode("utf-8", "replace")
+js = sorted(set(re.findall(r'/_next/static/chunks/[^"\']+\.js', h)))
+print("chunks", len(js))
+for c in js:
     try:
-        r = urllib.request.urlopen(urllib.request.Request(S + path, headers={"User-Agent": P.UA if hasattr(P, "UA") else "Mozilla/5.0"}), timeout=20)
-        b = r.read().decode("utf-8", "replace")
-        print(path, r.status, len(b), b[:400].replace("\n", " "))
+        b = urllib.request.urlopen(urllib.request.Request(S + c, headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read().decode("utf-8", "replace")
     except Exception as e:
-        print(path, "->", e)
+        continue
+    for m in re.finditer(r'.{0,160}(?:partials|isPartial).{0,160}', b):
+        print(c.split("/")[-1], "::", m.group(0).replace("\n", " "))
